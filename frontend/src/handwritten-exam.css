@@ -1,0 +1,17 @@
+.handwritten-exam { min-width: 0; }
+.handwritten-inline { display: flex; flex-wrap: wrap; gap: .38rem; align-items: center; }
+.handwritten-pages { display: grid; gap: .4rem; list-style: none; padding: 0; margin: 0; }
+.handwritten-pages li { display: flex; flex-wrap: wrap; gap: .3rem; align-items: center; padding: .35rem; background: var(--surface-2); border-radius: var(--radius-inset); }
+.handwritten-pages li span { flex: 1 1 6rem; overflow-wrap: anywhere; }
+.handwritten-review { display: grid; gap: .6rem; min-width: 0; }
+.handwritten-review-fields { display: grid; gap: .6rem; min-width: 0; margin: 0; padding: 0; border: 0; }
+.handwritten-review > button, .handwritten-exam > button { justify-self: start; }
+.handwritten-question { padding: .5rem .65rem; min-width: 0; border-radius: var(--radius-inset); background: var(--surface-2); border: 1px solid var(--hairline); }
+.handwritten-question summary { cursor: pointer; }
+.handwritten-question[open] > * + * { margin-top: .35rem; }
+.handwritten-fields { display: grid; gap: .35rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); }
+.handwritten-question label { display: grid; gap: .18rem; font-size: .84rem; }
+.handwritten-question :is(input, textarea, select) { width: 100%; padding: .34rem .45rem; }
+.handwritten-transcription { min-width: 0; padding: .35rem .45rem; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--surface); border-radius: var(--radius-control); }
+.handwritten-warnings { padding: .4rem .6rem .4rem 1.7rem; border-radius: var(--radius-inset); background: var(--warn-bg); color: var(--warn); }
+.handwritten-tag { border-radius: 999px; padding: .08rem .4rem; background: var(--ok-bg); color: var(--ok); font-size: .74rem; }

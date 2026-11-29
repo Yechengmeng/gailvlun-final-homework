@@ -1,0 +1,1714 @@
+{
+  "book_title": "概率论与数理统计（第三版）",
+  "page_count": 306,
+  "toc_pdf_pages": [
+    9,
+    10,
+    11
+  ],
+  "page_spans": [
+    {
+      "entry_id": "chapter-0",
+      "printed_start": 1,
+      "printed_end": 3,
+      "pdf_start": 13,
+      "pdf_end": 15,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 2,
+          "pdf_page": 14
+        },
+        {
+          "printed_page": 3,
+          "pdf_page": 15
+        }
+      ]
+    },
+    {
+      "entry_id": "chapter-1",
+      "printed_start": 4,
+      "printed_end": 27,
+      "pdf_start": 16,
+      "pdf_end": 39,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 3,
+          "pdf_page": 15
+        },
+        {
+          "printed_page": 5,
+          "pdf_page": 17
+        },
+        {
+          "printed_page": 6,
+          "pdf_page": 18
+        }
+      ]
+    },
+    {
+      "entry_id": "chapter-2",
+      "printed_start": 28,
+      "printed_end": 48,
+      "pdf_start": 40,
+      "pdf_end": 60,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 27,
+          "pdf_page": 39
+        },
+        {
+          "printed_page": 29,
+          "pdf_page": 41
+        },
+        {
+          "printed_page": 30,
+          "pdf_page": 42
+        },
+        {
+          "printed_page": 48,
+          "pdf_page": 60
+        }
+      ]
+    },
+    {
+      "entry_id": "chapter-3",
+      "printed_start": 49,
+      "printed_end": 79,
+      "pdf_start": 61,
+      "pdf_end": 91,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 48,
+          "pdf_page": 60
+        },
+        {
+          "printed_page": 50,
+          "pdf_page": 62
+        },
+        {
+          "printed_page": 51,
+          "pdf_page": 63
+        }
+      ]
+    },
+    {
+      "entry_id": "chapter-4",
+      "printed_start": 80,
+      "printed_end": 113,
+      "pdf_start": 92,
+      "pdf_end": 125,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 79,
+          "pdf_page": 91
+        },
+        {
+          "printed_page": 81,
+          "pdf_page": 93
+        },
+        {
+          "printed_page": 82,
+          "pdf_page": 94
+        }
+      ]
+    },
+    {
+      "entry_id": "chapter-5",
+      "printed_start": 114,
+      "printed_end": 149,
+      "pdf_start": 126,
+      "pdf_end": 161,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 113,
+          "pdf_page": 125
+        },
+        {
+          "printed_page": 115,
+          "pdf_page": 127
+        },
+        {
+          "printed_page": 116,
+          "pdf_page": 128
+        }
+      ]
+    },
+    {
+      "entry_id": "chapter-6",
+      "printed_start": 150,
+      "printed_end": 171,
+      "pdf_start": 162,
+      "pdf_end": 183,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 149,
+          "pdf_page": 161
+        },
+        {
+          "printed_page": 151,
+          "pdf_page": 163
+        },
+        {
+          "printed_page": 152,
+          "pdf_page": 164
+        },
+        {
+          "printed_page": 165,
+          "pdf_page": 177
+        }
+      ]
+    },
+    {
+      "entry_id": "chapter-7",
+      "printed_start": 172,
+      "printed_end": 196,
+      "pdf_start": 184,
+      "pdf_end": 208,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 171,
+          "pdf_page": 183
+        },
+        {
+          "printed_page": 173,
+          "pdf_page": 185
+        },
+        {
+          "printed_page": 174,
+          "pdf_page": 186
+        },
+        {
+          "printed_page": 187,
+          "pdf_page": 199
+        }
+      ]
+    },
+    {
+      "entry_id": "chapter-8",
+      "printed_start": 197,
+      "printed_end": 220,
+      "pdf_start": 209,
+      "pdf_end": 232,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 196,
+          "pdf_page": 208
+        },
+        {
+          "printed_page": 198,
+          "pdf_page": 210
+        },
+        {
+          "printed_page": 199,
+          "pdf_page": 211
+        }
+      ]
+    },
+    {
+      "entry_id": "chapter-9",
+      "printed_start": 221,
+      "printed_end": 251,
+      "pdf_start": 233,
+      "pdf_end": 263,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 220,
+          "pdf_page": 232
+        },
+        {
+          "printed_page": 222,
+          "pdf_page": 234
+        },
+        {
+          "printed_page": 223,
+          "pdf_page": 235
+        },
+        {
+          "printed_page": 251,
+          "pdf_page": 263
+        }
+      ]
+    },
+    {
+      "entry_id": "answers",
+      "printed_start": 252,
+      "printed_end": 260,
+      "pdf_start": 264,
+      "pdf_end": 272,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 251,
+          "pdf_page": 263
+        },
+        {
+          "printed_page": 253,
+          "pdf_page": 265
+        },
+        {
+          "printed_page": 260,
+          "pdf_page": 272
+        }
+      ]
+    },
+    {
+      "entry_id": "appendix-1",
+      "printed_start": 261,
+      "printed_end": 265,
+      "pdf_start": 273,
+      "pdf_end": 277,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 260,
+          "pdf_page": 272
+        },
+        {
+          "printed_page": 262,
+          "pdf_page": 274
+        },
+        {
+          "printed_page": 265,
+          "pdf_page": 277
+        }
+      ]
+    },
+    {
+      "entry_id": "appendix-2",
+      "printed_start": 266,
+      "printed_end": 271,
+      "pdf_start": 278,
+      "pdf_end": 283,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 265,
+          "pdf_page": 277
+        },
+        {
+          "printed_page": 267,
+          "pdf_page": 279
+        },
+        {
+          "printed_page": 271,
+          "pdf_page": 283
+        }
+      ]
+    },
+    {
+      "entry_id": "appendix-3",
+      "printed_start": 272,
+      "printed_end": 276,
+      "pdf_start": 284,
+      "pdf_end": 288,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 271,
+          "pdf_page": 283
+        },
+        {
+          "printed_page": 273,
+          "pdf_page": 285
+        },
+        {
+          "printed_page": 276,
+          "pdf_page": 288
+        }
+      ]
+    },
+    {
+      "entry_id": "tables",
+      "printed_start": 277,
+      "printed_end": 291,
+      "pdf_start": 289,
+      "pdf_end": 303,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 276,
+          "pdf_page": 288
+        },
+        {
+          "printed_page": 278,
+          "pdf_page": 290
+        },
+        {
+          "printed_page": 279,
+          "pdf_page": 291
+        },
+        {
+          "printed_page": 291,
+          "pdf_page": 303
+        }
+      ]
+    },
+    {
+      "entry_id": "references",
+      "printed_start": 292,
+      "printed_end": 292,
+      "pdf_start": 304,
+      "pdf_end": 304,
+      "offset": 12,
+      "numbered_evidence": [
+        {
+          "printed_page": 291,
+          "pdf_page": 303
+        }
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "chapter-0",
+      "kind": "chapter",
+      "number": "第 0 章",
+      "title": "引言",
+      "printed_page": 1,
+      "pdf_page": 13,
+      "verified": true,
+      "children": [
+        {
+          "id": "0.1",
+          "kind": "section",
+          "number": "0.1",
+          "title": "概率论与数理统计发展简史",
+          "printed_page": 1,
+          "pdf_page": 13,
+          "verified": true
+        },
+        {
+          "id": "0.2",
+          "kind": "section",
+          "number": "0.2",
+          "title": "概率论与数理统计研究问题的方法",
+          "printed_page": 3,
+          "pdf_page": 15,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "kind": "chapter",
+      "number": "第 1 章",
+      "title": "随机事件与概率",
+      "printed_page": 4,
+      "pdf_page": 16,
+      "verified": true,
+      "children": [
+        {
+          "id": "1.1",
+          "kind": "section",
+          "number": "1.1",
+          "title": "随机事件",
+          "printed_page": 4,
+          "pdf_page": 16,
+          "verified": true,
+          "children": [
+            {
+              "id": "1.1.1",
+              "kind": "section",
+              "number": "1.1.1",
+              "title": "必然现象与随机现象",
+              "printed_page": 4,
+              "pdf_page": 16,
+              "verified": true
+            },
+            {
+              "id": "1.1.2",
+              "kind": "section",
+              "number": "1.1.2",
+              "title": "随机试验与事件、样本空间",
+              "printed_page": 5,
+              "pdf_page": 17,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "1.2",
+          "kind": "section",
+          "number": "1.2",
+          "title": "事件的关系与运算",
+          "printed_page": 7,
+          "pdf_page": 19,
+          "verified": true
+        },
+        {
+          "id": "1.3",
+          "kind": "section",
+          "number": "1.3",
+          "title": "古典概率",
+          "printed_page": 11,
+          "pdf_page": 23,
+          "verified": true,
+          "children": [
+            {
+              "id": "1.3.1",
+              "kind": "section",
+              "number": "1.3.1",
+              "title": "古典概率的定义与计算",
+              "printed_page": 11,
+              "pdf_page": 23,
+              "verified": true
+            },
+            {
+              "id": "1.3.2",
+              "kind": "section",
+              "number": "1.3.2",
+              "title": "概率的性质",
+              "printed_page": 14,
+              "pdf_page": 26,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "1.4",
+          "kind": "section",
+          "number": "1.4",
+          "title": "几何概率",
+          "printed_page": 17,
+          "pdf_page": 29,
+          "verified": true
+        },
+        {
+          "id": "1.5",
+          "kind": "section",
+          "number": "1.5",
+          "title": "统计概率",
+          "printed_page": 18,
+          "pdf_page": 30,
+          "verified": true
+        },
+        {
+          "id": "1.6",
+          "kind": "section",
+          "number": "1.6",
+          "title": "概率的公理化定义",
+          "printed_page": 20,
+          "pdf_page": 32,
+          "verified": true
+        },
+        {
+          "id": "1.7",
+          "kind": "section",
+          "number": "1.7",
+          "title": "拓展例题",
+          "printed_page": 23,
+          "pdf_page": 35,
+          "verified": true,
+          "optional": true
+        },
+        {
+          "id": "exercises-1",
+          "kind": "exercise",
+          "title": "习题 1",
+          "printed_page": 25,
+          "pdf_page": 37,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "kind": "chapter",
+      "number": "第 2 章",
+      "title": "条件概率与独立性",
+      "printed_page": 28,
+      "pdf_page": 40,
+      "verified": true,
+      "children": [
+        {
+          "id": "2.1",
+          "kind": "section",
+          "number": "2.1",
+          "title": "条件概率、乘法定理",
+          "printed_page": 28,
+          "pdf_page": 40,
+          "verified": true
+        },
+        {
+          "id": "2.2",
+          "kind": "section",
+          "number": "2.2",
+          "title": "全概率公式",
+          "printed_page": 31,
+          "pdf_page": 43,
+          "verified": true
+        },
+        {
+          "id": "2.3",
+          "kind": "section",
+          "number": "2.3",
+          "title": "贝叶斯公式",
+          "printed_page": 33,
+          "pdf_page": 45,
+          "verified": true
+        },
+        {
+          "id": "2.4",
+          "kind": "section",
+          "number": "2.4",
+          "title": "事件的独立性",
+          "printed_page": 35,
+          "pdf_page": 47,
+          "verified": true,
+          "children": [
+            {
+              "id": "2.4.1",
+              "kind": "section",
+              "number": "2.4.1",
+              "title": "两个事件的独立性",
+              "printed_page": 35,
+              "pdf_page": 47,
+              "verified": true
+            },
+            {
+              "id": "2.4.2",
+              "kind": "section",
+              "number": "2.4.2",
+              "title": "多个事件的独立性",
+              "printed_page": 37,
+              "pdf_page": 49,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "2.5",
+          "kind": "section",
+          "number": "2.5",
+          "title": "重复独立试验、二项概率公式",
+          "printed_page": 40,
+          "pdf_page": 52,
+          "verified": true
+        },
+        {
+          "id": "2.6",
+          "kind": "section",
+          "number": "2.6",
+          "title": "拓展例题",
+          "printed_page": 45,
+          "pdf_page": 57,
+          "verified": true,
+          "optional": true
+        },
+        {
+          "id": "exercises-2",
+          "kind": "exercise",
+          "title": "习题 2",
+          "printed_page": 46,
+          "pdf_page": 58,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "kind": "chapter",
+      "number": "第 3 章",
+      "title": "随机变量及其分布",
+      "printed_page": 49,
+      "pdf_page": 61,
+      "verified": true,
+      "children": [
+        {
+          "id": "3.1",
+          "kind": "section",
+          "number": "3.1",
+          "title": "随机变量的概念",
+          "printed_page": 49,
+          "pdf_page": 61,
+          "verified": true
+        },
+        {
+          "id": "3.2",
+          "kind": "section",
+          "number": "3.2",
+          "title": "离散型随机变量",
+          "printed_page": 51,
+          "pdf_page": 63,
+          "verified": true,
+          "children": [
+            {
+              "id": "3.2.1",
+              "kind": "section",
+              "number": "3.2.1",
+              "title": "概率分布列",
+              "printed_page": 51,
+              "pdf_page": 63,
+              "verified": true
+            },
+            {
+              "id": "3.2.2",
+              "kind": "section",
+              "number": "3.2.2",
+              "title": "0–1 分布（伯努利分布、两点分布）",
+              "printed_page": 52,
+              "pdf_page": 64,
+              "verified": true
+            },
+            {
+              "id": "3.2.3",
+              "kind": "section",
+              "number": "3.2.3",
+              "title": "二项分布",
+              "printed_page": 52,
+              "pdf_page": 64,
+              "verified": true
+            },
+            {
+              "id": "3.2.4",
+              "kind": "section",
+              "number": "3.2.4",
+              "title": "泊松分布",
+              "printed_page": 54,
+              "pdf_page": 66,
+              "verified": true
+            },
+            {
+              "id": "3.2.5",
+              "kind": "section",
+              "number": "3.2.5",
+              "title": "几何分布",
+              "printed_page": 55,
+              "pdf_page": 67,
+              "verified": true
+            },
+            {
+              "id": "3.2.6",
+              "kind": "section",
+              "number": "3.2.6",
+              "title": "超几何分布",
+              "printed_page": 56,
+              "pdf_page": 68,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "3.3",
+          "kind": "section",
+          "number": "3.3",
+          "title": "随机变量的分布函数",
+          "printed_page": 57,
+          "pdf_page": 69,
+          "verified": true
+        },
+        {
+          "id": "3.4",
+          "kind": "section",
+          "number": "3.4",
+          "title": "连续型随机变量",
+          "printed_page": 59,
+          "pdf_page": 71,
+          "verified": true,
+          "children": [
+            {
+              "id": "3.4.1",
+              "kind": "section",
+              "number": "3.4.1",
+              "title": "连续型随机变量、概率密度",
+              "printed_page": 59,
+              "pdf_page": 71,
+              "verified": true
+            },
+            {
+              "id": "3.4.2",
+              "kind": "section",
+              "number": "3.4.2",
+              "title": "均匀分布",
+              "printed_page": 62,
+              "pdf_page": 74,
+              "verified": true
+            },
+            {
+              "id": "3.4.3",
+              "kind": "section",
+              "number": "3.4.3",
+              "title": "指数分布",
+              "printed_page": 63,
+              "pdf_page": 75,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "3.5",
+          "kind": "section",
+          "number": "3.5",
+          "title": "正态分布",
+          "printed_page": 65,
+          "pdf_page": 77,
+          "verified": true
+        },
+        {
+          "id": "3.6",
+          "kind": "section",
+          "number": "3.6",
+          "title": "随机变量函数的分布",
+          "printed_page": 69,
+          "pdf_page": 81,
+          "verified": true
+        },
+        {
+          "id": "3.7",
+          "kind": "section",
+          "number": "3.7",
+          "title": "拓展例题",
+          "printed_page": 74,
+          "pdf_page": 86,
+          "verified": true,
+          "optional": true,
+          "children": [
+            {
+              "id": "3.7.1",
+              "kind": "section",
+              "number": "3.7.1",
+              "title": "公式法",
+              "printed_page": 74,
+              "pdf_page": 86,
+              "verified": true
+            },
+            {
+              "id": "3.7.2",
+              "kind": "section",
+              "number": "3.7.2",
+              "title": "既非离散型又非连续型的随机变量",
+              "printed_page": 75,
+              "pdf_page": 87,
+              "verified": true
+            },
+            {
+              "id": "3.7.3",
+              "kind": "section",
+              "number": "3.7.3",
+              "title": "服从给定分布函数的随机数的生成",
+              "printed_page": 76,
+              "pdf_page": 88,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "exercises-3",
+          "kind": "exercise",
+          "title": "习题 3",
+          "printed_page": 77,
+          "pdf_page": 89,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "kind": "chapter",
+      "number": "第 4 章",
+      "title": "多维随机变量及其分布",
+      "printed_page": 80,
+      "pdf_page": 92,
+      "verified": true,
+      "children": [
+        {
+          "id": "4.1",
+          "kind": "section",
+          "number": "4.1",
+          "title": "多维随机变量及其分布函数、边缘分布函数",
+          "printed_page": 80,
+          "pdf_page": 92,
+          "verified": true
+        },
+        {
+          "id": "4.2",
+          "kind": "section",
+          "number": "4.2",
+          "title": "二维离散型随机变量",
+          "printed_page": 83,
+          "pdf_page": 95,
+          "verified": true
+        },
+        {
+          "id": "4.3",
+          "kind": "section",
+          "number": "4.3",
+          "title": "二维连续型随机变量",
+          "printed_page": 85,
+          "pdf_page": 97,
+          "verified": true,
+          "children": [
+            {
+              "id": "4.3.1",
+              "kind": "section",
+              "number": "4.3.1",
+              "title": "概率密度及边缘概率密度",
+              "printed_page": 85,
+              "pdf_page": 97,
+              "verified": true
+            },
+            {
+              "id": "4.3.2",
+              "kind": "section",
+              "number": "4.3.2",
+              "title": "二维均匀分布",
+              "printed_page": 87,
+              "pdf_page": 99,
+              "verified": true
+            },
+            {
+              "id": "4.3.3",
+              "kind": "section",
+              "number": "4.3.3",
+              "title": "二维正态分布",
+              "printed_page": 89,
+              "pdf_page": 101,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "4.4",
+          "kind": "section",
+          "number": "4.4",
+          "title": "随机变量的独立性",
+          "printed_page": 90,
+          "pdf_page": 102,
+          "verified": true
+        },
+        {
+          "id": "4.5",
+          "kind": "section",
+          "number": "4.5",
+          "title": "二维随机变量函数的分布",
+          "printed_page": 94,
+          "pdf_page": 106,
+          "verified": true,
+          "children": [
+            {
+              "id": "4.5.1",
+              "kind": "section",
+              "number": "4.5.1",
+              "title": "和的分布",
+              "printed_page": 94,
+              "pdf_page": 106,
+              "verified": true
+            },
+            {
+              "id": "4.5.2",
+              "kind": "section",
+              "number": "4.5.2",
+              "title": "瑞利分布",
+              "printed_page": 100,
+              "pdf_page": 112,
+              "verified": true
+            },
+            {
+              "id": "4.5.3",
+              "kind": "section",
+              "number": "4.5.3",
+              "title": "max{X,Y} 及 min{X,Y} 的分布",
+              "printed_page": 101,
+              "pdf_page": 113,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "4.6",
+          "kind": "section",
+          "number": "4.6",
+          "title": "条件分布",
+          "printed_page": 102,
+          "pdf_page": 114,
+          "verified": true
+        },
+        {
+          "id": "4.7",
+          "kind": "section",
+          "number": "4.7",
+          "title": "拓展例题",
+          "printed_page": 107,
+          "pdf_page": 119,
+          "verified": true,
+          "optional": true,
+          "children": [
+            {
+              "id": "4.7.1",
+              "kind": "section",
+              "number": "4.7.1",
+              "title": "两个随机变量商的分布",
+              "printed_page": 107,
+              "pdf_page": 119,
+              "verified": true
+            },
+            {
+              "id": "4.7.2",
+              "kind": "section",
+              "number": "4.7.2",
+              "title": "二维随机变量变换的分布定理",
+              "printed_page": 108,
+              "pdf_page": 120,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "exercises-4",
+          "kind": "exercise",
+          "title": "习题 4",
+          "printed_page": 110,
+          "pdf_page": 122,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "chapter-5",
+      "kind": "chapter",
+      "number": "第 5 章",
+      "title": "随机变量的数字特征与极限定理",
+      "printed_page": 114,
+      "pdf_page": 126,
+      "verified": true,
+      "children": [
+        {
+          "id": "5.1",
+          "kind": "section",
+          "number": "5.1",
+          "title": "数学期望",
+          "printed_page": 114,
+          "pdf_page": 126,
+          "verified": true,
+          "children": [
+            {
+              "id": "5.1.1",
+              "kind": "section",
+              "number": "5.1.1",
+              "title": "离散型随机变量的数学期望",
+              "printed_page": 114,
+              "pdf_page": 126,
+              "verified": true
+            },
+            {
+              "id": "5.1.2",
+              "kind": "section",
+              "number": "5.1.2",
+              "title": "连续型随机变量的数学期望",
+              "printed_page": 117,
+              "pdf_page": 129,
+              "verified": true
+            },
+            {
+              "id": "5.1.3",
+              "kind": "section",
+              "number": "5.1.3",
+              "title": "随机变量函数的数学期望",
+              "printed_page": 118,
+              "pdf_page": 130,
+              "verified": true
+            },
+            {
+              "id": "5.1.4",
+              "kind": "section",
+              "number": "5.1.4",
+              "title": "数学期望的性质",
+              "printed_page": 121,
+              "pdf_page": 133,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "5.2",
+          "kind": "section",
+          "number": "5.2",
+          "title": "方差",
+          "printed_page": 125,
+          "pdf_page": 137,
+          "verified": true,
+          "children": [
+            {
+              "id": "5.2.1",
+              "kind": "section",
+              "number": "5.2.1",
+              "title": "方差的概念",
+              "printed_page": 125,
+              "pdf_page": 137,
+              "verified": true
+            },
+            {
+              "id": "5.2.2",
+              "kind": "section",
+              "number": "5.2.2",
+              "title": "方差的性质",
+              "printed_page": 127,
+              "pdf_page": 139,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "5.3",
+          "kind": "section",
+          "number": "5.3",
+          "title": "协方差和相关系数、矩",
+          "printed_page": 130,
+          "pdf_page": 142,
+          "verified": true
+        },
+        {
+          "id": "5.4",
+          "kind": "section",
+          "number": "5.4",
+          "title": "大数定律",
+          "printed_page": 136,
+          "pdf_page": 148,
+          "verified": true,
+          "children": [
+            {
+              "id": "5.4.1",
+              "kind": "section",
+              "number": "5.4.1",
+              "title": "切比雪夫不等式",
+              "printed_page": 136,
+              "pdf_page": 148,
+              "verified": true
+            },
+            {
+              "id": "5.4.2",
+              "kind": "section",
+              "number": "5.4.2",
+              "title": "大数定律",
+              "printed_page": 137,
+              "pdf_page": 149,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "5.5",
+          "kind": "section",
+          "number": "5.5",
+          "title": "中心极限定理",
+          "printed_page": 141,
+          "pdf_page": 153,
+          "verified": true
+        },
+        {
+          "id": "5.6",
+          "kind": "section",
+          "number": "5.6",
+          "title": "拓展例题",
+          "printed_page": 144,
+          "pdf_page": 156,
+          "verified": true,
+          "optional": true
+        },
+        {
+          "id": "exercises-5",
+          "kind": "exercise",
+          "title": "习题 5",
+          "printed_page": 146,
+          "pdf_page": 158,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "chapter-6",
+      "kind": "chapter",
+      "number": "第 6 章",
+      "title": "数理统计的基本概念",
+      "printed_page": 150,
+      "pdf_page": 162,
+      "verified": true,
+      "children": [
+        {
+          "id": "6.1",
+          "kind": "section",
+          "number": "6.1",
+          "title": "总体与样本",
+          "printed_page": 150,
+          "pdf_page": 162,
+          "verified": true,
+          "children": [
+            {
+              "id": "6.1.1",
+              "kind": "section",
+              "number": "6.1.1",
+              "title": "数理统计的基本问题",
+              "printed_page": 150,
+              "pdf_page": 162,
+              "verified": true
+            },
+            {
+              "id": "6.1.2",
+              "kind": "section",
+              "number": "6.1.2",
+              "title": "总体",
+              "printed_page": 152,
+              "pdf_page": 164,
+              "verified": true
+            },
+            {
+              "id": "6.1.3",
+              "kind": "section",
+              "number": "6.1.3",
+              "title": "样本",
+              "printed_page": 153,
+              "pdf_page": 165,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "6.2",
+          "kind": "section",
+          "number": "6.2",
+          "title": "直方图与经验分布函数",
+          "printed_page": 155,
+          "pdf_page": 167,
+          "verified": true
+        },
+        {
+          "id": "6.3",
+          "kind": "section",
+          "number": "6.3",
+          "title": "χ² 分布、t 分布和 F 分布",
+          "printed_page": 158,
+          "pdf_page": 170,
+          "verified": true,
+          "children": [
+            {
+              "id": "6.3.1",
+              "kind": "section",
+              "number": "6.3.1",
+              "title": "χ² 分布",
+              "printed_page": 158,
+              "pdf_page": 170,
+              "verified": true
+            },
+            {
+              "id": "6.3.2",
+              "kind": "section",
+              "number": "6.3.2",
+              "title": "t 分布",
+              "printed_page": 159,
+              "pdf_page": 171,
+              "verified": true
+            },
+            {
+              "id": "6.3.3",
+              "kind": "section",
+              "number": "6.3.3",
+              "title": "F 分布",
+              "printed_page": 160,
+              "pdf_page": 172,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "6.4",
+          "kind": "section",
+          "number": "6.4",
+          "title": "统计量及抽样分布",
+          "printed_page": 163,
+          "pdf_page": 175,
+          "verified": true
+        },
+        {
+          "id": "6.5",
+          "kind": "section",
+          "number": "6.5",
+          "title": "拓展例题",
+          "printed_page": 168,
+          "pdf_page": 180,
+          "verified": true,
+          "optional": true
+        },
+        {
+          "id": "exercises-6",
+          "kind": "exercise",
+          "title": "习题 6",
+          "printed_page": 170,
+          "pdf_page": 182,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "chapter-7",
+      "kind": "chapter",
+      "number": "第 7 章",
+      "title": "参数估计",
+      "printed_page": 172,
+      "pdf_page": 184,
+      "verified": true,
+      "children": [
+        {
+          "id": "7.1",
+          "kind": "section",
+          "number": "7.1",
+          "title": "点估计",
+          "printed_page": 172,
+          "pdf_page": 184,
+          "verified": true,
+          "children": [
+            {
+              "id": "7.1.1",
+              "kind": "section",
+              "number": "7.1.1",
+              "title": "矩估计法",
+              "printed_page": 173,
+              "pdf_page": 185,
+              "verified": true
+            },
+            {
+              "id": "7.1.2",
+              "kind": "section",
+              "number": "7.1.2",
+              "title": "最大似然估计法",
+              "printed_page": 176,
+              "pdf_page": 188,
+              "verified": true
+            },
+            {
+              "id": "7.1.3",
+              "kind": "section",
+              "number": "7.1.3",
+              "title": "评定估计量的标准",
+              "printed_page": 181,
+              "pdf_page": 193,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "7.2",
+          "kind": "section",
+          "number": "7.2",
+          "title": "区间估计",
+          "printed_page": 185,
+          "pdf_page": 197,
+          "verified": true,
+          "children": [
+            {
+              "id": "7.2.1",
+              "kind": "section",
+              "number": "7.2.1",
+              "title": "单个正态总体参数的区间估计",
+              "printed_page": 186,
+              "pdf_page": 198,
+              "verified": true
+            },
+            {
+              "id": "7.2.2",
+              "kind": "section",
+              "number": "7.2.2",
+              "title": "两个正态总体参数的区间估计",
+              "printed_page": 189,
+              "pdf_page": 201,
+              "verified": true
+            },
+            {
+              "id": "7.2.3",
+              "kind": "section",
+              "number": "7.2.3",
+              "title": "大样本区间估计",
+              "printed_page": 190,
+              "pdf_page": 202,
+              "verified": true,
+              "optional": true
+            }
+          ]
+        },
+        {
+          "id": "7.3",
+          "kind": "section",
+          "number": "7.3",
+          "title": "拓展例题",
+          "printed_page": 192,
+          "pdf_page": 204,
+          "verified": true,
+          "optional": true
+        },
+        {
+          "id": "exercises-7",
+          "kind": "exercise",
+          "title": "习题 7",
+          "printed_page": 194,
+          "pdf_page": 206,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "chapter-8",
+      "kind": "chapter",
+      "number": "第 8 章",
+      "title": "假设检验",
+      "printed_page": 197,
+      "pdf_page": 209,
+      "verified": true,
+      "children": [
+        {
+          "id": "8.1",
+          "kind": "section",
+          "number": "8.1",
+          "title": "假设检验的基本概念",
+          "printed_page": 197,
+          "pdf_page": 209,
+          "verified": true,
+          "children": [
+            {
+              "id": "8.1.1",
+              "kind": "section",
+              "number": "8.1.1",
+              "title": "问题的提出",
+              "printed_page": 197,
+              "pdf_page": 209,
+              "verified": true
+            },
+            {
+              "id": "8.1.2",
+              "kind": "section",
+              "number": "8.1.2",
+              "title": "假设检验的基本思想",
+              "printed_page": 199,
+              "pdf_page": 211,
+              "verified": true
+            },
+            {
+              "id": "8.1.3",
+              "kind": "section",
+              "number": "8.1.3",
+              "title": "假设检验中的两类错误",
+              "printed_page": 199,
+              "pdf_page": 211,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "8.2",
+          "kind": "section",
+          "number": "8.2",
+          "title": "单个正态总体参数的显著性检验",
+          "printed_page": 200,
+          "pdf_page": 212,
+          "verified": true,
+          "children": [
+            {
+              "id": "8.2.1",
+              "kind": "section",
+              "number": "8.2.1",
+              "title": "u 检验",
+              "printed_page": 201,
+              "pdf_page": 213,
+              "verified": true
+            },
+            {
+              "id": "8.2.2",
+              "kind": "section",
+              "number": "8.2.2",
+              "title": "t 检验",
+              "printed_page": 203,
+              "pdf_page": 215,
+              "verified": true
+            },
+            {
+              "id": "8.2.3",
+              "kind": "section",
+              "number": "8.2.3",
+              "title": "χ² 检验",
+              "printed_page": 205,
+              "pdf_page": 217,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "8.3",
+          "kind": "section",
+          "number": "8.3",
+          "title": "两个正态总体参数的显著性检验",
+          "printed_page": 207,
+          "pdf_page": 219,
+          "verified": true,
+          "children": [
+            {
+              "id": "8.3.1",
+              "kind": "section",
+              "number": "8.3.1",
+              "title": "t 检验（续）",
+              "printed_page": 207,
+              "pdf_page": 219,
+              "verified": true
+            },
+            {
+              "id": "8.3.2",
+              "kind": "section",
+              "number": "8.3.2",
+              "title": "F 检验",
+              "printed_page": 209,
+              "pdf_page": 221,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "8.4",
+          "kind": "section",
+          "number": "8.4",
+          "title": "非参数假设检验",
+          "printed_page": 211,
+          "pdf_page": 223,
+          "verified": true
+        },
+        {
+          "id": "8.5",
+          "kind": "section",
+          "number": "8.5",
+          "title": "拓展例题",
+          "printed_page": 216,
+          "pdf_page": 228,
+          "verified": true,
+          "optional": true
+        },
+        {
+          "id": "exercises-8",
+          "kind": "exercise",
+          "title": "习题 8",
+          "printed_page": 219,
+          "pdf_page": 231,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "chapter-9",
+      "kind": "chapter",
+      "number": "第 9 章",
+      "title": "单因素试验的方差分析及一元正态回归分析",
+      "printed_page": 221,
+      "pdf_page": 233,
+      "verified": true,
+      "optional": true,
+      "children": [
+        {
+          "id": "9.1",
+          "kind": "section",
+          "number": "9.1",
+          "title": "单因素试验的方差分析",
+          "printed_page": 221,
+          "pdf_page": 233,
+          "verified": true
+        },
+        {
+          "id": "9.2",
+          "kind": "section",
+          "number": "9.2",
+          "title": "一元正态回归分析",
+          "printed_page": 230,
+          "pdf_page": 242,
+          "verified": true,
+          "children": [
+            {
+              "id": "9.2.1",
+              "kind": "section",
+              "number": "9.2.1",
+              "title": "一元正态线性回归的数学模型",
+              "printed_page": 230,
+              "pdf_page": 242,
+              "verified": true
+            },
+            {
+              "id": "9.2.2",
+              "kind": "section",
+              "number": "9.2.2",
+              "title": "未知参数的估计",
+              "printed_page": 231,
+              "pdf_page": 243,
+              "verified": true
+            },
+            {
+              "id": "9.2.3",
+              "kind": "section",
+              "number": "9.2.3",
+              "title": "â 和 b̂ 的数学期望与方差以及 σ² 的无偏估计",
+              "printed_page": 233,
+              "pdf_page": 245,
+              "verified": true
+            },
+            {
+              "id": "9.2.4",
+              "kind": "section",
+              "number": "9.2.4",
+              "title": "回归方程的显著性检验",
+              "printed_page": 236,
+              "pdf_page": 248,
+              "verified": true
+            },
+            {
+              "id": "9.2.5",
+              "kind": "section",
+              "number": "9.2.5",
+              "title": "利用回归方程进行预测和控制",
+              "printed_page": 241,
+              "pdf_page": 253,
+              "verified": true
+            },
+            {
+              "id": "9.2.6",
+              "kind": "section",
+              "number": "9.2.6",
+              "title": "一元非线性回归",
+              "printed_page": 244,
+              "pdf_page": 256,
+              "verified": true
+            }
+          ]
+        },
+        {
+          "id": "9.3",
+          "kind": "section",
+          "number": "9.3",
+          "title": "拓展例题",
+          "printed_page": 246,
+          "pdf_page": 258,
+          "verified": true,
+          "optional": true
+        },
+        {
+          "id": "exercises-9",
+          "kind": "exercise",
+          "title": "习题 9",
+          "printed_page": 249,
+          "pdf_page": 261,
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "back_matter": [
+    {
+      "id": "answers",
+      "kind": "back_matter",
+      "title": "部分习题参考答案",
+      "printed_page": 252,
+      "pdf_page": 264,
+      "verified": true
+    },
+    {
+      "id": "appendix-1",
+      "kind": "back_matter",
+      "number": "附录 1",
+      "title": "MATLAB 在概率统计中的应用",
+      "printed_page": 261,
+      "pdf_page": 273,
+      "verified": true
+    },
+    {
+      "id": "appendix-2",
+      "kind": "back_matter",
+      "number": "附录 2",
+      "title": "其他常用分布简介",
+      "printed_page": 266,
+      "pdf_page": 278,
+      "verified": true
+    },
+    {
+      "id": "appendix-3",
+      "kind": "back_matter",
+      "number": "附录 3",
+      "title": "汉英词汇对照",
+      "printed_page": 272,
+      "pdf_page": 284,
+      "verified": true
+    },
+    {
+      "id": "tables",
+      "kind": "back_matter",
+      "title": "附表",
+      "printed_page": 277,
+      "pdf_page": 289,
+      "verified": true,
+      "children": [
+        {
+          "id": "table-1",
+          "kind": "table",
+          "number": "附表 1",
+          "title": "泊松分布累积概率值表",
+          "printed_page": 277,
+          "pdf_page": 289,
+          "verified": true
+        },
+        {
+          "id": "table-2",
+          "kind": "table",
+          "number": "附表 2",
+          "title": "标准正态分布函数值表",
+          "printed_page": 278,
+          "pdf_page": 290,
+          "verified": true
+        },
+        {
+          "id": "table-3",
+          "kind": "table",
+          "number": "附表 3",
+          "title": "χ² 分布表",
+          "printed_page": 280,
+          "pdf_page": 292,
+          "verified": true
+        },
+        {
+          "id": "table-4",
+          "kind": "table",
+          "number": "附表 4",
+          "title": "t 分布表",
+          "printed_page": 282,
+          "pdf_page": 294,
+          "verified": true
+        },
+        {
+          "id": "table-5",
+          "kind": "table",
+          "number": "附表 5",
+          "title": "F 分布表",
+          "printed_page": 284,
+          "pdf_page": 296,
+          "verified": true
+        },
+        {
+          "id": "table-6",
+          "kind": "table",
+          "number": "附表 6",
+          "title": "相关系数检验表",
+          "printed_page": 291,
+          "pdf_page": 303,
+          "verified": true
+        }
+      ]
+    },
+    {
+      "id": "references",
+      "kind": "back_matter",
+      "title": "参考文献",
+      "printed_page": 292,
+      "pdf_page": 304,
+      "verified": true
+    }
+  ]
+}

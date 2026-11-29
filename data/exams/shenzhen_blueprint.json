@@ -1,0 +1,4940 @@
+{
+  "schema_version": 1,
+  "campus": "哈尔滨工业大学（深圳）",
+  "exams": [
+    {
+      "year": 2017,
+      "source_type": "真题",
+      "source_file": "深圳/17-概率论-深圳-试题.pdf",
+      "fabricated_options": false,
+      "notes": [
+        "原卷共 4 页，卷首表格预印至“十”，实际题号止于“七”。",
+        "总分 70 由两个题型小计和五道解答分值加总。"
+      ],
+      "question_count": 15,
+      "declared_total": 70,
+      "printed_total": null,
+      "total_source": "由可见分值相加",
+      "accounted_points": 70,
+      "verified": false,
+      "number_and_points_verified": true,
+      "sections": [
+        {
+          "type": "填空题",
+          "count": 5,
+          "points": 15,
+          "verified": true
+        },
+        {
+          "type": "选择题",
+          "count": 5,
+          "points": 15,
+          "verified": true
+        },
+        {
+          "type": "解答题",
+          "count": 5,
+          "points": 40,
+          "verified": true
+        }
+      ],
+      "items": [
+        {
+          "id": "2017-F1",
+          "number": "1",
+          "type": "填空题",
+          "points": 3,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.1"
+          ],
+          "tags": [
+            "条件概率",
+            "事件的关系与运算"
+          ],
+          "method": "用对立事件的条件概率关系简化",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2017-F2",
+          "number": "2",
+          "type": "填空题",
+          "points": 3,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.2",
+            "5.1"
+          ],
+          "tags": [
+            "泊松分布",
+            "数学期望"
+          ],
+          "method": "由指定点概率联系泊松参数，再写二阶矩",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": [
+            "题面可辨，材料未另给参数范围。本蓝图仅记录考点，不将此题用作可唯一判分的题源。"
+          ]
+        },
+        {
+          "id": "2017-F3",
+          "number": "3",
+          "type": "填空题",
+          "points": 3,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.5",
+            "3.4"
+          ],
+          "tags": [
+            "随机变量函数的分布",
+            "指数分布"
+          ],
+          "method": "对独立指数变量的最小值写生存函数",
+          "difficulty": "未判定",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": false,
+          "notes": [
+            "PDF 第 1 页概率式中最小值的比较阈值未见可辨字符。题号及 3 分可核，原式待核。"
+          ],
+          "human_review": {
+            "confirmed": true,
+            "decision": "用户确认原件缺失阈值，保留未核定。"
+          }
+        },
+        {
+          "id": "2017-F4",
+          "number": "4",
+          "type": "填空题",
+          "points": 3,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.1",
+            "4.4"
+          ],
+          "tags": [
+            "二维正态分布",
+            "数学期望",
+            "独立性"
+          ],
+          "method": "用二维正态零相关的独立性计算乘积期望",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2017-F5",
+          "number": "5",
+          "type": "填空题",
+          "points": 3,
+          "chapter_id": "chapter-1",
+          "chapter_title": "随机事件与概率",
+          "section_ids": [
+            "1.4"
+          ],
+          "tags": [
+            "几何概率"
+          ],
+          "method": "在单位正方形上截取两数和事件区域",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2017-C1",
+          "number": "1",
+          "type": "选择题",
+          "points": 3,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.4"
+          ],
+          "tags": [
+            "独立性"
+          ],
+          "method": "判断事件运算是否保持独立",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2017-C2",
+          "number": "2",
+          "type": "选择题",
+          "points": 3,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.3"
+          ],
+          "tags": [
+            "分布函数"
+          ],
+          "method": "检查分布函数的基本性质",
+          "difficulty": "基础",
+          "source_pages": [
+            1,
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2017-C3",
+          "number": "3",
+          "type": "选择题",
+          "points": 3,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.4",
+            "5.2",
+            "5.3"
+          ],
+          "tags": [
+            "切比雪夫不等式",
+            "方差与协方差"
+          ],
+          "method": "先计算线性组合的方差，再估计概率下界",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2017-C4",
+          "number": "4",
+          "type": "选择题",
+          "points": 3,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.3"
+          ],
+          "tags": [
+            "方差与协方差"
+          ],
+          "method": "用正反面次数的线性关系判断相关系数",
+          "difficulty": "基础",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2017-C5",
+          "number": "5",
+          "type": "选择题",
+          "points": 3,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.5",
+            "3.2"
+          ],
+          "tags": [
+            "条件概率",
+            "二项分布",
+            "泊松分布"
+          ],
+          "method": "区分给定总数的条件二项模型与边缘计数",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2017-D3",
+          "number": "三",
+          "type": "解答题",
+          "points": 9,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.2",
+            "2.3",
+            "1.3"
+          ],
+          "tags": [
+            "全概率公式与贝叶斯公式",
+            "古典概率"
+          ],
+          "method": "按转移到乙箱的物品组成分组，求顺向与反向条件概率",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2017-D4",
+          "number": "四",
+          "type": "解答题",
+          "points": 9,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.2",
+            "4.5",
+            "5.1"
+          ],
+          "tags": [
+            "联合与边缘分布",
+            "随机变量函数的分布",
+            "数学期望"
+          ],
+          "method": "用边缘概率和乘积矩确定联合分布列，再求和事件和最大值期望",
+          "difficulty": "较难",
+          "source_pages": [
+            3
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2017-D5",
+          "number": "五",
+          "type": "解答题",
+          "points": 9,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.6",
+            "3.3",
+            "2.5"
+          ],
+          "tags": [
+            "随机变量函数的分布",
+            "分布函数",
+            "独立性"
+          ],
+          "method": "分段积分并换元，再用对立事件计算重复观测概率",
+          "difficulty": "较难",
+          "source_pages": [
+            3
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2017-D6",
+          "number": "六",
+          "type": "解答题",
+          "points": 8,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.3",
+            "4.4",
+            "4.5"
+          ],
+          "tags": [
+            "联合与边缘分布",
+            "独立性",
+            "随机变量函数的分布"
+          ],
+          "method": "对三角形支撑域积分，检验独立性并推导和的密度",
+          "difficulty": "较难",
+          "source_pages": [
+            4
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2017-D7",
+          "number": "七",
+          "type": "解答题",
+          "points": 5,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.6",
+            "4.3"
+          ],
+          "tags": [
+            "条件分布",
+            "联合与边缘分布"
+          ],
+          "method": "从边缘与条件密度还原联合密度，反向求给定条件下概率",
+          "difficulty": "较难",
+          "source_pages": [
+            4
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        }
+      ],
+      "visual_check": {
+        "page_count": 4,
+        "question_pages": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "pages": [
+          {
+            "page": 1,
+            "role": "试题",
+            "visible_question_ids": [
+              "2017-F1",
+              "2017-F2",
+              "2017-F3",
+              "2017-F4",
+              "2017-F5",
+              "2017-C1",
+              "2017-C2"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2017-F1",
+                "2017-F2",
+                "2017-F3",
+                "2017-F4",
+                "2017-F5",
+                "2017-C1",
+                "2017-C2"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2017-F1",
+                "2017-F2",
+                "2017-F3",
+                "2017-F4",
+                "2017-F5",
+                "2017-C1",
+                "2017-C2"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 2,
+            "role": "试题",
+            "visible_question_ids": [
+              "2017-C3",
+              "2017-C4",
+              "2017-C5",
+              "2017-D3"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2017-C3",
+                "2017-C4",
+                "2017-C5",
+                "2017-D3"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2017-C3",
+                "2017-C4",
+                "2017-C5",
+                "2017-D3"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 3,
+            "role": "试题",
+            "visible_question_ids": [
+              "2017-D4",
+              "2017-D5"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2017-D4",
+                "2017-D5"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2017-D4",
+                "2017-D5"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 4,
+            "role": "试题",
+            "visible_question_ids": [
+              "2017-D6",
+              "2017-D7"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2017-D6",
+                "2017-D7"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2017-D6",
+                "2017-D7"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          }
+        ],
+        "review_method": "PyMuPDF 逐页渲染。本机视觉模型做两次互不传递结果的检查，以可读卷面复核编号、分值和考点。"
+      },
+      "comparison_notes": [
+        "2017 年填空与选择均为 5 题×3 分，客观题合计 30 分，另有 5 道解答共 40 分。",
+        "2019 年沿用 15＋15＋40。2021 年官方 A 卷为 100 分（20＋10＋70）。",
+        "2023 年回忆材料为 20＋10＋40。2024、2025 年为 10＋10＋50。",
+        "2017 年可辨解答集中于古典计数、条件概率、一维和二维分布。只据这 4 页描述，不外推现行考试范围。"
+      ]
+    },
+    {
+      "year": 2019,
+      "source_type": "真题",
+      "source_file": "深圳/19-概率论-深圳-试题（含答案）.pdf",
+      "fabricated_options": false,
+      "notes": [
+        "资料为扫描版合集。PDF 第 1–3 页是试题，PDF 第 4–11 页为参考解答，整页不纳入统计。",
+        "填空与选择各题 3 分，解答 5 题每题 8 分，合计 70 分。",
+        "解答题七允许用 e 或 e⁻¹ 保留精确形式，题面同时给近似值。"
+      ],
+      "question_count": 15,
+      "declared_total": 70,
+      "printed_total": null,
+      "total_source": "由可见分值相加",
+      "accounted_points": 70,
+      "verified": true,
+      "number_and_points_verified": true,
+      "sections": [
+        {
+          "type": "填空题",
+          "count": 5,
+          "points": 15,
+          "verified": true
+        },
+        {
+          "type": "选择题",
+          "count": 5,
+          "points": 15,
+          "verified": true
+        },
+        {
+          "type": "解答题",
+          "count": 5,
+          "points": 40,
+          "verified": true
+        }
+      ],
+      "items": [
+        {
+          "id": "2019-F1",
+          "number": "1",
+          "type": "填空题",
+          "points": 3,
+          "chapter_id": "chapter-1",
+          "chapter_title": "随机事件与概率",
+          "section_ids": [
+            "1.2"
+          ],
+          "tags": [
+            "事件的关系与运算"
+          ],
+          "method": "由并事件与补事件的概率反推交事件",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-F2",
+          "number": "2",
+          "type": "填空题",
+          "points": 3,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.6"
+          ],
+          "tags": [
+            "随机变量函数的分布"
+          ],
+          "method": "由均匀变量的单调平方变换求密度",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-F3",
+          "number": "3",
+          "type": "填空题",
+          "points": 3,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.4",
+            "5.1"
+          ],
+          "tags": [
+            "指数分布",
+            "数学期望"
+          ],
+          "method": "用二阶矩确定指数参数，再求尾概率",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-F4",
+          "number": "4",
+          "type": "填空题",
+          "points": 3,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.3",
+            "4.1"
+          ],
+          "tags": [
+            "二维正态分布",
+            "方差与协方差"
+          ],
+          "method": "用线性变换求相关系数",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-F5",
+          "number": "5",
+          "type": "填空题",
+          "points": 3,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.5",
+            "2.5"
+          ],
+          "tags": [
+            "中心极限定理",
+            "二项分布"
+          ],
+          "method": "陈述棣莫弗–拉普拉斯中心极限定理",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-C1",
+          "number": "1",
+          "type": "选择题",
+          "points": 3,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.4",
+            "4.4",
+            "5.3"
+          ],
+          "tags": [
+            "独立性",
+            "方差与协方差"
+          ],
+          "method": "辨别事件独立、变量独立和不相关的条件",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-C2",
+          "number": "2",
+          "type": "选择题",
+          "points": 3,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.1",
+            "4.4"
+          ],
+          "tags": [
+            "联合与边缘分布",
+            "分布函数",
+            "独立性"
+          ],
+          "method": "检查联合分布、边缘分布和独立的关系",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-C3",
+          "number": "3",
+          "type": "选择题",
+          "points": 3,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.4",
+            "5.5"
+          ],
+          "tags": [
+            "大数定律",
+            "中心极限定理"
+          ],
+          "method": "区分样本矩依概率收敛和标准化和的分布收敛",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-C4",
+          "number": "4",
+          "type": "选择题",
+          "points": 3,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.4"
+          ],
+          "tags": [
+            "切比雪夫不等式"
+          ],
+          "method": "检查不等式的正确中心和概率下界",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-C5",
+          "number": "5",
+          "type": "选择题",
+          "points": 3,
+          "chapter_id": "chapter-6",
+          "chapter_title": "数理统计的基本概念",
+          "section_ids": [
+            "6.4",
+            "6.3"
+          ],
+          "tags": [
+            "抽样分布",
+            "自由度"
+          ],
+          "method": "判定正态样本均值和样本方差构造的统计量分布",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-D3",
+          "number": "三",
+          "type": "解答题",
+          "points": 8,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.2",
+            "4.6",
+            "5.3"
+          ],
+          "tags": [
+            "联合与边缘分布",
+            "条件分布",
+            "方差与协方差"
+          ],
+          "method": "按联合分布列逐项求边缘、乘积矩、相关及条件概率",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-D4",
+          "number": "四",
+          "type": "解答题",
+          "points": 8,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.3",
+            "4.4",
+            "4.5"
+          ],
+          "tags": [
+            "联合与边缘分布",
+            "独立性",
+            "随机变量函数的分布",
+            "数学期望"
+          ],
+          "method": "积分求边缘、和的密度与最小值期望",
+          "difficulty": "较难",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-D5",
+          "number": "五",
+          "type": "解答题",
+          "points": 8,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.5",
+            "5.1",
+            "5.2"
+          ],
+          "tags": [
+            "正态分布",
+            "方差与协方差"
+          ],
+          "method": "算独立正态需求之和，再用给定正态表值反求库存",
+          "difficulty": "中等",
+          "source_pages": [
+            2,
+            3
+          ],
+          "provided_quantiles": [
+            "直接给定标准正态分布函数值 Φ(z)"
+          ],
+          "quantile_evidence": {
+            "直接给定标准正态分布函数值 Φ(z)": [
+              "Φ(2.33)≈0.99"
+            ]
+          },
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-D6",
+          "number": "六",
+          "type": "解答题",
+          "points": 8,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.1"
+          ],
+          "tags": [
+            "矩估计",
+            "最大似然估计"
+          ],
+          "method": "计算离散总体矩估计并最大化样本似然",
+          "difficulty": "较难",
+          "source_pages": [
+            3
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2019-D7",
+          "number": "七",
+          "type": "解答题",
+          "points": 8,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.2",
+            "2.3",
+            "2.4",
+            "3.2"
+          ],
+          "tags": [
+            "全概率公式与贝叶斯公式",
+            "独立性",
+            "泊松分布"
+          ],
+          "method": "对有虫和无虫分组，再由零卵反推来过昆虫的概率",
+          "difficulty": "较难",
+          "source_pages": [
+            3
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        }
+      ],
+      "visual_check": {
+        "page_count": 11,
+        "question_pages": [
+          1,
+          2,
+          3
+        ],
+        "pages": [
+          {
+            "page": 1,
+            "role": "试题",
+            "visible_question_ids": [
+              "2019-F1",
+              "2019-F2",
+              "2019-F3",
+              "2019-F4",
+              "2019-F5",
+              "2019-C1",
+              "2019-C2"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2019-F1",
+                "2019-F2",
+                "2019-F3",
+                "2019-F4",
+                "2019-F5",
+                "2019-C1",
+                "2019-C2"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2019-F1",
+                "2019-F2",
+                "2019-F3",
+                "2019-F4",
+                "2019-F5",
+                "2019-C1",
+                "2019-C2"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 2,
+            "role": "试题",
+            "visible_question_ids": [
+              "2019-C3",
+              "2019-C4",
+              "2019-C5",
+              "2019-D3",
+              "2019-D4",
+              "2019-D5"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2019-C3",
+                "2019-C4",
+                "2019-C5",
+                "2019-D3",
+                "2019-D4",
+                "2019-D5"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2019-C3",
+                "2019-C4",
+                "2019-C5",
+                "2019-D3",
+                "2019-D4",
+                "2019-D5"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 3,
+            "role": "试题",
+            "visible_question_ids": [
+              "2019-D6",
+              "2019-D7"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2019-D6",
+                "2019-D7"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2019-D6",
+                "2019-D7"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 4,
+            "role": "参考解答，未采用",
+            "visible_question_ids": [],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题答混排"
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题答混排"
+            }
+          },
+          {
+            "page": 5,
+            "role": "参考解答，未采用",
+            "visible_question_ids": [],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页"
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题答混排"
+            }
+          },
+          {
+            "page": 6,
+            "role": "参考解答，未采用",
+            "visible_question_ids": [],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "答案页"
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题答混排"
+            }
+          },
+          {
+            "page": 7,
+            "role": "参考解答，未采用",
+            "visible_question_ids": [],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题答混排"
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题答混排"
+            }
+          },
+          {
+            "page": 8,
+            "role": "参考解答，未采用",
+            "visible_question_ids": [],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题答混排"
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题答混排"
+            }
+          },
+          {
+            "page": 9,
+            "role": "参考解答，未采用",
+            "visible_question_ids": [],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题答混排"
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题答混排"
+            }
+          },
+          {
+            "page": 10,
+            "role": "参考解答，未采用",
+            "visible_question_ids": [],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题答混排"
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题答混排"
+            }
+          },
+          {
+            "page": 11,
+            "role": "参考解答，未采用",
+            "visible_question_ids": [],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "答案页"
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题答混排"
+            }
+          }
+        ],
+        "review_method": "PyMuPDF 逐页渲染。本机视觉模型做两次互不传递结果的检查，以可读卷面复核编号、分值和考点。"
+      }
+    },
+    {
+      "year": 2021,
+      "source_type": "真题",
+      "source_file": "深圳/21-概率论-深圳-试题.pdf",
+      "fabricated_options": false,
+      "notes": [
+        "A 卷封面明确写总分 100 分。PDF 第 3 页统一说明 7 道解答各 10 分。",
+        "试卷写明闭卷、120 分钟，封面未单独注明能否使用计算器。"
+      ],
+      "question_count": 22,
+      "declared_total": 100,
+      "printed_total": 100,
+      "total_source": "卷首印明",
+      "accounted_points": 100,
+      "verified": true,
+      "number_and_points_verified": true,
+      "sections": [
+        {
+          "type": "填空题",
+          "count": 10,
+          "points": 20,
+          "verified": true
+        },
+        {
+          "type": "选择题",
+          "count": 5,
+          "points": 10,
+          "verified": true
+        },
+        {
+          "type": "解答题",
+          "count": 7,
+          "points": 70,
+          "verified": true
+        }
+      ],
+      "items": [
+        {
+          "id": "2021-F1",
+          "number": "1",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-1",
+          "chapter_title": "随机事件与概率",
+          "section_ids": [
+            "1.2"
+          ],
+          "tags": [
+            "事件的关系与运算"
+          ],
+          "method": "计算并事件及恰好一事件发生的概率",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-F2",
+          "number": "2",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-1",
+          "chapter_title": "随机事件与概率",
+          "section_ids": [
+            "1.4"
+          ],
+          "tags": [
+            "几何概率"
+          ],
+          "method": "画等待时长所对应的样本区域并算面积",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-F3",
+          "number": "3",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.5"
+          ],
+          "tags": [
+            "独立性",
+            "重复独立试验"
+          ],
+          "method": "按首次成功的回合奇偶写概率并求和",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-F4",
+          "number": "4",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.1",
+            "5.2",
+            "4.4"
+          ],
+          "tags": [
+            "二维正态分布",
+            "独立性",
+            "数学期望",
+            "方差与协方差"
+          ],
+          "method": "用正态零相关的独立性简化乘积矩及差的方差",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-F5",
+          "number": "5",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.4",
+            "2.5"
+          ],
+          "tags": [
+            "切比雪夫不等式",
+            "二项分布"
+          ],
+          "method": "以伯努利频率方差反求样本量下界",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-F6",
+          "number": "6",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.1"
+          ],
+          "tags": [
+            "矩估计",
+            "最大似然估计"
+          ],
+          "method": "由均匀总体样本求两个估计量",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-F7",
+          "number": "7",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-6",
+          "chapter_title": "数理统计的基本概念",
+          "section_ids": [
+            "6.4",
+            "3.5"
+          ],
+          "tags": [
+            "抽样分布",
+            "正态分布"
+          ],
+          "method": "由标准化后的样本均值反推总体参数",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-F8",
+          "number": "8",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.5",
+            "5.1"
+          ],
+          "tags": [
+            "随机变量函数的分布",
+            "数学期望"
+          ],
+          "method": "用独立性计算最大值事件，利用和不变计算期望",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-F9",
+          "number": "9",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-6",
+          "chapter_title": "数理统计的基本概念",
+          "section_ids": [
+            "6.4",
+            "6.3"
+          ],
+          "tags": [
+            "抽样分布",
+            "自由度"
+          ],
+          "method": "分别判定平方标准正态与离差平方和的自由度",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-F10",
+          "number": "10",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-1",
+          "chapter_title": "随机事件与概率",
+          "section_ids": [
+            "1.6"
+          ],
+          "tags": [
+            "概率公理"
+          ],
+          "method": "补全概率的非负性和可列可加性",
+          "difficulty": "基础",
+          "source_pages": [
+            1,
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-C1",
+          "number": "1",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.4",
+            "1.2"
+          ],
+          "tags": [
+            "独立性",
+            "事件的关系与运算"
+          ],
+          "method": "核对交事件概率界及独立成立条件",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-C2",
+          "number": "2",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.3",
+            "4.5"
+          ],
+          "tags": [
+            "分布函数",
+            "随机变量函数的分布"
+          ],
+          "method": "辨别分布函数与密度的运算封闭性",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-C3",
+          "number": "3",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.3",
+            "5.2",
+            "4.4"
+          ],
+          "tags": [
+            "方差与协方差",
+            "独立性"
+          ],
+          "method": "比对期望乘积、独立与方差最小化等命题",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-C4",
+          "number": "4",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.5",
+            "5.4",
+            "2.5"
+          ],
+          "tags": [
+            "中心极限定理",
+            "大数定律",
+            "二项分布"
+          ],
+          "method": "识别伯努利和的正态近似与样本矩依概率极限",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-C5",
+          "number": "5",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.1",
+            "6.4"
+          ],
+          "tags": [
+            "无偏估计",
+            "样本方差",
+            "泊松分布"
+          ],
+          "method": "比较泊松总体均值与方差的候选估计量",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-D3",
+          "number": "三",
+          "type": "解答题",
+          "points": 10,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.2",
+            "2.3"
+          ],
+          "tags": [
+            "全概率公式与贝叶斯公式"
+          ],
+          "method": "按发送符号分组，用接收结果反推发送符号",
+          "difficulty": "中等",
+          "source_pages": [
+            3
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-D4",
+          "number": "四",
+          "type": "解答题",
+          "points": 10,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.5",
+            "3.4",
+            "5.1"
+          ],
+          "tags": [
+            "随机变量函数的分布",
+            "指数分布",
+            "数学期望",
+            "方差与协方差"
+          ],
+          "method": "对两个独立指数变量做卷积并计算分布函数和矩",
+          "difficulty": "中等",
+          "source_pages": [
+            4
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-D5",
+          "number": "五",
+          "type": "解答题",
+          "points": 10,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.6",
+            "4.3"
+          ],
+          "tags": [
+            "条件分布",
+            "联合与边缘分布"
+          ],
+          "method": "由条件密度和边缘密度构造联合密度，积分求边缘与事件概率",
+          "difficulty": "较难",
+          "source_pages": [
+            5
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-D6",
+          "number": "六",
+          "type": "解答题",
+          "points": 10,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.3",
+            "5.2",
+            "2.4"
+          ],
+          "tags": [
+            "方差与协方差",
+            "数学期望",
+            "独立性"
+          ],
+          "method": "把事件表示成指示变量，用相关界证明联合概率偏差界",
+          "difficulty": "较难",
+          "source_pages": [
+            6
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-D7",
+          "number": "七",
+          "type": "解答题",
+          "points": 10,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.1",
+            "3.6"
+          ],
+          "tags": [
+            "最大似然估计",
+            "随机变量函数的分布",
+            "正态分布"
+          ],
+          "method": "对数变换为正态，写均值和方差的似然估计",
+          "difficulty": "较难",
+          "source_pages": [
+            7
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-D8",
+          "number": "八",
+          "type": "解答题",
+          "points": 10,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.2",
+            "6.4"
+          ],
+          "tags": [
+            "置信区间",
+            "抽样分布",
+            "自由度"
+          ],
+          "method": "同一样本分别用 Z 与 t 构造已知和未知方差时的双侧区间",
+          "difficulty": "中等",
+          "source_pages": [
+            8
+          ],
+          "provided_quantiles": [
+            "直接给定 Z 临界值",
+            "直接给定 t 临界值及自由度"
+          ],
+          "quantile_evidence": {
+            "直接给定 Z 临界值": [
+              "P(Z>1.96)=0.025"
+            ],
+            "直接给定 t 临界值及自由度": [
+              "P(T₉>2.262)=0.025",
+              "P(T₈>2.306)=0.025"
+            ]
+          },
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2021-D9",
+          "number": "九",
+          "type": "解答题",
+          "points": 10,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.4",
+            "3.2",
+            "4.5"
+          ],
+          "tags": [
+            "指数分布",
+            "泊松分布",
+            "随机变量函数的分布"
+          ],
+          "method": "由零次故障求等待时间分布，或按两次等待时间判定恰好一次",
+          "difficulty": "较难",
+          "source_pages": [
+            9
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        }
+      ],
+      "visual_check": {
+        "page_count": 9,
+        "question_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "pages": [
+          {
+            "page": 1,
+            "role": "试题",
+            "visible_question_ids": [
+              "2021-F1",
+              "2021-F2",
+              "2021-F3",
+              "2021-F4",
+              "2021-F5",
+              "2021-F6",
+              "2021-F7",
+              "2021-F8",
+              "2021-F9",
+              "2021-F10"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-F1",
+                "2021-F2",
+                "2021-F3",
+                "2021-F4",
+                "2021-F5",
+                "2021-F6",
+                "2021-F7",
+                "2021-F8",
+                "2021-F9",
+                "2021-F10"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {},
+              "observed_printed_total": "总分100分"
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-F1",
+                "2021-F2",
+                "2021-F3",
+                "2021-F4",
+                "2021-F5",
+                "2021-F6",
+                "2021-F7",
+                "2021-F8",
+                "2021-F9",
+                "2021-F10"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {},
+              "observed_printed_total": 100
+            }
+          },
+          {
+            "page": 2,
+            "role": "试题",
+            "visible_question_ids": [
+              "2021-C1",
+              "2021-C2",
+              "2021-C3",
+              "2021-C4",
+              "2021-C5"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-C1",
+                "2021-C2",
+                "2021-C3",
+                "2021-C4",
+                "2021-C5"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-C1",
+                "2021-C2",
+                "2021-C3",
+                "2021-C4",
+                "2021-C5"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 3,
+            "role": "试题",
+            "visible_question_ids": [
+              "2021-D3"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D3"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D3"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 4,
+            "role": "试题",
+            "visible_question_ids": [
+              "2021-D4"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D4"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D4"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 5,
+            "role": "试题",
+            "visible_question_ids": [
+              "2021-D5"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D5"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D5"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 6,
+            "role": "试题",
+            "visible_question_ids": [
+              "2021-D6"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D6"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D6"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 7,
+            "role": "试题",
+            "visible_question_ids": [
+              "2021-D7"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D7"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D7"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 8,
+            "role": "试题",
+            "visible_question_ids": [
+              "2021-D8"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D8"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D8"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 9,
+            "role": "试题",
+            "visible_question_ids": [
+              "2021-D9"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D9"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2021-D9"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          }
+        ],
+        "review_method": "PyMuPDF 逐页渲染。本机视觉模型做两次互不传递结果的检查，以可读卷面复核编号、分值和考点。"
+      }
+    },
+    {
+      "year": 2023,
+      "source_type": "回忆版",
+      "source_file": "深圳/23-概率论-深圳-试题（回忆版）.pdf",
+      "fabricated_options": false,
+      "notes": [
+        "考后回忆版，汇总仅反映这份回忆材料。题干与选项未必与原卷一致。",
+        "封面明确写闭卷、120 分钟、禁用计算器、满分 70 分。"
+      ],
+      "question_count": 21,
+      "declared_total": 70,
+      "printed_total": 70,
+      "total_source": "卷首印明",
+      "accounted_points": 70,
+      "verified": true,
+      "number_and_points_verified": true,
+      "sections": [
+        {
+          "type": "填空题",
+          "count": 10,
+          "points": 20,
+          "verified": true
+        },
+        {
+          "type": "选择题",
+          "count": 5,
+          "points": 10,
+          "verified": true
+        },
+        {
+          "type": "解答题",
+          "count": 6,
+          "points": 40,
+          "verified": true
+        }
+      ],
+      "items": [
+        {
+          "id": "2023-F1",
+          "number": "1",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.1",
+            "1.2"
+          ],
+          "tags": [
+            "条件概率",
+            "事件的关系与运算"
+          ],
+          "method": "用互斥关系确定条件事件内的交集",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-F2",
+          "number": "2",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.3",
+            "2.4"
+          ],
+          "tags": [
+            "方差与协方差",
+            "独立性"
+          ],
+          "method": "用交事件和并事件的指示变量求相关系数",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-F3",
+          "number": "3",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.1"
+          ],
+          "tags": [
+            "点估计"
+          ],
+          "method": "把样本次品比例外推至整批数量",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-F4",
+          "number": "4",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.2",
+            "2.5"
+          ],
+          "tags": [
+            "二项分布",
+            "方差与协方差"
+          ],
+          "method": "把样本中等于指定值的个数作为二项计数",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-F5",
+          "number": "5",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.2",
+            "4.5"
+          ],
+          "tags": [
+            "泊松分布",
+            "随机变量函数的分布"
+          ],
+          "method": "用独立泊松和表示样本均值的尾概率",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-F6",
+          "number": "6",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.1",
+            "4.5"
+          ],
+          "tags": [
+            "数学期望",
+            "随机变量函数的分布"
+          ],
+          "method": "改写最大最小值的乘积再求期望",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-F7",
+          "number": "7",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.4"
+          ],
+          "tags": [
+            "切比雪夫不等式"
+          ],
+          "method": "以给定方差估计中心区间概率下界",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-F8",
+          "number": "8",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.2"
+          ],
+          "tags": [
+            "置信区间"
+          ],
+          "method": "使用给定 Z 分位数，构造已知方差时的双侧区间",
+          "difficulty": "基础",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [
+            "直接给定 Z 临界值"
+          ],
+          "quantile_evidence": {
+            "直接给定 Z 临界值": [
+              "z₀.₀₅=1.64",
+              "z₀.₀₂₅=1.96"
+            ]
+          },
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-F9",
+          "number": "9",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.6",
+            "4.3"
+          ],
+          "tags": [
+            "条件分布",
+            "联合与边缘分布"
+          ],
+          "method": "对给定连续变量的条件密度积分",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-F10",
+          "number": "10",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.1",
+            "3.2"
+          ],
+          "tags": [
+            "无偏估计",
+            "泊松分布",
+            "数学期望"
+          ],
+          "method": "对泊松变量的幂次函数求期望，反推常数",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-C1",
+          "number": "1",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-1",
+          "chapter_title": "随机事件与概率",
+          "section_ids": [
+            "1.2"
+          ],
+          "tags": [
+            "事件的关系与运算"
+          ],
+          "method": "用补集、交集与并集运算化简事件",
+          "difficulty": "基础",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-C2",
+          "number": "2",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.4",
+            "3.3"
+          ],
+          "tags": [
+            "独立性",
+            "分布函数"
+          ],
+          "method": "判别事件独立、互斥和分布函数性质",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-C3",
+          "number": "3",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-6",
+          "chapter_title": "数理统计的基本概念",
+          "section_ids": [
+            "6.4"
+          ],
+          "tags": [
+            "统计量"
+          ],
+          "method": "判断统计量的表达式是否含未知总体参数",
+          "difficulty": "基础",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-C4",
+          "number": "4",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.4",
+            "2.1"
+          ],
+          "tags": [
+            "独立性",
+            "条件概率"
+          ],
+          "method": "利用改动后的事件和另一事件独立，反推子事件概率",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-C5",
+          "number": "5",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-6",
+          "chapter_title": "数理统计的基本概念",
+          "section_ids": [
+            "6.4",
+            "6.3"
+          ],
+          "tags": [
+            "样本方差",
+            "抽样分布",
+            "自由度"
+          ],
+          "method": "用卡方抽样分布计算样本方差的方差",
+          "difficulty": "中等",
+          "source_pages": [
+            3
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-D3",
+          "number": "三",
+          "type": "解答题",
+          "points": 7,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.6",
+            "3.3"
+          ],
+          "tags": [
+            "随机变量函数的分布",
+            "分布函数"
+          ],
+          "method": "求平方变换后离散分布函数的跳点及跳跃量",
+          "difficulty": "中等",
+          "source_pages": [
+            3
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-D4",
+          "number": "四",
+          "type": "解答题",
+          "points": 7,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.5",
+            "4.3"
+          ],
+          "tags": [
+            "随机变量函数的分布",
+            "联合与边缘分布"
+          ],
+          "method": "在给定三角区域内推导线性组合的密度",
+          "difficulty": "较难",
+          "source_pages": [
+            4
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-D5",
+          "number": "五",
+          "type": "解答题",
+          "points": 7,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.5",
+            "3.6",
+            "4.4"
+          ],
+          "tags": [
+            "随机变量函数的分布",
+            "正态分布",
+            "独立性"
+          ],
+          "method": "对离散指数变量分条件，将正态原值与平方变换混合",
+          "difficulty": "较难",
+          "source_pages": [
+            5
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-D6",
+          "number": "六",
+          "type": "解答题",
+          "points": 7,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.1",
+            "3.2",
+            "3.4"
+          ],
+          "tags": [
+            "数学期望",
+            "泊松分布",
+            "指数分布",
+            "独立性"
+          ],
+          "method": "由两个均值相等确定参数，再用独立性分解乘积期望",
+          "difficulty": "较难",
+          "source_pages": [
+            6
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-D7",
+          "number": "七",
+          "type": "解答题",
+          "points": 8,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.1",
+            "3.4"
+          ],
+          "tags": [
+            "矩估计",
+            "最大似然估计"
+          ],
+          "method": "由分段分布函数求密度，再分别解矩方程与似然",
+          "difficulty": "较难",
+          "source_pages": [
+            7
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2023-D8",
+          "number": "八",
+          "type": "解答题",
+          "points": 4,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.1",
+            "6.4"
+          ],
+          "tags": [
+            "无偏估计",
+            "抽样分布"
+          ],
+          "method": "用正态差分及中心化变量的期望确定无偏估计常数",
+          "difficulty": "较难",
+          "source_pages": [
+            8
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        }
+      ],
+      "visual_check": {
+        "page_count": 8,
+        "question_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "pages": [
+          {
+            "page": 1,
+            "role": "试题",
+            "visible_question_ids": [
+              "2023-F1",
+              "2023-F2",
+              "2023-F3",
+              "2023-F4",
+              "2023-F5",
+              "2023-F6",
+              "2023-F7"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-F1",
+                "2023-F2",
+                "2023-F3",
+                "2023-F4",
+                "2023-F5",
+                "2023-F6",
+                "2023-F7"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {},
+              "observed_printed_total": 70
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-F1",
+                "2023-F2",
+                "2023-F3",
+                "2023-F4",
+                "2023-F5",
+                "2023-F6",
+                "2023-F7"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 2,
+            "role": "试题",
+            "visible_question_ids": [
+              "2023-F8",
+              "2023-F9",
+              "2023-F10",
+              "2023-C1",
+              "2023-C2",
+              "2023-C3",
+              "2023-C4"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-F8",
+                "2023-F9",
+                "2023-F10",
+                "2023-C1",
+                "2023-C2",
+                "2023-C3",
+                "2023-C4"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-F8",
+                "2023-F9",
+                "2023-F10",
+                "2023-C1",
+                "2023-C2",
+                "2023-C3",
+                "2023-C4"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 3,
+            "role": "试题",
+            "visible_question_ids": [
+              "2023-C5",
+              "2023-D3"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-C5",
+                "2023-D3"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-C5",
+                "2023-D3"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 4,
+            "role": "试题",
+            "visible_question_ids": [
+              "2023-D4"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-D4"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-D4"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 5,
+            "role": "试题",
+            "visible_question_ids": [
+              "2023-D5"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-D5"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-D5"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 6,
+            "role": "试题",
+            "visible_question_ids": [
+              "2023-D6"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-D6"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-D6"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 7,
+            "role": "试题",
+            "visible_question_ids": [
+              "2023-D7"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-D7"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-D7"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 8,
+            "role": "试题",
+            "visible_question_ids": [
+              "2023-D8"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-D8"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2023-D8"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          }
+        ],
+        "review_method": "PyMuPDF 逐页渲染。本机视觉模型做两次互不传递结果的检查，以可读卷面复核编号、分值和考点。"
+      }
+    },
+    {
+      "year": 2024,
+      "source_type": "回忆版",
+      "source_file": "深圳/24-概率论-深圳-试题（回忆版）.pdf",
+      "fabricated_options": false,
+      "notes": [
+        "考后回忆版，汇总仅反映这份回忆材料。题干与选项未必与原卷一致。",
+        "封面明确写闭卷、禁用计算器、卷面满分 70 分。填空和选择实际各 5 题。"
+      ],
+      "question_count": 17,
+      "declared_total": 70,
+      "printed_total": 70,
+      "total_source": "卷首印明",
+      "accounted_points": 70,
+      "verified": true,
+      "number_and_points_verified": true,
+      "sections": [
+        {
+          "type": "填空题",
+          "count": 5,
+          "points": 10,
+          "verified": true
+        },
+        {
+          "type": "选择题",
+          "count": 5,
+          "points": 10,
+          "verified": true
+        },
+        {
+          "type": "解答题",
+          "count": 7,
+          "points": 50,
+          "verified": true
+        }
+      ],
+      "items": [
+        {
+          "id": "2024-F1",
+          "number": "1",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-1",
+          "chapter_title": "随机事件与概率",
+          "section_ids": [
+            "1.2"
+          ],
+          "tags": [
+            "事件的关系与运算"
+          ],
+          "method": "由并事件概率求交事件与相应补集概率",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-F2",
+          "number": "2",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.2"
+          ],
+          "tags": [
+            "离散分布列"
+          ],
+          "method": "用裂项求和使分布列归一化",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-F3",
+          "number": "3",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.1",
+            "3.2"
+          ],
+          "tags": [
+            "数学期望",
+            "泊松分布"
+          ],
+          "method": "用泊松分布的期望和二阶矩反求参数",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-F4",
+          "number": "4",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.4",
+            "5.2",
+            "5.3"
+          ],
+          "tags": [
+            "切比雪夫不等式",
+            "方差与协方差"
+          ],
+          "method": "先计算线性组合均值与方差，再给出尾概率上界",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-F5",
+          "number": "5",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.1",
+            "3.2"
+          ],
+          "tags": [
+            "无偏估计",
+            "泊松分布",
+            "数学期望"
+          ],
+          "method": "将估计量的期望与被估计函数匹配",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-C1",
+          "number": "1",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.4",
+            "2.1"
+          ],
+          "tags": [
+            "独立性",
+            "条件概率"
+          ],
+          "method": "判断独立事件经过差集、交集或条件约束后的关系",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-C2",
+          "number": "2",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.1",
+            "2.4"
+          ],
+          "tags": [
+            "条件概率",
+            "独立性"
+          ],
+          "method": "比较条件概率的大小关系与可推出的事件关系",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-C3",
+          "number": "3",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.5",
+            "4.5"
+          ],
+          "tags": [
+            "正态分布",
+            "随机变量函数的分布"
+          ],
+          "method": "判断独立正态变量之差的概率依赖哪些参数",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-C4",
+          "number": "4",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-6",
+          "chapter_title": "数理统计的基本概念",
+          "section_ids": [
+            "6.4",
+            "6.3"
+          ],
+          "tags": [
+            "抽样分布",
+            "自由度"
+          ],
+          "method": "核对离差平方和与样本均值平方构造的卡方变量",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-C5",
+          "number": "5",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-6",
+          "chapter_title": "数理统计的基本概念",
+          "section_ids": [
+            "6.3",
+            "6.4"
+          ],
+          "tags": [
+            "抽样分布",
+            "自由度"
+          ],
+          "method": "识别两个独立正态线性组合的比值所服从的分布",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-D3",
+          "number": "三",
+          "type": "解答题",
+          "points": 5,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.2",
+            "3.3",
+            "2.1"
+          ],
+          "tags": [
+            "离散分布列",
+            "分布函数",
+            "条件概率"
+          ],
+          "method": "由分布列约束求参数，再写分布函数并计算条件概率",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-D4",
+          "number": "四",
+          "type": "解答题",
+          "points": 5,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.2",
+            "4.5",
+            "5.3",
+            "1.3"
+          ],
+          "tags": [
+            "联合与边缘分布",
+            "随机变量函数的分布",
+            "方差与协方差",
+            "古典概率"
+          ],
+          "method": "对无放回取球枚举联合分布列，再求乘积变量和协方差",
+          "difficulty": "中等",
+          "source_pages": [
+            3
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": [
+            "回忆稿把二维离散取球计数称为“联合概率密度”。按离散变量的考点标注为联合分布列。"
+          ]
+        },
+        {
+          "id": "2024-D5",
+          "number": "五",
+          "type": "解答题",
+          "points": 8,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.6",
+            "4.3"
+          ],
+          "tags": [
+            "条件分布",
+            "联合与边缘分布"
+          ],
+          "method": "识别两次随机取数构成的条件密度，按事件区域积分",
+          "difficulty": "较难",
+          "source_pages": [
+            4
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-D6",
+          "number": "六",
+          "type": "解答题",
+          "points": 8,
+          "chapter_id": "chapter-6",
+          "chapter_title": "数理统计的基本概念",
+          "section_ids": [
+            "6.4",
+            "6.3",
+            "5.2"
+          ],
+          "tags": [
+            "抽样分布",
+            "样本方差",
+            "方差与协方差"
+          ],
+          "method": "利用样本均值与方差独立，分别处理平方与离差项",
+          "difficulty": "较难",
+          "source_pages": [
+            5
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-D7",
+          "number": "七",
+          "type": "解答题",
+          "points": 10,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.1",
+            "3.4"
+          ],
+          "tags": [
+            "矩估计",
+            "最大似然估计"
+          ],
+          "method": "由支撑域含参密度写矩方程与边界最大似然",
+          "difficulty": "较难",
+          "source_pages": [
+            6
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-D8",
+          "number": "八",
+          "type": "解答题",
+          "points": 10,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.1",
+            "3.5",
+            "4.5"
+          ],
+          "tags": [
+            "最大似然估计",
+            "无偏估计",
+            "正态分布"
+          ],
+          "method": "求独立正态差的分布，估计方差参数并判无偏性",
+          "difficulty": "较难",
+          "source_pages": [
+            7
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2024-D9",
+          "number": "九",
+          "type": "解答题",
+          "points": 4,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.5"
+          ],
+          "tags": [
+            "中心极限定理"
+          ],
+          "method": "用给定标准正态累计值，从总质量上界反求最大箱数",
+          "difficulty": "中等",
+          "source_pages": [
+            8
+          ],
+          "provided_quantiles": [
+            "直接给定标准正态分布函数值 Φ(z)"
+          ],
+          "quantile_evidence": {
+            "直接给定标准正态分布函数值 Φ(z)": [
+              "Φ(2)=0.977"
+            ]
+          },
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        }
+      ],
+      "visual_check": {
+        "page_count": 8,
+        "question_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "pages": [
+          {
+            "page": 1,
+            "role": "试题",
+            "visible_question_ids": [
+              "2024-F1",
+              "2024-F2",
+              "2024-F3",
+              "2024-F4",
+              "2024-F5",
+              "2024-C1",
+              "2024-C2",
+              "2024-C3",
+              "2024-C4"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-F1",
+                "2024-F2",
+                "2024-F3",
+                "2024-F4",
+                "2024-F5",
+                "2024-C1",
+                "2024-C2",
+                "2024-C3",
+                "2024-C4"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {},
+              "observed_printed_total": "70 分"
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-F1",
+                "2024-F2",
+                "2024-F3",
+                "2024-F4",
+                "2024-F5",
+                "2024-C1",
+                "2024-C2",
+                "2024-C3",
+                "2024-C4"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {},
+              "observed_printed_total": "70分"
+            }
+          },
+          {
+            "page": 2,
+            "role": "试题",
+            "visible_question_ids": [
+              "2024-C5",
+              "2024-D3"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-C5",
+                "2024-D3"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-C5",
+                "2024-D3"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 3,
+            "role": "试题",
+            "visible_question_ids": [
+              "2024-D4"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-D4"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-D4"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 4,
+            "role": "试题",
+            "visible_question_ids": [
+              "2024-D5"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-D5"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-D5"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 5,
+            "role": "试题",
+            "visible_question_ids": [
+              "2024-D6"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-D6"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-D6"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 6,
+            "role": "试题",
+            "visible_question_ids": [
+              "2024-D7"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-D7"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-D7"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 7,
+            "role": "试题",
+            "visible_question_ids": [
+              "2024-D8"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-D8"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-D8"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 8,
+            "role": "试题",
+            "visible_question_ids": [
+              "2024-D9"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-D9"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2024-D9"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          }
+        ],
+        "review_method": "PyMuPDF 逐页渲染。本机视觉模型做两次互不传递结果的检查，以可读卷面复核编号、分值和考点。"
+      }
+    },
+    {
+      "year": 2025,
+      "source_type": "回忆版",
+      "source_file": "深圳/25-概率论-深圳-试题（回忆版）.pdf",
+      "fabricated_options": true,
+      "notes": [
+        "回忆版首页明示选项系回忆编造。选择第 4 题的考点另经用户对照原图核定。",
+        "文档未单列卷面总分，按两组 2×5 分和七道主观题分值合计 70 分。",
+        "选择第 4 题归第 5 章中心极限定理，分值为 2 分。"
+      ],
+      "question_count": 17,
+      "declared_total": 70,
+      "printed_total": null,
+      "total_source": "由可见分值相加",
+      "accounted_points": 70,
+      "verified": true,
+      "number_and_points_verified": true,
+      "sections": [
+        {
+          "type": "填空题",
+          "count": 5,
+          "points": 10,
+          "verified": true
+        },
+        {
+          "type": "选择题",
+          "count": 5,
+          "points": 10,
+          "verified": true
+        },
+        {
+          "type": "解答题",
+          "count": 7,
+          "points": 50,
+          "verified": true
+        }
+      ],
+      "items": [
+        {
+          "id": "2025-F1",
+          "number": "1",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.4",
+            "2.1"
+          ],
+          "tags": [
+            "指数分布",
+            "条件概率"
+          ],
+          "method": "计算指数分布的尾条件概率或用无记忆性",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2025-F2",
+          "number": "2",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.5",
+            "4.5"
+          ],
+          "tags": [
+            "正态分布",
+            "随机变量函数的分布"
+          ],
+          "method": "比较两个正态线性组合概率并标准化",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2025-F3",
+          "number": "3",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.4",
+            "5.1",
+            "3.2"
+          ],
+          "tags": [
+            "大数定律",
+            "数学期望"
+          ],
+          "method": "用样本二阶矩的依概率收敛解释极限",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2025-F4",
+          "number": "4",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.2"
+          ],
+          "tags": [
+            "置信区间"
+          ],
+          "method": "用双侧正态均值区间以样本均值为中心的性质补齐另一端",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2025-F5",
+          "number": "5",
+          "type": "填空题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.4",
+            "5.2",
+            "5.3"
+          ],
+          "tags": [
+            "切比雪夫不等式",
+            "方差与协方差"
+          ],
+          "method": "根据线性组合的方差推导概率上界",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2025-C1",
+          "number": "1",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-1",
+          "chapter_title": "随机事件与概率",
+          "section_ids": [
+            "1.2"
+          ],
+          "tags": [
+            "事件的关系与运算"
+          ],
+          "method": "用互斥与容斥计算恰有一事件发生的概率",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2025-C2",
+          "number": "2",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.6",
+            "4.4"
+          ],
+          "tags": [
+            "二维正态分布",
+            "条件分布",
+            "独立性"
+          ],
+          "method": "由零相关二维正态的独立性确定条件密度",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2025-C3",
+          "number": "3",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-3",
+          "chapter_title": "随机变量及其分布",
+          "section_ids": [
+            "3.5",
+            "4.5"
+          ],
+          "tags": [
+            "正态分布",
+            "随机变量函数的分布"
+          ],
+          "method": "讨论正态差值概率与总体参数的关系，须关注联合条件",
+          "difficulty": "未判定",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": [
+            "题干只写 X、Y 均为正态，未写二者独立或联合分布。仅归类可见考法。"
+          ]
+        },
+        {
+          "id": "2025-C4",
+          "number": "4",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.5",
+            "3.4.3"
+          ],
+          "tags": [
+            "中心极限定理",
+            "指数分布",
+            "标准化"
+          ],
+          "method": "按独立同分布中心极限定理标准化指数样本和",
+          "difficulty": "基础",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": [
+            "用户对照原图确认四个回忆选项的考法。原卷为回忆版，选项系回忆编造，形式略去极限符号。"
+          ],
+          "human_review": {
+            "confirmed": true,
+            "choice_on_recall_copy": "C",
+            "standardization": "(lambda*sum(X_i) - n)/sqrt(n)"
+          }
+        },
+        {
+          "id": "2025-C5",
+          "number": "5",
+          "type": "选择题",
+          "points": 2,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.4",
+            "6.4"
+          ],
+          "tags": [
+            "大数定律",
+            "样本方差",
+            "二项分布"
+          ],
+          "method": "识别样本离差平方和与依概率极限的关系，须检查归一化",
+          "difficulty": "未判定",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": [
+            "可见题干的离差平方和未写归一化因子。没有据回忆选项补写条件。"
+          ]
+        },
+        {
+          "id": "2025-D3",
+          "number": "三",
+          "type": "解答题",
+          "points": 5,
+          "chapter_id": "chapter-2",
+          "chapter_title": "条件概率与独立性",
+          "section_ids": [
+            "2.5"
+          ],
+          "tags": [
+            "重复独立试验"
+          ],
+          "method": "按掷出六点的次数奇偶分组，用几何级数求获胜概率",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2025-D4",
+          "number": "四",
+          "type": "解答题",
+          "points": 5,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.3"
+          ],
+          "tags": [
+            "联合与边缘分布"
+          ],
+          "method": "用联合密度逐维积分求边缘密度",
+          "difficulty": "中等",
+          "source_pages": [
+            1
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2025-D5",
+          "number": "五",
+          "type": "解答题",
+          "points": 8,
+          "chapter_id": "chapter-4",
+          "chapter_title": "多维随机变量及其分布",
+          "section_ids": [
+            "4.5",
+            "4.3"
+          ],
+          "tags": [
+            "随机变量函数的分布",
+            "联合与边缘分布"
+          ],
+          "method": "在正象限对和变量做变换，推导密度",
+          "difficulty": "较难",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2025-D6",
+          "number": "六",
+          "type": "解答题",
+          "points": 8,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.3",
+            "5.1",
+            "4.3"
+          ],
+          "tags": [
+            "方差与协方差",
+            "数学期望",
+            "联合与边缘分布"
+          ],
+          "method": "在三角形支撑域上积分，求协方差与二阶矩",
+          "difficulty": "较难",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2025-D7",
+          "number": "七",
+          "type": "解答题",
+          "points": 10,
+          "chapter_id": "chapter-6",
+          "chapter_title": "数理统计的基本概念",
+          "section_ids": [
+            "6.4",
+            "6.3",
+            "5.1"
+          ],
+          "tags": [
+            "抽样分布",
+            "样本方差",
+            "数学期望"
+          ],
+          "method": "用正态样本均值和方差独立及卡方矩求混合矩",
+          "difficulty": "较难",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2025-D8",
+          "number": "八",
+          "type": "解答题",
+          "points": 10,
+          "chapter_id": "chapter-7",
+          "chapter_title": "参数估计",
+          "section_ids": [
+            "7.1",
+            "3.4"
+          ],
+          "tags": [
+            "最大似然估计",
+            "无偏估计"
+          ],
+          "method": "对含参数密度写对数似然，再用期望检验无偏性",
+          "difficulty": "较难",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [],
+          "quantile_evidence": {},
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        },
+        {
+          "id": "2025-D9",
+          "number": "九",
+          "type": "解答题",
+          "points": 4,
+          "chapter_id": "chapter-5",
+          "chapter_title": "随机变量的数字特征与极限定理",
+          "section_ids": [
+            "5.5",
+            "3.4"
+          ],
+          "tags": [
+            "中心极限定理",
+            "指数分布"
+          ],
+          "method": "根据给定正态累计值估算指数寿命和的上尾概率",
+          "difficulty": "中等",
+          "source_pages": [
+            2
+          ],
+          "provided_quantiles": [
+            "直接给定标准正态分布函数值 Φ(z)"
+          ],
+          "quantile_evidence": {
+            "直接给定标准正态分布函数值 Φ(z)": [
+              "Φ(0.4)=0.6554",
+              "Φ(0.8)=0.7881",
+              "Φ(1.05)=0.8531"
+            ]
+          },
+          "number_and_points_verified": true,
+          "verified": true,
+          "notes": []
+        }
+      ],
+      "visual_check": {
+        "page_count": 2,
+        "question_pages": [
+          1,
+          2
+        ],
+        "pages": [
+          {
+            "page": 1,
+            "role": "试题",
+            "visible_question_ids": [
+              "2025-F1",
+              "2025-F2",
+              "2025-F3",
+              "2025-F4",
+              "2025-F5",
+              "2025-C1",
+              "2025-C2",
+              "2025-C3",
+              "2025-C4",
+              "2025-C5",
+              "2025-D3",
+              "2025-D4"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2025-F1",
+                "2025-F2",
+                "2025-F3",
+                "2025-F4",
+                "2025-F5",
+                "2025-C1",
+                "2025-C2",
+                "2025-C3",
+                "2025-C4",
+                "2025-C5",
+                "2025-D3",
+                "2025-D4"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2025-F1",
+                "2025-F2",
+                "2025-F3",
+                "2025-F4",
+                "2025-F5",
+                "2025-C1",
+                "2025-C2",
+                "2025-C3",
+                "2025-C4",
+                "2025-C5",
+                "2025-D3",
+                "2025-D4"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          },
+          {
+            "page": 2,
+            "role": "试题",
+            "visible_question_ids": [
+              "2025-D5",
+              "2025-D6",
+              "2025-D7",
+              "2025-D8",
+              "2025-D9"
+            ],
+            "classify": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2025-D5",
+                "2025-D6",
+                "2025-D7",
+                "2025-D8",
+                "2025-D9"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            },
+            "marks": {
+              "model": "deepseek-flash",
+              "read": true,
+              "page_kind": "题页",
+              "identified_question_ids": [
+                "2025-D5",
+                "2025-D6",
+                "2025-D7",
+                "2025-D8",
+                "2025-D9"
+              ],
+              "missed_question_ids": [],
+              "extra_question_ids": [],
+              "incorrect_explicit_points": {}
+            }
+          }
+        ],
+        "review_method": "PyMuPDF 逐页渲染。本机视觉模型做两次互不传递结果的检查，以可读卷面复核编号、分值和考点。"
+      }
+    }
+  ],
+  "summary": {
+    "years": [
+      2021,
+      2023,
+      2024,
+      2025
+    ],
+    "declared_points": 310,
+    "assessed_points": 310,
+    "unattributed_points": 0,
+    "question_types": [
+      {
+        "type": "填空题",
+        "count": 30,
+        "points": 60
+      },
+      {
+        "type": "选择题",
+        "count": 20,
+        "points": 40
+      },
+      {
+        "type": "解答题",
+        "count": 27,
+        "points": 210
+      }
+    ],
+    "chapters": [
+      {
+        "id": "chapter-0",
+        "title": "引言",
+        "points": 0,
+        "share": 0.0
+      },
+      {
+        "id": "chapter-1",
+        "title": "随机事件与概率",
+        "points": 12,
+        "share": 0.03870968
+      },
+      {
+        "id": "chapter-2",
+        "title": "条件概率与独立性",
+        "points": 29,
+        "share": 0.09354839
+      },
+      {
+        "id": "chapter-3",
+        "title": "随机变量及其分布",
+        "points": 36,
+        "share": 0.11612903
+      },
+      {
+        "id": "chapter-4",
+        "title": "多维随机变量及其分布",
+        "points": 66,
+        "share": 0.21290323
+      },
+      {
+        "id": "chapter-5",
+        "title": "随机变量的数字特征与极限定理",
+        "points": 61,
+        "share": 0.19677419
+      },
+      {
+        "id": "chapter-6",
+        "title": "数理统计的基本概念",
+        "points": 30,
+        "share": 0.09677419
+      },
+      {
+        "id": "chapter-7",
+        "title": "参数估计",
+        "points": 76,
+        "share": 0.24516129
+      },
+      {
+        "id": "chapter-8",
+        "title": "假设检验",
+        "points": 0,
+        "share": 0.0
+      },
+      {
+        "id": "chapter-9",
+        "title": "单因素试验的方差分析及一元正态回归分析",
+        "points": 0,
+        "share": 0.0
+      }
+    ],
+    "frequent_topics": [
+      {
+        "label": "随机变量函数的分布",
+        "count": 15,
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "独立性",
+        "count": 13,
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "数学期望",
+        "count": 12,
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "方差与协方差",
+        "count": 11,
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "抽样分布",
+        "count": 9,
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "联合与边缘分布",
+        "count": 8,
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "正态分布",
+        "count": 7,
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "泊松分布",
+        "count": 7,
+        "years": [
+          2021,
+          2023,
+          2024
+        ]
+      },
+      {
+        "label": "事件的关系与运算",
+        "count": 6,
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "指数分布",
+        "count": 6,
+        "years": [
+          2021,
+          2023,
+          2025
+        ]
+      },
+      {
+        "label": "无偏估计",
+        "count": 6,
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "最大似然估计",
+        "count": 6,
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "条件概率",
+        "count": 6,
+        "years": [
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "样本方差",
+        "count": 5,
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "自由度",
+        "count": 5,
+        "years": [
+          2021,
+          2023,
+          2024
+        ]
+      },
+      {
+        "label": "中心极限定理",
+        "count": 4,
+        "years": [
+          2021,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "二项分布",
+        "count": 4,
+        "years": [
+          2021,
+          2023,
+          2025
+        ]
+      },
+      {
+        "label": "分布函数",
+        "count": 4,
+        "years": [
+          2021,
+          2023,
+          2024
+        ]
+      },
+      {
+        "label": "切比雪夫不等式",
+        "count": 4,
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "条件分布",
+        "count": 4,
+        "years": [
+          2021,
+          2023,
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "大数定律",
+        "count": 3,
+        "years": [
+          2021,
+          2025
+        ]
+      },
+      {
+        "label": "矩估计",
+        "count": 3,
+        "years": [
+          2021,
+          2023,
+          2024
+        ]
+      },
+      {
+        "label": "置信区间",
+        "count": 3,
+        "years": [
+          2021,
+          2023,
+          2025
+        ]
+      },
+      {
+        "label": "二维正态分布",
+        "count": 2,
+        "years": [
+          2021,
+          2025
+        ]
+      },
+      {
+        "label": "离散分布列",
+        "count": 2,
+        "years": [
+          2024
+        ]
+      },
+      {
+        "label": "重复独立试验",
+        "count": 2,
+        "years": [
+          2021,
+          2025
+        ]
+      },
+      {
+        "label": "全概率公式与贝叶斯公式",
+        "count": 1,
+        "years": [
+          2021
+        ]
+      },
+      {
+        "label": "几何概率",
+        "count": 1,
+        "years": [
+          2021
+        ]
+      },
+      {
+        "label": "古典概率",
+        "count": 1,
+        "years": [
+          2024
+        ]
+      },
+      {
+        "label": "标准化",
+        "count": 1,
+        "years": [
+          2025
+        ]
+      },
+      {
+        "label": "概率公理",
+        "count": 1,
+        "years": [
+          2021
+        ]
+      },
+      {
+        "label": "点估计",
+        "count": 1,
+        "years": [
+          2023
+        ]
+      },
+      {
+        "label": "统计量",
+        "count": 1,
+        "years": [
+          2023
+        ]
+      }
+    ],
+    "quantile_patterns": [
+      {
+        "label": "直接给定 Z 临界值",
+        "count": 2,
+        "years": [
+          2021,
+          2023
+        ]
+      },
+      {
+        "label": "直接给定标准正态分布函数值 Φ(z)",
+        "count": 2,
+        "years": [
+          2024,
+          2025
+        ]
+      },
+      {
+        "label": "直接给定 t 临界值及自由度",
+        "count": 1,
+        "years": [
+          2021
+        ]
+      }
+    ],
+    "difference_2017": [
+      "2017 年填空与选择均为 5 题×3 分，客观题合计 30 分，另有 5 道解答共 40 分。",
+      "2019 年沿用 15＋15＋40。2021 年官方 A 卷为 100 分（20＋10＋70）。",
+      "2023 年回忆材料为 20＋10＋40。2024、2025 年为 10＋10＋50。",
+      "2017 年可辨解答集中于古典计数、条件概率、一维和二维分布。只据这 4 页描述，不外推现行考试范围。"
+    ],
+    "notes": [
+      "汇总覆盖 2021、2023、2024、2025 四份材料，其中后三份为考后回忆版。",
+      "章节份额以卷面原始总分作分母。2021 年为 100 分，其余三份各为 70 分。每题分值只归主章，未核定章节的题分保留在未归属分数。",
+      "考点频数按涵盖该标签的题计数，一题可计入多个考点。难度为分析估计。",
+      "分位数统计仅计题面直接给出或明确提供表值的独立题，不从答案补录。"
+    ]
+  }
+}

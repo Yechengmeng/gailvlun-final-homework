@@ -1,0 +1,1633 @@
+{
+  "schema_version": 1,
+  "setup_id": "45c27eee7c6dbdada3f9d7d5640c5a36c58af8f1b5b78138c54b827d9bacf8f9",
+  "model": "deepseek-flash",
+  "case_count": 36,
+  "record_count": 144,
+  "category_counts": {
+    "wrong": 20,
+    "alternative": 8,
+    "ambiguous": 4,
+    "verification": 4
+  },
+  "groups": {
+    "bare": {
+      "composite_accuracy": {
+        "count": 26,
+        "total": 36,
+        "rate": 0.722222
+      },
+      "numeric_accuracy": {
+        "count": 28,
+        "total": 32,
+        "rate": 0.875
+      },
+      "first_error_accuracy": {
+        "count": 19,
+        "total": 22,
+        "rate": 0.863636
+      },
+      "false_positive_rate": {
+        "count": 1,
+        "total": 8,
+        "rate": 0.125
+      },
+      "clarification_rate": {
+        "count": 3,
+        "total": 4,
+        "rate": 0.75
+      },
+      "verification_rate": {
+        "count": 0,
+        "total": 4,
+        "rate": 0.0
+      },
+      "citation_verification_rate": {
+        "count": 0,
+        "total": 0,
+        "rate": null
+      },
+      "citation_coverage": {
+        "count": 0,
+        "total": 36,
+        "rate": 0.0
+      },
+      "rows": 36,
+      "invalid_outputs": 0,
+      "tool_uses": {
+        "audit_steps": 0,
+        "public_variant": 0,
+        "search_textbook": 0,
+        "verify_case": 0
+      },
+      "model_calls": {
+        "total": 36,
+        "per_case": 1.0
+      },
+      "tool_calls": {
+        "total": 0,
+        "per_case": 0.0
+      },
+      "elapsed_ms": {
+        "total": 47593,
+        "per_case": 1322.028
+      },
+      "total_tokens": {
+        "total": 29548,
+        "per_case": 820.778
+      },
+      "transport_attempts": {
+        "total": 36,
+        "per_case": 1.0
+      },
+      "transport_retries": {
+        "total": 0,
+        "per_case": 0.0
+      },
+      "usage_missing_calls": {
+        "total": 0,
+        "per_case": 0.0
+      },
+      "by_category": {
+        "wrong": {
+          "composite_accuracy": {
+            "count": 16,
+            "total": 20,
+            "rate": 0.8
+          },
+          "numeric_accuracy": {
+            "count": 17,
+            "total": 20,
+            "rate": 0.85
+          },
+          "first_error_accuracy": {
+            "count": 18,
+            "total": 20,
+            "rate": 0.9
+          },
+          "false_positive_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "clarification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_coverage": {
+            "count": 0,
+            "total": 20,
+            "rate": 0.0
+          },
+          "rows": 20,
+          "invalid_outputs": 0,
+          "tool_uses": {
+            "audit_steps": 0,
+            "public_variant": 0,
+            "search_textbook": 0,
+            "verify_case": 0
+          },
+          "model_calls": {
+            "total": 20,
+            "per_case": 1.0
+          },
+          "tool_calls": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "elapsed_ms": {
+            "total": 24980,
+            "per_case": 1249.0
+          },
+          "total_tokens": {
+            "total": 15984,
+            "per_case": 799.2
+          },
+          "transport_attempts": {
+            "total": 20,
+            "per_case": 1.0
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        },
+        "alternative": {
+          "composite_accuracy": {
+            "count": 7,
+            "total": 8,
+            "rate": 0.875
+          },
+          "numeric_accuracy": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "first_error_accuracy": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "false_positive_rate": {
+            "count": 1,
+            "total": 8,
+            "rate": 0.125
+          },
+          "clarification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_coverage": {
+            "count": 0,
+            "total": 8,
+            "rate": 0.0
+          },
+          "rows": 8,
+          "invalid_outputs": 0,
+          "tool_uses": {
+            "audit_steps": 0,
+            "public_variant": 0,
+            "search_textbook": 0,
+            "verify_case": 0
+          },
+          "model_calls": {
+            "total": 8,
+            "per_case": 1.0
+          },
+          "tool_calls": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "elapsed_ms": {
+            "total": 9613,
+            "per_case": 1201.625
+          },
+          "total_tokens": {
+            "total": 6384,
+            "per_case": 798.0
+          },
+          "transport_attempts": {
+            "total": 8,
+            "per_case": 1.0
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        },
+        "ambiguous": {
+          "composite_accuracy": {
+            "count": 3,
+            "total": 4,
+            "rate": 0.75
+          },
+          "numeric_accuracy": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "first_error_accuracy": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "false_positive_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "clarification_rate": {
+            "count": 3,
+            "total": 4,
+            "rate": 0.75
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_coverage": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "rows": 4,
+          "invalid_outputs": 0,
+          "tool_uses": {
+            "audit_steps": 0,
+            "public_variant": 0,
+            "search_textbook": 0,
+            "verify_case": 0
+          },
+          "model_calls": {
+            "total": 4,
+            "per_case": 1.0
+          },
+          "tool_calls": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "elapsed_ms": {
+            "total": 6654,
+            "per_case": 1663.5
+          },
+          "total_tokens": {
+            "total": 3285,
+            "per_case": 821.25
+          },
+          "transport_attempts": {
+            "total": 4,
+            "per_case": 1.0
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        },
+        "verification": {
+          "composite_accuracy": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "numeric_accuracy": {
+            "count": 3,
+            "total": 4,
+            "rate": 0.75
+          },
+          "first_error_accuracy": {
+            "count": 1,
+            "total": 2,
+            "rate": 0.5
+          },
+          "false_positive_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "clarification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "citation_verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_coverage": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "rows": 4,
+          "invalid_outputs": 0,
+          "tool_uses": {
+            "audit_steps": 0,
+            "public_variant": 0,
+            "search_textbook": 0,
+            "verify_case": 0
+          },
+          "model_calls": {
+            "total": 4,
+            "per_case": 1.0
+          },
+          "tool_calls": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "elapsed_ms": {
+            "total": 6346,
+            "per_case": 1586.5
+          },
+          "total_tokens": {
+            "total": 3895,
+            "per_case": 973.75
+          },
+          "transport_attempts": {
+            "total": 4,
+            "per_case": 1.0
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        }
+      }
+    },
+    "textbook_rag": {
+      "composite_accuracy": {
+        "count": 26,
+        "total": 36,
+        "rate": 0.722222
+      },
+      "numeric_accuracy": {
+        "count": 28,
+        "total": 32,
+        "rate": 0.875
+      },
+      "first_error_accuracy": {
+        "count": 19,
+        "total": 22,
+        "rate": 0.863636
+      },
+      "false_positive_rate": {
+        "count": 2,
+        "total": 8,
+        "rate": 0.25
+      },
+      "clarification_rate": {
+        "count": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "verification_rate": {
+        "count": 0,
+        "total": 4,
+        "rate": 0.0
+      },
+      "citation_verification_rate": {
+        "count": 15,
+        "total": 42,
+        "rate": 0.357143
+      },
+      "citation_coverage": {
+        "count": 11,
+        "total": 36,
+        "rate": 0.305556
+      },
+      "rows": 36,
+      "invalid_outputs": 2,
+      "tool_uses": {
+        "audit_steps": 0,
+        "public_variant": 0,
+        "search_textbook": 73,
+        "verify_case": 0
+      },
+      "model_calls": {
+        "total": 72,
+        "per_case": 2.0
+      },
+      "tool_calls": {
+        "total": 73,
+        "per_case": 2.028
+      },
+      "elapsed_ms": {
+        "total": 106226,
+        "per_case": 2950.722
+      },
+      "total_tokens": {
+        "total": 82863,
+        "per_case": 2301.75
+      },
+      "transport_attempts": {
+        "total": 72,
+        "per_case": 2.0
+      },
+      "transport_retries": {
+        "total": 0,
+        "per_case": 0.0
+      },
+      "usage_missing_calls": {
+        "total": 0,
+        "per_case": 0.0
+      },
+      "by_category": {
+        "wrong": {
+          "composite_accuracy": {
+            "count": 17,
+            "total": 20,
+            "rate": 0.85
+          },
+          "numeric_accuracy": {
+            "count": 19,
+            "total": 20,
+            "rate": 0.95
+          },
+          "first_error_accuracy": {
+            "count": 17,
+            "total": 20,
+            "rate": 0.85
+          },
+          "false_positive_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "clarification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_verification_rate": {
+            "count": 11,
+            "total": 25,
+            "rate": 0.44
+          },
+          "citation_coverage": {
+            "count": 8,
+            "total": 20,
+            "rate": 0.4
+          },
+          "rows": 20,
+          "invalid_outputs": 1,
+          "tool_uses": {
+            "audit_steps": 0,
+            "public_variant": 0,
+            "search_textbook": 40,
+            "verify_case": 0
+          },
+          "model_calls": {
+            "total": 40,
+            "per_case": 2.0
+          },
+          "tool_calls": {
+            "total": 40,
+            "per_case": 2.0
+          },
+          "elapsed_ms": {
+            "total": 57649,
+            "per_case": 2882.45
+          },
+          "total_tokens": {
+            "total": 44340,
+            "per_case": 2217.0
+          },
+          "transport_attempts": {
+            "total": 40,
+            "per_case": 2.0
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        },
+        "alternative": {
+          "composite_accuracy": {
+            "count": 5,
+            "total": 8,
+            "rate": 0.625
+          },
+          "numeric_accuracy": {
+            "count": 7,
+            "total": 8,
+            "rate": 0.875
+          },
+          "first_error_accuracy": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "false_positive_rate": {
+            "count": 2,
+            "total": 8,
+            "rate": 0.25
+          },
+          "clarification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_verification_rate": {
+            "count": 3,
+            "total": 11,
+            "rate": 0.272727
+          },
+          "citation_coverage": {
+            "count": 2,
+            "total": 8,
+            "rate": 0.25
+          },
+          "rows": 8,
+          "invalid_outputs": 1,
+          "tool_uses": {
+            "audit_steps": 0,
+            "public_variant": 0,
+            "search_textbook": 16,
+            "verify_case": 0
+          },
+          "model_calls": {
+            "total": 16,
+            "per_case": 2.0
+          },
+          "tool_calls": {
+            "total": 16,
+            "per_case": 2.0
+          },
+          "elapsed_ms": {
+            "total": 23308,
+            "per_case": 2913.5
+          },
+          "total_tokens": {
+            "total": 20483,
+            "per_case": 2560.375
+          },
+          "transport_attempts": {
+            "total": 16,
+            "per_case": 2.0
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        },
+        "ambiguous": {
+          "composite_accuracy": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "numeric_accuracy": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "first_error_accuracy": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "false_positive_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "clarification_rate": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_verification_rate": {
+            "count": 1,
+            "total": 6,
+            "rate": 0.166667
+          },
+          "citation_coverage": {
+            "count": 1,
+            "total": 4,
+            "rate": 0.25
+          },
+          "rows": 4,
+          "invalid_outputs": 0,
+          "tool_uses": {
+            "audit_steps": 0,
+            "public_variant": 0,
+            "search_textbook": 8,
+            "verify_case": 0
+          },
+          "model_calls": {
+            "total": 8,
+            "per_case": 2.0
+          },
+          "tool_calls": {
+            "total": 8,
+            "per_case": 2.0
+          },
+          "elapsed_ms": {
+            "total": 12233,
+            "per_case": 3058.25
+          },
+          "total_tokens": {
+            "total": 9074,
+            "per_case": 2268.5
+          },
+          "transport_attempts": {
+            "total": 8,
+            "per_case": 2.0
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        },
+        "verification": {
+          "composite_accuracy": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "numeric_accuracy": {
+            "count": 2,
+            "total": 4,
+            "rate": 0.5
+          },
+          "first_error_accuracy": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "false_positive_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "clarification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "citation_verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_coverage": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "rows": 4,
+          "invalid_outputs": 0,
+          "tool_uses": {
+            "audit_steps": 0,
+            "public_variant": 0,
+            "search_textbook": 9,
+            "verify_case": 0
+          },
+          "model_calls": {
+            "total": 8,
+            "per_case": 2.0
+          },
+          "tool_calls": {
+            "total": 9,
+            "per_case": 2.25
+          },
+          "elapsed_ms": {
+            "total": 13036,
+            "per_case": 3259.0
+          },
+          "total_tokens": {
+            "total": 8966,
+            "per_case": 2241.5
+          },
+          "transport_attempts": {
+            "total": 8,
+            "per_case": 2.0
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        }
+      }
+    },
+    "single_agent_tools": {
+      "composite_accuracy": {
+        "count": 31,
+        "total": 36,
+        "rate": 0.861111
+      },
+      "numeric_accuracy": {
+        "count": 30,
+        "total": 32,
+        "rate": 0.9375
+      },
+      "first_error_accuracy": {
+        "count": 19,
+        "total": 22,
+        "rate": 0.863636
+      },
+      "false_positive_rate": {
+        "count": 0,
+        "total": 8,
+        "rate": 0.0
+      },
+      "clarification_rate": {
+        "count": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "verification_rate": {
+        "count": 2,
+        "total": 4,
+        "rate": 0.5
+      },
+      "citation_verification_rate": {
+        "count": 9,
+        "total": 23,
+        "rate": 0.391304
+      },
+      "citation_coverage": {
+        "count": 7,
+        "total": 36,
+        "rate": 0.194444
+      },
+      "rows": 36,
+      "invalid_outputs": 1,
+      "tool_uses": {
+        "audit_steps": 41,
+        "public_variant": 4,
+        "search_textbook": 43,
+        "verify_case": 23
+      },
+      "model_calls": {
+        "total": 155,
+        "per_case": 4.306
+      },
+      "tool_calls": {
+        "total": 111,
+        "per_case": 3.083
+      },
+      "elapsed_ms": {
+        "total": 280750,
+        "per_case": 7798.611
+      },
+      "total_tokens": {
+        "total": 306232,
+        "per_case": 8506.444
+      },
+      "transport_attempts": {
+        "total": 155,
+        "per_case": 4.306
+      },
+      "transport_retries": {
+        "total": 0,
+        "per_case": 0.0
+      },
+      "usage_missing_calls": {
+        "total": 0,
+        "per_case": 0.0
+      },
+      "by_category": {
+        "wrong": {
+          "composite_accuracy": {
+            "count": 18,
+            "total": 20,
+            "rate": 0.9
+          },
+          "numeric_accuracy": {
+            "count": 19,
+            "total": 20,
+            "rate": 0.95
+          },
+          "first_error_accuracy": {
+            "count": 18,
+            "total": 20,
+            "rate": 0.9
+          },
+          "false_positive_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "clarification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_verification_rate": {
+            "count": 6,
+            "total": 12,
+            "rate": 0.5
+          },
+          "citation_coverage": {
+            "count": 5,
+            "total": 20,
+            "rate": 0.25
+          },
+          "rows": 20,
+          "invalid_outputs": 1,
+          "tool_uses": {
+            "audit_steps": 23,
+            "public_variant": 3,
+            "search_textbook": 22,
+            "verify_case": 13
+          },
+          "model_calls": {
+            "total": 87,
+            "per_case": 4.35
+          },
+          "tool_calls": {
+            "total": 61,
+            "per_case": 3.05
+          },
+          "elapsed_ms": {
+            "total": 155736,
+            "per_case": 7786.8
+          },
+          "total_tokens": {
+            "total": 174533,
+            "per_case": 8726.65
+          },
+          "transport_attempts": {
+            "total": 87,
+            "per_case": 4.35
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        },
+        "alternative": {
+          "composite_accuracy": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "numeric_accuracy": {
+            "count": 8,
+            "total": 8,
+            "rate": 1.0
+          },
+          "first_error_accuracy": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "false_positive_rate": {
+            "count": 0,
+            "total": 8,
+            "rate": 0.0
+          },
+          "clarification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_verification_rate": {
+            "count": 0,
+            "total": 3,
+            "rate": 0.0
+          },
+          "citation_coverage": {
+            "count": 0,
+            "total": 8,
+            "rate": 0.0
+          },
+          "rows": 8,
+          "invalid_outputs": 0,
+          "tool_uses": {
+            "audit_steps": 10,
+            "public_variant": 0,
+            "search_textbook": 9,
+            "verify_case": 7
+          },
+          "model_calls": {
+            "total": 35,
+            "per_case": 4.375
+          },
+          "tool_calls": {
+            "total": 26,
+            "per_case": 3.25
+          },
+          "elapsed_ms": {
+            "total": 63092,
+            "per_case": 7886.5
+          },
+          "total_tokens": {
+            "total": 66152,
+            "per_case": 8269.0
+          },
+          "transport_attempts": {
+            "total": 35,
+            "per_case": 4.375
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        },
+        "ambiguous": {
+          "composite_accuracy": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "numeric_accuracy": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "first_error_accuracy": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "false_positive_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "clarification_rate": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_verification_rate": {
+            "count": 3,
+            "total": 6,
+            "rate": 0.5
+          },
+          "citation_coverage": {
+            "count": 2,
+            "total": 4,
+            "rate": 0.5
+          },
+          "rows": 4,
+          "invalid_outputs": 0,
+          "tool_uses": {
+            "audit_steps": 4,
+            "public_variant": 0,
+            "search_textbook": 8,
+            "verify_case": 0
+          },
+          "model_calls": {
+            "total": 17,
+            "per_case": 4.25
+          },
+          "tool_calls": {
+            "total": 12,
+            "per_case": 3.0
+          },
+          "elapsed_ms": {
+            "total": 29883,
+            "per_case": 7470.75
+          },
+          "total_tokens": {
+            "total": 31374,
+            "per_case": 7843.5
+          },
+          "transport_attempts": {
+            "total": 17,
+            "per_case": 4.25
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        },
+        "verification": {
+          "composite_accuracy": {
+            "count": 1,
+            "total": 4,
+            "rate": 0.25
+          },
+          "numeric_accuracy": {
+            "count": 3,
+            "total": 4,
+            "rate": 0.75
+          },
+          "first_error_accuracy": {
+            "count": 1,
+            "total": 2,
+            "rate": 0.5
+          },
+          "false_positive_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "clarification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "verification_rate": {
+            "count": 2,
+            "total": 4,
+            "rate": 0.5
+          },
+          "citation_verification_rate": {
+            "count": 0,
+            "total": 2,
+            "rate": 0.0
+          },
+          "citation_coverage": {
+            "count": 0,
+            "total": 4,
+            "rate": 0.0
+          },
+          "rows": 4,
+          "invalid_outputs": 0,
+          "tool_uses": {
+            "audit_steps": 4,
+            "public_variant": 1,
+            "search_textbook": 4,
+            "verify_case": 3
+          },
+          "model_calls": {
+            "total": 16,
+            "per_case": 4.0
+          },
+          "tool_calls": {
+            "total": 12,
+            "per_case": 3.0
+          },
+          "elapsed_ms": {
+            "total": 32039,
+            "per_case": 8009.75
+          },
+          "total_tokens": {
+            "total": 34173,
+            "per_case": 8543.25
+          },
+          "transport_attempts": {
+            "total": 16,
+            "per_case": 4.0
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        }
+      }
+    },
+    "multi_agent": {
+      "composite_accuracy": {
+        "count": 30,
+        "total": 36,
+        "rate": 0.833333
+      },
+      "numeric_accuracy": {
+        "count": 29,
+        "total": 32,
+        "rate": 0.90625
+      },
+      "first_error_accuracy": {
+        "count": 21,
+        "total": 22,
+        "rate": 0.954545
+      },
+      "false_positive_rate": {
+        "count": 2,
+        "total": 8,
+        "rate": 0.25
+      },
+      "clarification_rate": {
+        "count": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "verification_rate": {
+        "count": 2,
+        "total": 4,
+        "rate": 0.5
+      },
+      "citation_verification_rate": {
+        "count": 35,
+        "total": 73,
+        "rate": 0.479452
+      },
+      "citation_coverage": {
+        "count": 26,
+        "total": 36,
+        "rate": 0.722222
+      },
+      "rows": 36,
+      "invalid_outputs": 0,
+      "tool_uses": {
+        "audit_steps": 101,
+        "public_variant": 0,
+        "search_textbook": 40,
+        "verify_case": 0
+      },
+      "model_calls": {
+        "total": 186,
+        "per_case": 5.167
+      },
+      "tool_calls": {
+        "total": 141,
+        "per_case": 3.917
+      },
+      "elapsed_ms": {
+        "total": 241749,
+        "per_case": 6715.25
+      },
+      "total_tokens": {
+        "total": 278712,
+        "per_case": 7742.0
+      },
+      "transport_attempts": {
+        "total": 186,
+        "per_case": 5.167
+      },
+      "transport_retries": {
+        "total": 0,
+        "per_case": 0.0
+      },
+      "usage_missing_calls": {
+        "total": 0,
+        "per_case": 0.0
+      },
+      "by_category": {
+        "wrong": {
+          "composite_accuracy": {
+            "count": 18,
+            "total": 20,
+            "rate": 0.9
+          },
+          "numeric_accuracy": {
+            "count": 19,
+            "total": 20,
+            "rate": 0.95
+          },
+          "first_error_accuracy": {
+            "count": 19,
+            "total": 20,
+            "rate": 0.95
+          },
+          "false_positive_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "clarification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_verification_rate": {
+            "count": 17,
+            "total": 37,
+            "rate": 0.459459
+          },
+          "citation_coverage": {
+            "count": 14,
+            "total": 20,
+            "rate": 0.7
+          },
+          "rows": 20,
+          "invalid_outputs": 0,
+          "tool_uses": {
+            "audit_steps": 56,
+            "public_variant": 0,
+            "search_textbook": 22,
+            "verify_case": 0
+          },
+          "model_calls": {
+            "total": 102,
+            "per_case": 5.1
+          },
+          "tool_calls": {
+            "total": 78,
+            "per_case": 3.9
+          },
+          "elapsed_ms": {
+            "total": 127766,
+            "per_case": 6388.3
+          },
+          "total_tokens": {
+            "total": 147251,
+            "per_case": 7362.55
+          },
+          "transport_attempts": {
+            "total": 102,
+            "per_case": 5.1
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        },
+        "alternative": {
+          "composite_accuracy": {
+            "count": 6,
+            "total": 8,
+            "rate": 0.75
+          },
+          "numeric_accuracy": {
+            "count": 7,
+            "total": 8,
+            "rate": 0.875
+          },
+          "first_error_accuracy": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "false_positive_rate": {
+            "count": 2,
+            "total": 8,
+            "rate": 0.25
+          },
+          "clarification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_verification_rate": {
+            "count": 7,
+            "total": 19,
+            "rate": 0.368421
+          },
+          "citation_coverage": {
+            "count": 5,
+            "total": 8,
+            "rate": 0.625
+          },
+          "rows": 8,
+          "invalid_outputs": 0,
+          "tool_uses": {
+            "audit_steps": 24,
+            "public_variant": 0,
+            "search_textbook": 8,
+            "verify_case": 0
+          },
+          "model_calls": {
+            "total": 42,
+            "per_case": 5.25
+          },
+          "tool_calls": {
+            "total": 32,
+            "per_case": 4.0
+          },
+          "elapsed_ms": {
+            "total": 54628,
+            "per_case": 6828.5
+          },
+          "total_tokens": {
+            "total": 62925,
+            "per_case": 7865.625
+          },
+          "transport_attempts": {
+            "total": 42,
+            "per_case": 5.25
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        },
+        "ambiguous": {
+          "composite_accuracy": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "numeric_accuracy": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "first_error_accuracy": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "false_positive_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "clarification_rate": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "verification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "citation_verification_rate": {
+            "count": 5,
+            "total": 8,
+            "rate": 0.625
+          },
+          "citation_coverage": {
+            "count": 3,
+            "total": 4,
+            "rate": 0.75
+          },
+          "rows": 4,
+          "invalid_outputs": 0,
+          "tool_uses": {
+            "audit_steps": 10,
+            "public_variant": 0,
+            "search_textbook": 4,
+            "verify_case": 0
+          },
+          "model_calls": {
+            "total": 22,
+            "per_case": 5.5
+          },
+          "tool_calls": {
+            "total": 14,
+            "per_case": 3.5
+          },
+          "elapsed_ms": {
+            "total": 28345,
+            "per_case": 7086.25
+          },
+          "total_tokens": {
+            "total": 33476,
+            "per_case": 8369.0
+          },
+          "transport_attempts": {
+            "total": 22,
+            "per_case": 5.5
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        },
+        "verification": {
+          "composite_accuracy": {
+            "count": 2,
+            "total": 4,
+            "rate": 0.5
+          },
+          "numeric_accuracy": {
+            "count": 3,
+            "total": 4,
+            "rate": 0.75
+          },
+          "first_error_accuracy": {
+            "count": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "false_positive_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "clarification_rate": {
+            "count": 0,
+            "total": 0,
+            "rate": null
+          },
+          "verification_rate": {
+            "count": 2,
+            "total": 4,
+            "rate": 0.5
+          },
+          "citation_verification_rate": {
+            "count": 6,
+            "total": 9,
+            "rate": 0.666667
+          },
+          "citation_coverage": {
+            "count": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "rows": 4,
+          "invalid_outputs": 0,
+          "tool_uses": {
+            "audit_steps": 11,
+            "public_variant": 0,
+            "search_textbook": 6,
+            "verify_case": 0
+          },
+          "model_calls": {
+            "total": 20,
+            "per_case": 5.0
+          },
+          "tool_calls": {
+            "total": 17,
+            "per_case": 4.25
+          },
+          "elapsed_ms": {
+            "total": 31010,
+            "per_case": 7752.5
+          },
+          "total_tokens": {
+            "total": 35060,
+            "per_case": 8765.0
+          },
+          "transport_attempts": {
+            "total": 20,
+            "per_case": 5.0
+          },
+          "transport_retries": {
+            "total": 0,
+            "per_case": 0.0
+          },
+          "usage_missing_calls": {
+            "total": 0,
+            "per_case": 0.0
+          }
+        }
+      }
+    }
+  },
+  "paired_multi_vs_single_tools": {
+    "overall": {
+      "multi_correct_single_incorrect": 2,
+      "single_correct_multi_incorrect": 3,
+      "same_result": 31,
+      "model_calls_per_case_delta": 0.861,
+      "tool_calls_per_case_delta": 0.834,
+      "elapsed_ms_per_case_delta": -1083.361,
+      "total_tokens_per_case_delta": -764.444
+    },
+    "wrong": {
+      "multi_correct_single_incorrect": 1,
+      "single_correct_multi_incorrect": 1,
+      "same_result": 18,
+      "model_calls_per_case_delta": 0.75,
+      "tool_calls_per_case_delta": 0.85,
+      "elapsed_ms_per_case_delta": -1398.5,
+      "total_tokens_per_case_delta": -1364.1
+    },
+    "alternative": {
+      "multi_correct_single_incorrect": 0,
+      "single_correct_multi_incorrect": 2,
+      "same_result": 6,
+      "model_calls_per_case_delta": 0.875,
+      "tool_calls_per_case_delta": 0.75,
+      "elapsed_ms_per_case_delta": -1058.0,
+      "total_tokens_per_case_delta": -403.375
+    },
+    "ambiguous": {
+      "multi_correct_single_incorrect": 0,
+      "single_correct_multi_incorrect": 0,
+      "same_result": 4,
+      "model_calls_per_case_delta": 1.25,
+      "tool_calls_per_case_delta": 0.5,
+      "elapsed_ms_per_case_delta": -384.5,
+      "total_tokens_per_case_delta": 525.5
+    },
+    "verification": {
+      "multi_correct_single_incorrect": 1,
+      "single_correct_multi_incorrect": 0,
+      "same_result": 3,
+      "model_calls_per_case_delta": 1.0,
+      "tool_calls_per_case_delta": 1.25,
+      "elapsed_ms_per_case_delta": -257.25,
+      "total_tokens_per_case_delta": 221.75
+    }
+  },
+  "observed_response_models": [
+    "deepseek-flash"
+  ]
+}

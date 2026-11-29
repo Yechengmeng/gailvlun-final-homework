@@ -1,0 +1,26 @@
+.notebook-scroll { display: grid; align-content: start; gap: .9rem; flex: 1; min-height: 0; overflow: auto; padding: 1rem; }
+.notebook-row { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; min-width: 0; }
+.notebook-panel > .panel-heading, .notebook-editor > header { justify-content: space-between; }
+.notebook-card { display: grid; gap: .65rem; padding: .9rem; background: var(--surface); border-radius: var(--radius-card); box-shadow: 0 0 0 1px var(--hairline); }
+.notebook-editor { border-radius: var(--radius-composer); background: var(--composer-bg); }
+.notebook-toolbar { padding: .75rem; }
+.notebook-filters label { flex: 1 1 8rem; min-width: 0; }
+.notebook-filters input, .notebook-filters select { width: 100%; }
+.notebook-panel label { display: grid; gap: .18rem; font-size: .82rem; color: var(--ink-3); }
+.notebook-panel input, .notebook-panel select, .notebook-panel textarea { padding: .35rem .5rem; width: 100%; }
+.notebook-panel textarea { resize: vertical; }
+.notebook-fields { min-width: 0; display: grid; margin: 0; padding: 0; gap: .55rem; border: 0; }
+.notebook-uploader { padding: .45rem .55rem; border-radius: var(--radius-control); background: var(--surface-2); }
+.notebook-group { display: grid; gap: .7rem; }
+.notebook-group h3 { font-size: 1rem; }
+.notebook-group h3 small { color: var(--ink-3); font-weight: 400; }
+.notebook-card h4 { margin: 0; font-size: .96rem; overflow-wrap: anywhere; }
+.notebook-note { color: var(--ink-3); font-size: .83rem; }
+.notebook-badge { padding: .06rem .45rem; border-radius: 999px; color: var(--ink-2); background: var(--surface-3); font-size: .73rem; }
+.notebook-warning { color: var(--warn); background: var(--warn-bg); }
+.notebook-contents { display: grid; margin: 0; gap: .45rem; }
+.notebook-contents > div { min-width: 0; padding: .45rem .6rem; background: var(--surface-2); border-radius: var(--radius-inset); }
+.notebook-contents dt { color: var(--ink-3); font-size: .76rem; }
+.notebook-contents dd { margin: .12rem 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.notebook-note-editor label { margin-bottom: .4rem; }
+.notebook-note-editor button + button { margin-left: .4rem; }

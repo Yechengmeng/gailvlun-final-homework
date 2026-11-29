@@ -1,0 +1,1043 @@
+{
+  "items": [
+    {
+      "id": "section-2.1",
+      "chain": 1,
+      "section_id": "2.1",
+      "number": "2.1",
+      "title": "条件概率、乘法定理",
+      "printed_page": 28,
+      "pdf_page": 40,
+      "conditions": [
+        "条件概率 P(A|B) 以事件 B 已发生为条件，要求 P(B)>0。"
+      ],
+      "prerequisite_ids": [
+        "1.1.2",
+        "1.2"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 29,
+          "pdf_page": 41
+        }
+      ],
+      "verification_evidence": "PDF 40 可见第 2 章和 2.1 标题，相邻 PDF 39、41 的页码分别为 P.27、29。"
+    },
+    {
+      "id": "definition-2.1.1",
+      "chain": 1,
+      "section_id": "2.1",
+      "number": "定义 2.1.1",
+      "title": "条件概率的定义",
+      "printed_page": 29,
+      "pdf_page": 41,
+      "conditions": [
+        "A、B 为事件，P(B)>0。P(A|B)=P(A∩B)/P(B)。"
+      ],
+      "prerequisite_ids": [
+        "section-2.1",
+        "1.2"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.29 页眉与定义 2.1.1、式 (2.1) 同页。"
+    },
+    {
+      "id": "section-2.2",
+      "chain": 1,
+      "section_id": "2.2",
+      "number": "2.2",
+      "title": "全概率公式小节",
+      "printed_page": 31,
+      "pdf_page": 43,
+      "conditions": [
+        "用两两互不相容的原因事件覆盖目标事件，参与条件化的事件概率须为正。"
+      ],
+      "prerequisite_ids": [
+        "definition-2.1.1",
+        "1.2"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 32,
+          "pdf_page": 44
+        }
+      ],
+      "verification_evidence": "P.31 页眉及下半页 2.2 标题，公式在紧接的 P.32。"
+    },
+    {
+      "id": "theorem-2.2.1",
+      "chain": 1,
+      "section_id": "2.2",
+      "number": "定理 2.2.1",
+      "title": "全概率公式",
+      "printed_page": 32,
+      "pdf_page": 44,
+      "conditions": [
+        "A₁,…,Aₙ 两两互不相容，每个 P(Aᵢ)>0，且目标事件 B 包含于这些事件的并。"
+      ],
+      "prerequisite_ids": [
+        "definition-2.1.1",
+        "section-2.2",
+        "1.2"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.32 页眉与定理 2.2.1、式 (2.6) 同页。"
+    },
+    {
+      "id": "section-2.3",
+      "chain": 1,
+      "section_id": "2.3",
+      "number": "2.3",
+      "title": "贝叶斯公式小节",
+      "printed_page": 33,
+      "pdf_page": 45,
+      "conditions": [
+        "用先验和似然反推条件概率，观测事件须有正概率。"
+      ],
+      "prerequisite_ids": [
+        "theorem-2.2.1",
+        "definition-2.1.1"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 34,
+          "pdf_page": 46
+        }
+      ],
+      "verification_evidence": "P.33 下半页出现 2.3 标题，定理在下一页 P.34。"
+    },
+    {
+      "id": "theorem-2.3.1",
+      "chain": 1,
+      "section_id": "2.3",
+      "number": "定理 2.3.1",
+      "title": "贝叶斯公式",
+      "printed_page": 34,
+      "pdf_page": 46,
+      "conditions": [
+        "A₁,…,Aₙ 两两互不相容，每个 P(Aᵢ)>0，其并覆盖观测事件 B，且 P(B)>0。"
+      ],
+      "prerequisite_ids": [
+        "definition-2.1.1",
+        "theorem-2.2.1"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.34 页眉与定理 2.3.1、式 (2.7) 同页，相邻 PDF 45 和 47 为 P.33 和 P.35。"
+    },
+    {
+      "id": "example-2.3.2",
+      "chain": 1,
+      "section_id": "2.3",
+      "number": "例 2.3.2",
+      "title": "一次检测阳性后的患病概率",
+      "printed_page": 34,
+      "pdf_page": 46,
+      "conditions": [
+        "从所述居民中随机抽取一人。已知患病率、患病时的检出率、未患病时的误诊率。用阳性作为条件。"
+      ],
+      "prerequisite_ids": [
+        "definition-2.1.1",
+        "theorem-2.2.1",
+        "theorem-2.3.1"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.34 页下半部的例 2.3.2，给出的患病率、检出率与误诊率分别为 0.1%、0.95 和 0.002。"
+    },
+    {
+      "id": "section-2.4",
+      "chain": 1,
+      "section_id": "2.4",
+      "number": "2.4",
+      "title": "事件的独立性",
+      "printed_page": 35,
+      "pdf_page": 47,
+      "conditions": [
+        "使用事件交集的乘积规则须有相应的独立性。只写条件概率形式时，条件事件的概率须为正。"
+      ],
+      "prerequisite_ids": [
+        "definition-2.1.1",
+        "1.2"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 37,
+          "pdf_page": 49
+        }
+      ],
+      "verification_evidence": "P.35 有 2.4、2.4.1 标题及式 (2.8)，P.37 开始讨论多个事件。"
+    },
+    {
+      "id": "definition-2.4.1",
+      "chain": 1,
+      "section_id": "2.4.1",
+      "number": "定义 2.4.1",
+      "title": "两个事件相互独立",
+      "printed_page": 35,
+      "pdf_page": 47,
+      "conditions": [
+        "A、B 为事件，通过 P(A∩B)=P(A)P(B) 定义独立。若改用 P(B|A)=P(B) 判断，须有 P(A)>0（定理 2.4.1）。"
+      ],
+      "prerequisite_ids": [
+        "section-2.4",
+        "definition-2.1.1"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.35 页眉与定义 2.4.1、定理 2.4.1 同页。"
+    },
+    {
+      "id": "section-2.4.2",
+      "chain": 1,
+      "section_id": "2.4.2",
+      "number": "2.4.2",
+      "title": "多个事件的独立性",
+      "printed_page": 37,
+      "pdf_page": 49,
+      "conditions": [
+        "相互独立要求任一大小至少为 2 的子组的交集概率等于各自概率乘积。逐对独立只检查二元子组。"
+      ],
+      "prerequisite_ids": [
+        "definition-2.4.1"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.37 可见 2.4.2 标题与定义 2.4.2，前一页是 P.36。"
+    },
+    {
+      "id": "definition-6.3.1",
+      "chain": 2,
+      "section_id": "6.3.1",
+      "number": "定义 6.3.1",
+      "title": "χ² 分布",
+      "printed_page": 158,
+      "pdf_page": 170,
+      "conditions": [
+        "自由度为 n 的 χ² 随机变量是 n 个相互独立的标准正态随机变量的平方和，n≥1。"
+      ],
+      "prerequisite_ids": [
+        "3.5",
+        "4.4"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.158 下半部可见 6.3.1 标题和定义 6.3.1，相邻 PDF 171 为 P.159。"
+    },
+    {
+      "id": "definition-6.3.2",
+      "chain": 2,
+      "section_id": "6.3.2",
+      "number": "定义 6.3.2",
+      "title": "t 分布",
+      "printed_page": 159,
+      "pdf_page": 171,
+      "conditions": [
+        "若 X~N(0,1)、Y~χ²(n) 且 X 与 Y 独立，则 X/√(Y/n) 服从自由度为 n 的 t 分布。"
+      ],
+      "prerequisite_ids": [
+        "3.5",
+        "4.4",
+        "definition-6.3.1"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 160,
+          "pdf_page": 172
+        }
+      ],
+      "verification_evidence": "定义在 P.159 末尾起始，P.160 顶部接续给出比值和自由度。"
+    },
+    {
+      "id": "section-6.4",
+      "chain": 2,
+      "section_id": "6.4",
+      "number": "6.4",
+      "title": "统计量及抽样分布",
+      "printed_page": 163,
+      "pdf_page": 175,
+      "conditions": [
+        "统计量由样本构成，不含未知参数。正态总体抽样分布公式适用于相应的正态随机样本。"
+      ],
+      "prerequisite_ids": [
+        "6.1.3",
+        "3.5",
+        "definition-6.3.1",
+        "definition-6.3.2"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 164,
+          "pdf_page": 176
+        },
+        {
+          "printed_page": 165,
+          "pdf_page": 177
+        }
+      ],
+      "verification_evidence": "P.163 为 6.4 起始页，接续 P.164 和 P.165。"
+    },
+    {
+      "id": "definition-6.4.2",
+      "chain": 2,
+      "section_id": "6.4",
+      "number": "定义 6.4.2",
+      "title": "样本均值与样本方差",
+      "printed_page": 163,
+      "pdf_page": 175,
+      "conditions": [
+        "当 n≥2 时，书中样本方差 S² 使用 n−1 作分母。P.164 另记分母为 n 的样本二阶中心矩 S*²。"
+      ],
+      "prerequisite_ids": [
+        "6.1.3",
+        "5.2",
+        "section-6.4"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 164,
+          "pdf_page": 176
+        }
+      ],
+      "verification_evidence": "P.163 定义 6.4.2、式 (6.8)、(6.9)，P.164 区分两种分母。"
+    },
+    {
+      "id": "corollary-6.4.1",
+      "chain": 2,
+      "section_id": "6.4",
+      "number": "推论 6.4.1",
+      "title": "样本均值的标准化",
+      "printed_page": 165,
+      "pdf_page": 177,
+      "conditions": [
+        "样本为正态总体 N(μ,σ²) 的独立同分布样本，σ>0。用总体 σ 标准化。"
+      ],
+      "prerequisite_ids": [
+        "3.5",
+        "6.1.3",
+        "definition-6.4.2"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.165 有推论 6.4.1 和式 (6.11)。"
+    },
+    {
+      "id": "theorem-6.4.2",
+      "chain": 2,
+      "section_id": "6.4",
+      "number": "定理 6.4.2",
+      "title": "样本方差的抽样分布",
+      "printed_page": 165,
+      "pdf_page": 177,
+      "conditions": [
+        "正态随机样本，σ²>0、n≥2，S² 按 n−1 为分母定义。样本均值和 S² 独立，(n−1)S²/σ² 服从 χ²(n−1)。"
+      ],
+      "prerequisite_ids": [
+        "definition-6.4.2",
+        "definition-6.3.1",
+        "6.1.3"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.165 定理 6.4.2 和式 (6.12)，上一页 P.164 介绍抽样分布。"
+    },
+    {
+      "id": "theorem-6.4.3",
+      "chain": 2,
+      "section_id": "6.4",
+      "number": "定理 6.4.3",
+      "title": "样本均值的 t 枢轴量",
+      "printed_page": 165,
+      "pdf_page": 177,
+      "conditions": [
+        "正态随机样本，σ²>0、n≥2。使用样本标准差 S=√S²，(X̄−μ)√n/S 的自由度是 n−1。"
+      ],
+      "prerequisite_ids": [
+        "corollary-6.4.1",
+        "theorem-6.4.2",
+        "definition-6.3.2"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.165 定理 6.4.3 和式 (6.13)，证明利用正态枢轴量与 χ² 枢轴量的独立性。"
+    },
+    {
+      "id": "section-7.2",
+      "chain": 2,
+      "section_id": "7.2",
+      "number": "7.2",
+      "title": "区间估计与置信水平",
+      "printed_page": 185,
+      "pdf_page": 197,
+      "conditions": [
+        "频率学派的置信水平针对重复抽样产生的随机区间覆盖固定参数的概率。0<α<1。"
+      ],
+      "prerequisite_ids": [
+        "section-6.4",
+        "7.1.3"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 186,
+          "pdf_page": 198
+        }
+      ],
+      "verification_evidence": "P.185 开始 7.2，并在式 (7.11) 后解释随机区间。P.186 介绍枢轴量法。"
+    },
+    {
+      "id": "section-7.2.1",
+      "chain": 2,
+      "section_id": "7.2.1",
+      "number": "7.2.1",
+      "title": "单个正态总体参数的区间估计",
+      "printed_page": 186,
+      "pdf_page": 198,
+      "conditions": [
+        "取自同一正态总体的独立同分布样本。总体方差是否已知决定均值区间所用的枢轴量。"
+      ],
+      "prerequisite_ids": [
+        "section-7.2",
+        "corollary-6.4.1",
+        "theorem-6.4.3"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 187,
+          "pdf_page": 199
+        }
+      ],
+      "verification_evidence": "P.186 有 7.2.1 标题和已知方差情形，P.187 有未知方差情形。"
+    },
+    {
+      "id": "mean-ci-known-variance",
+      "chain": 2,
+      "section_id": "7.2.1",
+      "number": "7.2.1 第 1 项（7.13）",
+      "title": "总体方差已知时的均值置信区间",
+      "printed_page": 186,
+      "pdf_page": 198,
+      "conditions": [
+        "正态随机样本，已知总体标准差 σ>0。双侧区间使用标准正态分布的上侧 α/2 分位数及 σ/√n。"
+      ],
+      "prerequisite_ids": [
+        "corollary-6.4.1",
+        "section-7.2.1"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.186 第 1 项及式 (7.12)、(7.13)。"
+    },
+    {
+      "id": "example-7.2.1",
+      "chain": 2,
+      "section_id": "7.2.1",
+      "number": "例 7.2.1",
+      "title": "已知标准差的机床孔径均值区间",
+      "printed_page": 186,
+      "pdf_page": 198,
+      "conditions": [
+        "孔径服从正态总体，题目给出总体标准差、样本均值、样本量和置信水平。"
+      ],
+      "prerequisite_ids": [
+        "mean-ci-known-variance"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 187,
+          "pdf_page": 199
+        }
+      ],
+      "verification_evidence": "例 7.2.1 题干在 P.186 页底，解答在相邻 P.187 页顶。"
+    },
+    {
+      "id": "mean-ci-unknown-variance",
+      "chain": 2,
+      "section_id": "7.2.1",
+      "number": "7.2.1 第 2 项（7.15）",
+      "title": "总体方差未知时的均值置信区间",
+      "printed_page": 187,
+      "pdf_page": 199,
+      "conditions": [
+        "正态随机样本，n≥2，总体方差未知。由 S² 按 n−1 分母求得 S，用 t(n−1) 的上侧 α/2 分位数与 S/√n。"
+      ],
+      "prerequisite_ids": [
+        "theorem-6.4.3",
+        "section-7.2.1"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.187 第 2 项及式 (7.14)、(7.15)。"
+    },
+    {
+      "id": "example-7.2.2",
+      "chain": 2,
+      "section_id": "7.2.1",
+      "number": "例 7.2.2",
+      "title": "未知总体方差的胡椒粉净重均值区间",
+      "printed_page": 187,
+      "pdf_page": 199,
+      "conditions": [
+        "单个正态总体，给出样本数据和置信水平。用样本标准差和自由度 n−1 的 t 分位数。"
+      ],
+      "prerequisite_ids": [
+        "definition-6.4.2",
+        "mean-ci-unknown-variance"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.187 可见例 7.2.2 完整题干和解答，自由度用 8−1。"
+    },
+    {
+      "id": "distribution-binomial",
+      "chain": 3,
+      "section_id": "3.2.3",
+      "number": "3.2.3 式 (3.5)",
+      "title": "二项分布与有放回抽样",
+      "printed_page": 52,
+      "pdf_page": 64,
+      "conditions": [
+        "固定进行 n 次相互独立的伯努利试验，每次成功概率均为 p。教材式 (3.5) 取 0<p<1。X 计数成功次数，P(X=k)=C(n,k)pᵏ(1−p)ⁿ⁻ᵏ，k=0,…,n。",
+        "有限总体的等概率独立有放回抽样中，若 N 件产品含 M 件次品，每次抽到次品的概率为 M/N。"
+      ],
+      "prerequisite_ids": ["2.5", "3.2.2"],
+      "error_codes": ["sampling_binomial"],
+      "verified": true,
+      "related_pages": [
+        {"printed_page": 53, "pdf_page": 65}
+      ],
+      "verification_evidence": "P.52 可见 3.2.3、式 (3.5) 和例 3.2.1 的有放回题设。P.53 续写每次抽一件的解答。"
+    },
+    {
+      "id": "distribution-hypergeometric",
+      "chain": 3,
+      "section_id": "3.2.6",
+      "number": "3.2.6 式 (3.8)",
+      "title": "超几何分布与无放回抽样",
+      "printed_page": 56,
+      "pdf_page": 68,
+      "conditions": [
+        "N 件中恰有 M 件目标物，等概率无放回抽取 n≤N 件。X 计数抽中的目标物，P(X=k)=C(M,k)C(N−M,n−k)/C(N,n)。",
+        "可行的 k 满足 max(0,n−(N−M))≤k≤min(M,n)。教材把不可行的组合项记为零。"
+      ],
+      "prerequisite_ids": ["1.3.2", "3.2.1", "distribution-binomial"],
+      "error_codes": ["sampling_binomial"],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "P.56 可见 3.2.6、式 (3.8)、组合项越界为零的约定，以及有放回和无放回模型的对照。相邻 PDF 67、69 的页眉为 P.55、57。"
+    },
+    {
+      "id": "distribution-exponential",
+      "chain": 3,
+      "section_id": "3.4.3",
+      "number": "3.4.3 式 (3.27)、(3.28)",
+      "title": "指数分布的密度与分布函数",
+      "printed_page": 63,
+      "pdf_page": 75,
+      "conditions": [
+        "速率参数 λ>0。x>0 时，密度为 λexp(−λx)，分布函数为 1−exp(−λx)。教材在 x≤0 处将这两个函数均记为零。",
+        "例 3.4.2 给定电子管已使用到 t 小时，并设紧接的 Δt 小时间隔内失效的概率为 λΔt+o(Δt)。这里 λ 不随已用时长 t 改变。"
+      ],
+      "prerequisite_ids": ["3.3", "3.4.1"],
+      "error_codes": [],
+      "verified": true,
+      "related_pages": [
+        {"printed_page": 64, "pdf_page": 76},
+        {"printed_page": 65, "pdf_page": 77}
+      ],
+      "verification_evidence": "P.63 的式 (3.27)、(3.28) 给出密度、分布函数和正速率参数。例 3.4.2 位于 P.64–65。"
+    },
+    {
+      "id": "exponential-memoryless",
+      "chain": 3,
+      "section_id": "3.4.3",
+      "number": "3.4.3 无记忆性",
+      "title": "指数分布的无记忆性",
+      "printed_page": 65,
+      "pdf_page": 77,
+      "conditions": [
+        "若 X 服从速率 λ>0 的指数分布，教材对 s,t>0 给出 P(X≥s+t | X≥s)=P(X≥t)=exp(−λt)。s 是已存活时长，t 是额外时长。",
+        "先确认题设允许指数寿命模型，再使用这一条件尾概率等式。"
+      ],
+      "prerequisite_ids": ["definition-2.1.1", "distribution-exponential"],
+      "error_codes": [],
+      "verified": true,
+      "related_pages": [
+        {"printed_page": 63, "pdf_page": 75},
+        {"printed_page": 64, "pdf_page": 76}
+      ],
+      "verification_evidence": "P.65 上半页写出 s,t>0、尾概率之比及无记忆性等式。相邻 PDF 76、78 的页眉为 P.64、66。"
+    },
+    {
+      "id": "transform-one-variable",
+      "chain": 3,
+      "section_id": "3.6",
+      "number": "3.6 分布函数法及定理 3.7.1",
+      "title": "一元随机变量函数的分布",
+      "printed_page": 71,
+      "pdf_page": 83,
+      "conditions": [
+        "离散型 X 按 Y=g(X) 的取值合并同一像的概率。",
+        "先将 F_Y(y)=P(g(X)≤y) 写成关于 X 的事件。教材以 F_Y 连续且除有限个点外导数存在并连续为充分条件，用 F_Y 的导数求密度。",
+        "若在有效取值区间内 g 严格单调，且所用逆函数 h 在像区间内可微，使用 f_Y(y)=f_X(h(y))|h′(y)|。有多段逆函数时，对落在各原像区间内的贡献求和。"
+      ],
+      "prerequisite_ids": ["3.2.1", "3.3", "3.4.1"],
+      "error_codes": ["inverse_jacobian", "transform_branches"],
+      "verified": true,
+      "related_pages": [
+        {"printed_page": 70, "pdf_page": 82},
+        {"printed_page": 74, "pdf_page": 86},
+        {"printed_page": 75, "pdf_page": 87}
+      ],
+      "verification_evidence": "P.70 的例 3.6.1 合并同一像的离散概率。P.71 的式 (3.41)、(3.42) 给出分布函数法。P.74–75 的定理 3.7.1、3.7.2 和式 (3.43)、(3.44) 给出单调和分段单调公式。"
+    },
+    {
+      "id": "transform-square",
+      "chain": 3,
+      "section_id": "3.7.1",
+      "number": "例 3.7.2（另解例 3.6.3）",
+      "title": "平方变换的两个逆分支与导数绝对值",
+      "printed_page": 75,
+      "pdf_page": 87,
+      "conditions": [
+        "教材例题取 X 为标准正态。对连续型 X，Y=X² 在 y>0 对应 −√y 与 √y。各逆分支的导数绝对值均为 1/(2√y)。",
+        "在 y>0，f_Y(y)=[f_X(−√y)+f_X(√y)]/(2√y)，其中落在 X 的取值范围外的密度按零处理。y<0 时密度为零，y=0 的单点取值可按教材记为零。",
+        "用分布函数法时，y>0 对应事件 −√y≤X≤√y。"
+      ],
+      "prerequisite_ids": ["transform-one-variable", "3.5"],
+      "error_codes": ["inverse_jacobian", "transform_branches"],
+      "verified": true,
+      "related_pages": [
+        {"printed_page": 71, "pdf_page": 83},
+        {"printed_page": 72, "pdf_page": 84},
+        {"printed_page": 74, "pdf_page": 86}
+      ],
+      "verification_evidence": "P.75 定理 3.7.2 的式 (3.44) 与例 3.7.2 同页，例中分别写出 −√y、√y 与两项导数绝对值。P.71–72 的例 3.6.3 用分布函数法解同一题。"
+    },
+    {
+      "id": "sum-convolution",
+      "chain": 3,
+      "section_id": "4.5.1",
+      "number": "4.5.1 式 (4.31)、(4.32)",
+      "title": "独立随机变量之和与卷积",
+      "printed_page": 96,
+      "pdf_page": 108,
+      "conditions": [
+        "X、Y 独立且均有概率密度时，Z=X+Y 的密度为 f_X(x)f_Y(z−x) 对 x 在实轴上的积分。有效积分范围需同时满足 x 与 z−x 各自的取值条件。",
+        "若仅知联合密度，使用 f_(X,Y)(x,z−x) 对 x 在实轴上的积分。独立时才可分解为边缘密度的乘积。",
+        "例 4.5.1 对独立的非负整数型 X、Y，用 i=0,…,k 的各项 P(X=i)P(Y=k−i) 求和。"
+      ],
+      "prerequisite_ids": ["4.3.1", "4.4", "transform-one-variable"],
+      "error_codes": [],
+      "verified": true,
+      "related_pages": [
+        {"printed_page": 94, "pdf_page": 106},
+        {"printed_page": 95, "pdf_page": 107},
+        {"printed_page": 97, "pdf_page": 109}
+      ],
+      "verification_evidence": "P.94–95 给出离散和及联合密度下的积分区域。P.96 在式 (4.29)–(4.32) 区分联合密度与独立时的卷积，并开始例 4.5.3。P.97 给出均匀变量卷积的分段积分范围。"
+    },
+    {
+      "id": "extrema-independent",
+      "chain": 3,
+      "section_id": "4.5.3",
+      "number": "4.5.3 式 (4.42)–(4.45)",
+      "title": "独立随机变量最大值与最小值的分布",
+      "printed_page": 101,
+      "pdf_page": 113,
+      "conditions": [
+        "两变量独立时，最大值≤z 要求两变量都≤z，所以 F_max(z)=F_X(z)F_Y(z)。",
+        "最小值>z 要求两变量都>z，所以 F_min(z)=1−[1−F_X(z)][1−F_Y(z)]。",
+        "推广到 n 个变量时，乘积写法要求相互独立。若还同分布，则相同的分布函数或生存函数可写成 n 次幂。"
+      ],
+      "prerequisite_ids": ["3.3", "4.4"],
+      "error_codes": ["extrema_event"],
+      "verified": true,
+      "related_pages": [
+        {"printed_page": 102, "pdf_page": 114}
+      ],
+      "verification_evidence": "P.101 式 (4.42)–(4.45) 给出独立极值的分布函数。P.102 的例 4.5.6 以独立指数寿命说明串联取最小值、并联取最大值。"
+    },
+    {
+      "id": "test-errors",
+      "chain": 4,
+      "section_id": "8.1.3",
+      "number": "8.1.3 及例 8.5.1",
+      "title": "假设检验的两类错误与功效",
+      "printed_page": 200,
+      "pdf_page": 212,
+      "conditions": [
+        "观察到的样本落在检验规则指定的拒绝域时，拒绝原假设 H₀。",
+        "H₀ 成立却被拒绝是第一类错误。在 H₀ 下，拒绝域的概率须受显著性水平 α 控制。",
+        "某个备择参数为真时，未拒绝 H₀ 是第二类错误，其概率 β 随备择参数变化。由互补事件可得该参数处的功效为 1−β。"
+      ],
+      "prerequisite_ids": ["8.1.2", "definition-2.1.1"],
+      "error_codes": ["test_error_type"],
+      "verified": true,
+      "related_pages": [
+        {"printed_page": 199, "pdf_page": 211},
+        {"printed_page": 216, "pdf_page": 228},
+        {"printed_page": 217, "pdf_page": 229}
+      ],
+      "verification_evidence": "P.199 的 8.1.3 标题后接 P.200 的两类错误定义。例 8.5.1 在 P.216–217 对给定 H₁ 比较同显著性水平下两个拒绝域的 β。功效是由教材给出的 β 事件取补集得到。"
+    },
+    {
+      "id": "mean-test-z",
+      "chain": 4,
+      "section_id": "8.2.1",
+      "number": "8.2.1 式 (8.1)–(8.5) 及表 8.2",
+      "title": "正态均值已知总体方差时的 u（z）检验",
+      "printed_page": 201,
+      "pdf_page": 213,
+      "conditions": [
+        "取自单个正态总体的随机样本，总体标准差 σ 已知且为正。U=(X̄−μ₀)/(σ/√n)，在 μ=μ₀ 时服从标准正态。",
+        "以 u_q 表示标准正态上侧 q 分位数。备择 μ≠μ₀ 时，拒绝域是 |U|≥u_(α/2)。备择 μ>μ₀ 时用 U≥u_α，备择 μ<μ₀ 时用 U≤−u_α。"
+      ],
+      "prerequisite_ids": ["test-errors", "3.5", "corollary-6.4.1"],
+      "error_codes": ["test_critical_tail"],
+      "verified": true,
+      "related_pages": [
+        {"printed_page": 202, "pdf_page": 214},
+        {"printed_page": 203, "pdf_page": 215},
+        {"printed_page": 210, "pdf_page": 222}
+      ],
+      "verification_evidence": "P.201 写出 u 统计量、双侧拒绝判据及例 8.2.1。P.202 定义拒绝域，P.202–203 推导右侧拒绝域，P.210 表 8.2 前三行列出双侧、右侧和左侧拒绝域。"
+    },
+    {
+      "id": "mean-test-t",
+      "chain": 4,
+      "section_id": "8.2.2",
+      "number": "8.2.2 式 (8.6)–(8.9) 及表 8.2",
+      "title": "正态均值未知总体方差时的 t 检验",
+      "printed_page": 203,
+      "pdf_page": 215,
+      "conditions": [
+        "取自单个正态总体的随机样本，n≥2，总体方差未知。用按 n−1 作分母的样本方差求 S，当 S>0 时计算 T=(X̄−μ₀)/(S/√n)。在 μ=μ₀ 时 T 服从 t(n−1)。",
+        "以 t_q(n−1) 表示上侧 q 分位数。备择 μ≠μ₀ 时，拒绝域是 |T|≥t_(α/2)(n−1)。备择 μ>μ₀ 时用 T≥t_α(n−1)，备择 μ<μ₀ 时用 T≤−t_α(n−1)。"
+      ],
+      "prerequisite_ids": ["test-errors", "definition-6.4.2", "theorem-6.4.3"],
+      "error_codes": ["unknown_variance_z", "wrong_degrees_of_freedom", "test_critical_tail"],
+      "verified": true,
+      "related_pages": [
+        {"printed_page": 204, "pdf_page": 216},
+        {"printed_page": 205, "pdf_page": 217},
+        {"printed_page": 210, "pdf_page": 222}
+      ],
+      "verification_evidence": "P.203 的式 (8.6) 给出 t 统计量与 n−1 自由度。P.204–205 推导双侧和左侧判据并给出例 8.2.3、8.2.4。P.210 表 8.2 列出单个正态总体均值的 t 检验三种拒绝域。"
+    },
+    {
+      "id": "test-p-value",
+      "chain": 4,
+      "section_id": "8.2.1",
+      "number": "例 8.2.1（p 值补充复算）",
+      "title": "测距仪双侧检验的 p 值补充复算",
+      "printed_page": 201,
+      "pdf_page": 213,
+      "conditions": [
+        "p 值按备择方向计算。对于零假设边界下的标准正态或中心 t 统计量，给定观测值 q，右侧用 P(Q≥q)，左侧用 P(Q≤q)，双侧用 P(|Q|≥|q|)。",
+        "原书例 8.2.1 给出 μ₀=500 m、σ=10 m、n=9、X̄=510 m，使用双侧临界值拒绝 H₀。用同一数据补算得到 U=3，SciPy 算得 p≈0.00270，结论与原书一致。"
+      ],
+      "prerequisite_ids": ["mean-test-z", "test-errors"],
+      "error_codes": ["p_value_definition", "test_critical_tail"],
+      "verified": true,
+      "related_pages": [
+        {"printed_page": 202, "pdf_page": 214}
+      ],
+      "verification_evidence": "P.201 的例 8.2.1 载有数据、双侧检验和临界值法的原书结论。p 值为根据该例和同页标准正态尾概率补算的结果，使用 2 × scipy.stats.norm.sf(abs(3))。"
+    },
+    {
+      "id": "variance-ci-chi-square",
+      "section_id": "7.2.1",
+      "number": "7.2.1 第 3 项，式 (7.17)",
+      "title": "单正态总体方差的 χ² 置信区间",
+      "printed_page": 188,
+      "pdf_page": 200,
+      "conditions": ["一个正态总体的独立随机样本，总体均值未知。", "(n−1)S²/σ² 服从自由度为 n−1 的 χ² 分布。双侧区间将尾概率平分，注意反解时分位数在分母。"],
+      "prerequisite_ids": ["theorem-6.4.2"],
+      "verified": true,
+      "related_pages": [{"printed_page": 187, "pdf_page": 199}, {"printed_page": 189, "pdf_page": 201}],
+      "verification_evidence": "PDF 199 印 P.187，正文下部见第 3 项和枢轴量。PDF 200 页眉印 P.188，正文含式 (7.17) 及例 7.2.3。PDF 201 印 P.189，说明两尾概率的一般分配。"
+    },
+    {
+      "id": "pooled-mean-ci",
+      "section_id": "7.2.2",
+      "number": "7.2.2 第 1 项，式 (7.20)",
+      "title": "两独立正态总体等方差的均值差区间",
+      "printed_page": 189,
+      "pdf_page": 201,
+      "conditions": ["两组来自相互独立的正态总体样本，两总体方差未知但相等。", "用两组的组内平方和合并估计共同方差，t 的自由度为 n₁+n₂−2。"],
+      "prerequisite_ids": ["theorem-6.4.3"],
+      "verified": true,
+      "related_pages": [{"printed_page": 190, "pdf_page": 202}],
+      "verification_evidence": "PDF 201 的页眉印 P.189，并见 7.2.2 第 1 项的独立条件、合并标准差和 t 枢轴量，PDF 202 印 P.190 并给出式 (7.20)。"
+    },
+    {
+      "id": "ratio-ci-f",
+      "section_id": "7.2.2",
+      "number": "7.2.2 第 2 项，式 (7.22)",
+      "title": "两独立正态总体方差比的 F 置信区间",
+      "printed_page": 190,
+      "pdf_page": 202,
+      "conditions": ["两组独立且分别来自正态总体。先固定分子、分母与对应的自由度顺序。", "用样本方差比除以 F 分位数反解总体方差比区间。"],
+      "prerequisite_ids": ["7.2.2"],
+      "verified": true,
+      "related_pages": [{"printed_page": 189, "pdf_page": 201}, {"printed_page": 191, "pdf_page": 203}],
+      "verification_evidence": "PDF 202 的页眉印 P.190，正文见第 2 项、式 (7.22) 与例 7.2.4，夹在印 P.189 和 P.191 的两页之间。"
+    },
+    {
+      "id": "variance-test-chi-square",
+      "section_id": "8.2.3",
+      "number": "8.2.3，式 (8.10)–(8.12)",
+      "title": "单正态总体方差的 χ² 检验",
+      "printed_page": 205,
+      "pdf_page": 217,
+      "conditions": ["总体正态、均值未知。用 (n−1)S²/σ₀² 与 χ²(n−1) 的相应尾部比较。", "P.205 给出双侧检验，P.206–207 给出右侧检验，左侧拒绝域可见 P.210 表 8.2。"],
+      "prerequisite_ids": ["theorem-6.4.2", "8.2"],
+      "verified": true,
+      "related_pages": [{"printed_page": 206, "pdf_page": 218}, {"printed_page": 207, "pdf_page": 219}, {"printed_page": 210, "pdf_page": 222}],
+      "verification_evidence": "PDF 217 印 P.205，见 8.2.3 χ² 检验、式 (8.10) 和图 8.3。相邻 PDF 218、219 印 P.206、207，PDF 222 印 P.210 并收录表 8.2。"
+    },
+    {
+      "id": "pooled-mean-test",
+      "section_id": "8.3.1",
+      "number": "8.3.1 第 1、2 项，式 (8.13)–(8.15)",
+      "title": "两独立正态总体等方差的合并 t 检验",
+      "printed_page": 207,
+      "pdf_page": 219,
+      "conditions": ["两组样本相互独立、来自正态总体。两总体方差未知但相等。", "用合并方差构造 t 统计量，自由度为 n₁+n₂−2。"],
+      "prerequisite_ids": ["8.3", "pooled-mean-ci"],
+      "verified": true,
+      "related_pages": [{"printed_page": 208, "pdf_page": 220}, {"printed_page": 210, "pdf_page": 222}],
+      "verification_evidence": "PDF 219 印 P.207，正文写出两组独立假设及式 (8.13)。PDF 220 印 P.208，给出合并标准差、自由度、例 8.3.1 和右侧检验。"
+    },
+    {
+      "id": "paired-mean-test",
+      "section_id": "8.3.1",
+      "number": "8.3.1 第 3 项，例 8.3.2",
+      "title": "配对差的 t 检验",
+      "printed_page": 208,
+      "pdf_page": 220,
+      "conditions": ["同一对象或匹配对象成对观测，各对独立，差值为正态样本。", "逐对作差，再用差值的样本均值、样本标准差与 n−1 自由度计算。"],
+      "prerequisite_ids": ["mean-test-t"],
+      "verified": true,
+      "related_pages": [{"printed_page": 209, "pdf_page": 221}, {"printed_page": 218, "pdf_page": 230}, {"printed_page": 219, "pdf_page": 231}],
+      "verification_evidence": "PDF 220 印 P.208，第 3 项以配对试验引出逐对作差。PDF 221 印 P.209，给出例 8.3.2。例 8.5.2 的解二与比较在 PDF 230–231，说明配对由研究设计决定。"
+    },
+    {
+      "id": "ratio-test-f",
+      "section_id": "8.3.2",
+      "number": "8.3.2，式 (8.16)–(8.17)",
+      "title": "两独立正态总体方差的 F 检验",
+      "printed_page": 209,
+      "pdf_page": 221,
+      "conditions": ["两组独立正态样本，总体均值未知，固定样本方差比的顺序与对应自由度。", "原书以方差比 1 为边界；如果给定其他正的比值，需再用该比值标准化。"],
+      "prerequisite_ids": ["8.3", "ratio-ci-f"],
+      "verified": true,
+      "related_pages": [{"printed_page": 208, "pdf_page": 220}, {"printed_page": 210, "pdf_page": 222}],
+      "verification_evidence": "PDF 221 印 P.209，见 8.3.2、式 (8.16) 和例 8.3.3。相邻 PDF 222 印 P.210，给出式 (8.17) 和表 8.2。"
+    },
+    {
+      "id": "welch-mean-test",
+      "section_id": "8.5",
+      "number": "例 8.5.2 解一，式 (8.25)–(8.26)",
+      "title": "不合并方差的 t 统计量与近似自由度",
+      "printed_page": 218,
+      "pdf_page": 230,
+      "conditions": ["括号内两组方差除以各自样本量，近似自由度由 Welch–Satterthwaite 公式给出。", "独立双样本适用。原书例题用这组公式对照配对解，最终依据地块配对的试验设计采用配对 t。", "原书查表时把近似自由度取成邻近整数。工作台直接以未取整的自由度调用 SciPy。"],
+      "prerequisite_ids": ["pooled-mean-test", "paired-mean-test"],
+      "verified": true,
+      "related_pages": [{"printed_page": 217, "pdf_page": 229}, {"printed_page": 219, "pdf_page": 231}],
+      "verification_evidence": "PDF 230 印 P.218，式 (8.25) 给出未合并的统计量，式 (8.26) 给出近似自由度。PDF 229 是题设，PDF 231 比较两种解法并说明配对更合适。"
+    },
+    {
+      "id": "event-union",
+      "chain": null,
+      "section_id": "1.3.2",
+      "number": "式 (1.10)",
+      "title": "两事件概率的加法公式",
+      "printed_page": 15,
+      "pdf_page": 27,
+      "conditions": [
+        "任意两事件相加后应减去交集的概率。只有交集的概率为零时才可直接相加。"
+      ],
+      "prerequisite_ids": [
+        "1.2"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 14,
+          "pdf_page": 26
+        },
+        {
+          "printed_page": 16,
+          "pdf_page": 28
+        }
+      ],
+      "verification_evidence": "扫描正文 P.15／PDF 27 可见对应公式及标题。按相邻正文页或已核对的节目录交叉确认偏移。"
+    },
+    {
+      "id": "joint-density",
+      "chain": null,
+      "section_id": "4.3.1",
+      "number": "式 (4.11)–(4.14)",
+      "title": "联合密度、区域概率与边缘密度",
+      "printed_page": 86,
+      "pdf_page": 98,
+      "conditions": [
+        "非负联合密度在整个平面积分为 1。对事件所在区域积分得到概率，对另一变量积分得到边缘密度。"
+      ],
+      "prerequisite_ids": [
+        "4.1",
+        "4.3"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 85,
+          "pdf_page": 97
+        },
+        {
+          "printed_page": 87,
+          "pdf_page": 99
+        }
+      ],
+      "verification_evidence": "扫描正文 P.86／PDF 98 可见对应公式及标题。按相邻正文页或已核对的节目录交叉确认偏移。"
+    },
+    {
+      "id": "expectation",
+      "chain": null,
+      "section_id": "5.1.3",
+      "number": "定理 5.1.1",
+      "title": "随机变量函数的数学期望",
+      "printed_page": 118,
+      "pdf_page": 130,
+      "conditions": [
+        "有可积的随机变量函数时，可以直接使用原随机变量的分布求期望。"
+      ],
+      "prerequisite_ids": [
+        "5.1.1",
+        "5.1.2"
+      ],
+      "verified": true,
+      "related_pages": [],
+      "verification_evidence": "扫描正文 P.118／PDF 130 可见对应公式及标题。按相邻正文页或已核对的节目录交叉确认偏移。"
+    },
+    {
+      "id": "variance",
+      "chain": null,
+      "section_id": "5.2.2",
+      "number": "式 (5.24)",
+      "title": "独立随机变量和的方差",
+      "printed_page": 128,
+      "pdf_page": 140,
+      "conditions": [
+        "各变量方差存在且相互独立时，和的方差等于各变量方差之和。常数乘法需平方缩放系数。"
+      ],
+      "prerequisite_ids": [
+        "5.2.1",
+        "4.4"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 127,
+          "pdf_page": 139
+        }
+      ],
+      "verification_evidence": "扫描正文 P.128／PDF 140 可见对应公式及标题。按相邻正文页或已核对的节目录交叉确认偏移。"
+    },
+    {
+      "id": "clt",
+      "chain": null,
+      "section_id": "5.5",
+      "number": "定理 5.5.1",
+      "title": "独立同分布中心极限定理",
+      "printed_page": 141,
+      "pdf_page": 153,
+      "conditions": [
+        "样本独立同分布，具有有限均值和有限正方差。用 nμ 与 σ√n 标准化和，近似法用于样本量充分大时。"
+      ],
+      "prerequisite_ids": [
+        "5.1",
+        "5.2",
+        "5.4"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 140,
+          "pdf_page": 152
+        },
+        {
+          "printed_page": 142,
+          "pdf_page": 154
+        }
+      ],
+      "verification_evidence": "扫描正文 P.141／PDF 153 可见对应公式及标题。按相邻正文页或已核对的节目录交叉确认偏移。"
+    },
+    {
+      "id": "moment-estimation",
+      "chain": null,
+      "section_id": "7.1.1",
+      "number": "式 (7.1)–(7.3)",
+      "title": "矩估计法",
+      "printed_page": 173,
+      "pdf_page": 185,
+      "conditions": [
+        "将对应的总体矩与样本矩相等，解出未知参数并检查参数空间。所用的总体矩必须存在。"
+      ],
+      "prerequisite_ids": [
+        "5.3",
+        "6.2"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 174,
+          "pdf_page": 186
+        }
+      ],
+      "verification_evidence": "扫描正文 P.173／PDF 185 可见对应公式及标题。按相邻正文页或已核对的节目录交叉确认偏移。"
+    },
+    {
+      "id": "maximum-likelihood",
+      "chain": null,
+      "section_id": "7.1.2",
+      "number": "式 (7.4)–(7.7)",
+      "title": "最大似然估计法",
+      "printed_page": 177,
+      "pdf_page": 189,
+      "conditions": [
+        "按独立样本构造联合似然并在参数空间求最大值。支持集依赖参数时须检查边界，不能只解似然方程。"
+      ],
+      "prerequisite_ids": [
+        "6.2",
+        "7.1"
+      ],
+      "verified": true,
+      "related_pages": [
+        {
+          "printed_page": 176,
+          "pdf_page": 188
+        },
+        {
+          "printed_page": 178,
+          "pdf_page": 190
+        }
+      ],
+      "verification_evidence": "扫描正文 P.177／PDF 189 可见对应公式及标题。按相邻正文页或已核对的节目录交叉确认偏移。"
+    }
+  ]
+}

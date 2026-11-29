@@ -1,0 +1,14 @@
+/.codegraph/
+/.projectmem/
+/.env
+/data/raw/
+/data/cache/
+*.db*
+/*.pdf
+/*.zip
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+/frontend/dist/

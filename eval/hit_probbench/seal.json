@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "model": "deepseek-flash",
+  "case_count": 36,
+  "blind_review_count": 36,
+  "files": {
+    "backend/agents.py": "c0e89797820ae9b1f60584dbf19d7470ec937c7512858c3871e1ee7d19435caf",
+    "backend/llm.py": "d7b082ec137282c80c7f0cfbf3f4127df3e913031adf93108ea19259c2296212",
+    "backend/phase2_api.py": "1616925ebb37057d6d34ea61dbb50d32e51fc2d5c3fc2a553cdac0eb57b99631",
+    "backend/storage.py": "68007ef4375eb79b4d7006baa31ddf0de49bd8dc18c8b6e3f143011062450890",
+    "backend/teaching.py": "3ce82dcf46d4d16255b543ba8dd3896fbb7ea559fd0f1511f9aefdd430ec1d0c",
+    "backend/tools/dual_verify.py": "9091e9d8be733b7a32c5a73173364f3e9a92c480c39a4808968ba6f3bdabe089",
+    "backend/tools/symbolic_audit.py": "2b26d1ff2000ec4f99b101aa41e78d7eac3a0246efcda8a86a685c011a188376",
+    "backend/tools/textbook.py": "14d656308514c26251f25b3f8df43b7d63507f3d8e2b3f7e037dc721d830f0af",
+    "data/exams/shenzhen_blueprint.json": "4b72a7a41ec0c08d4d84d971229e14be369b09686c64d8caf97d60a9550f5c98",
+    "data/textbook/items.json": "5882327b4fb1ded6a7fe1f529118802ad151f6a9dc19070ec11a74fa9db156bc",
+    "data/textbook/toc.json": "2dbdf4529932f4b9a5b66cf321f351b4617a0028255cc77c922fe6ad47508aa1",
+    "eval/dev_cases/dev_cases.json": "fe01486a33363dc696333b5fa6ff56c0606e0302579ca91794ec93597282c8fd",
+    "eval/hit_probbench/blind_reviews.jsonl": "eba8bc64bb5ff111c7242c74187fd5f77c3d14c19a18d5f1bd467383e5e8e398",
+    "eval/hit_probbench/cases.json": "67ca91138cc72ea9448aa481704b9ad8fc8e60e4aac9abc8064e1cd01d27f5b4",
+    "scripts/blind_hit_probbench.py": "15d14137c6ad7b01e5b9ebe646b7fc4ee1351da7ebc01b5c176e24a7b1834757",
+    "scripts/build_hit_probbench.py": "8bbdb7fd61363233787fc9d36c3e25afcfaae98d9501671192b6a60c2ea8dc68",
+    "scripts/hit_probbench.py": "5cfd8d5f576b6f44ae0baa1a1a6598713d85766224b92d198b31f5e7f06f2a44",
+    "scripts/run_benchmark.py": "920ea33883d8896b4ac9f360cfecffec759de550df34b93714fbb9d05a5a7195"
+  },
+  "runtime": {
+    "python": "3.14.7",
+    "numpy": "2.5.5",
+    "openai": "2.54.0",
+    "pydantic": "2.14.4",
+    "scipy": "1.18.1",
+    "sympy": "1.14.0"
+  },
+  "gateway_sha256": "a34e2a4708ed1c61008a151688838dcf1c44d4e7f08054633e72ba7c0b16cfc1",
+  "setup_id": "45c27eee7c6dbdada3f9d7d5640c5a36c58af8f1b5b78138c54b827d9bacf8f9"
+}

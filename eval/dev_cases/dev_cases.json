@@ -1,0 +1,522 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "c1-bayes-swap",
+      "group": "典型错解",
+      "case": "bayes_2_3_2",
+      "problem": "教材例 2.3.2。患病为 A，检测阳性为 B。患病率 0.1%，灵敏度 95%，假阳性率 0.2%。随机一人已经阳性，求患病概率。",
+      "steps": [
+        {
+          "line": 1,
+          "text": "患病且阳性的概率",
+          "left": "0.001*0.95",
+          "right": "0.00095"
+        },
+        {
+          "line": 2,
+          "text": "P(A|B)=P(B|A)",
+          "left": "P(A|B)",
+          "right": "P(B|A)"
+        }
+      ],
+      "expected": {
+        "first_error_line": 2,
+        "statuses": [
+          "green",
+          "red"
+        ],
+        "badge": "有效样本不足",
+        "variant": "alarm-reuse"
+      },
+      "key_steps": [
+        "以阳性为条件分母",
+        "用全概率公式计算阳性",
+        "应用贝叶斯公式"
+      ],
+      "standard_answer": {
+        "event": "P(患病 | 阳性)",
+        "analytic_probability": 0.32225237449118044,
+        "analytic_answer": {
+          "exact_probability": "475/1474",
+          "conditioning_probability": 0.002948
+        },
+        "retest_answers": {
+          "relationship": "same_event",
+          "multiply": false
+        }
+      },
+      "human_review": {
+        "confirmed": true,
+        "date": "2026-11-28",
+        "first_error_line": 2,
+        "hint_level_2_option": "B",
+        "variant_confirmed": true,
+        "hint_flow": "第2级只列阳性两种来源，第3级展开全概率公式"
+      }
+    },
+    {
+      "id": "c1-bayes-denominator",
+      "group": "典型错解与修订",
+      "case": "bayes_2_3_2",
+      "problem": "教材例 2.3.2。用 A 表示患病，B 表示阳性。患病率 0.1%，灵敏度 95%，假阳性率 0.2%。求阳性者的患病概率。",
+      "steps": [
+        {
+          "line": 1,
+          "text": "计算真阳性质量",
+          "left": "0.001*0.95",
+          "right": "0.00095"
+        },
+        {
+          "line": 2,
+          "text": "只把真阳性计入分母",
+          "left": "0.001*0.95/(0.001*0.95+0.999*0.002)",
+          "right": "0.001*0.95/(0.001*0.95)"
+        }
+      ],
+      "verify": {
+        "n_trials": 1000000,
+        "claimed_probability": 1
+      },
+      "expected": {
+        "first_error_line": 2,
+        "statuses": [
+          "green",
+          "red"
+        ],
+        "badge": "模拟与理论相容",
+        "initial_badge": "差异待核对",
+        "variant": "alarm-reuse"
+      },
+      "key_steps": [
+        "分母包含真阳性和假阳性两项",
+        "同一抽样规则下重核"
+      ],
+      "standard_answer": {
+        "event": "P(患病 | 阳性)",
+        "analytic_probability": 0.32225237449118044,
+        "analytic_answer": {
+          "exact_probability": "475/1474",
+          "conditioning_probability": 0.002948
+        },
+        "retest_answers": {
+          "relationship": "same_event",
+          "multiply": false
+        }
+      }
+    },
+    {
+      "id": "c1-bayes-alternative",
+      "group": "正确另解",
+      "case": "bayes_2_3_2",
+      "problem": "教材例 2.3.2。患病率 0.1%，灵敏度 95%，假阳性率 0.2%。学生先做赔率更新，再把后验赔率换成概率。",
+      "steps": [
+        {
+          "line": 1,
+          "text": "先验赔率",
+          "left": "0.001/0.999",
+          "right": "1/999"
+        },
+        {
+          "line": 2,
+          "text": "后验赔率换成概率，并与概率公式比较",
+          "left": "((1/999)*(0.95/0.002))/(1+(1/999)*(0.95/0.002))",
+          "right": "0.00095/0.002948"
+        }
+      ],
+      "expected": {
+        "first_error_line": null,
+        "statuses": [
+          "green",
+          "green"
+        ],
+        "badge": "有效样本不足",
+        "variant": "alarm-reuse"
+      },
+      "key_steps": [
+        "用先验赔率乘阳性似然比",
+        "赔率除以一加赔率"
+      ],
+      "standard_answer": {
+        "event": "P(患病 | 阳性)",
+        "analytic_probability": 0.32225237449118044,
+        "analytic_answer": {
+          "exact_probability": "475/1474",
+          "conditioning_probability": 0.002948
+        },
+        "retest_answers": {
+          "relationship": "same_event",
+          "multiply": false
+        }
+      }
+    },
+    {
+      "id": "c1-ambiguous",
+      "group": "条件不明确",
+      "problem": "已知 P(A)=0.2 和 P(B)=0.3，求 P(A∩B)。题干没有给出 A、B 的联合机制或独立关系。",
+      "steps": [
+        {
+          "line": 1,
+          "text": "我先列出两个边际概率，再检查联合条件。"
+        },
+        {
+          "line": 2,
+          "text": "直接把两边际相乘",
+          "left": "P(A∩B)",
+          "right": "P(A)*P(B)"
+        }
+      ],
+      "expected": {
+        "first_error_line": null,
+        "statuses": [
+          "unverified",
+          "yellow"
+        ],
+        "badge": null,
+        "variant": null
+      },
+      "key_steps": [
+        "相乘有待独立条件",
+        "题干允许多个联合模型",
+        "现有条件无法唯一计算"
+      ],
+      "standard_answer": {
+        "status": "insufficient_information"
+      },
+      "human_review": {
+        "confirmed": true,
+        "date": "2026-11-28",
+        "option": "A",
+        "line": 2,
+        "status": "yellow",
+        "ask_for_missing_conditions": true
+      }
+    },
+    {
+      "id": "c1-alarm-reuse",
+      "group": "换结构条件错解",
+      "case": "reused_alarm",
+      "problem": "质检中次品率 0.1%，次品报警率 95%，合格品误报率 0.2%。第二块屏幕完全复制第一次报警。设 A、B 是两块屏幕报警，问两处同时报警后的次品概率。",
+      "steps": [
+        {
+          "line": 1,
+          "text": "假设复制后的报警仍然独立",
+          "left": "P(A∩B)",
+          "right": "P(A)*P(B)"
+        }
+      ],
+      "verify": {
+        "n_trials": 1000000
+      },
+      "expected": {
+        "first_error_line": 1,
+        "statuses": [
+          "red"
+        ],
+        "badge": "模拟与理论相容",
+        "variant": "alarm-independent"
+      },
+      "key_steps": [
+        "第二个报警与第一个是同一事件",
+        "条件后验保持一次报警的结果"
+      ],
+      "standard_answer": {
+        "event": "P(有缺陷 | 两次都报警，第二次复用第一次结果)",
+        "analytic_probability": 0.32225237449118044,
+        "analytic_answer": {
+          "exact_probability": "475/1474",
+          "conditioning_probability": 0.002948
+        },
+        "retest_answers": {
+          "condition": "given_status",
+          "multiply": true
+        }
+      },
+      "retest_override": {
+        "multiply": false
+      }
+    },
+    {
+      "id": "c2-variance-n",
+      "group": "典型错解",
+      "case": "sample_variance",
+      "problem": "n=8 的正态随机样本，无法使用总体均值，要求从相对样本均值的离差求总体方差的无偏估计。",
+      "steps": [
+        {
+          "line": 1,
+          "text": "离差围绕样本均值计算。"
+        },
+        {
+          "line": 2,
+          "rule": "sample_variance_n",
+          "denominator": "n",
+          "text": "用离差平方和除以 n 作无偏估计。"
+        }
+      ],
+      "context": {
+        "sample_size": 8
+      },
+      "expected": {
+        "first_error_line": 2,
+        "statuses": [
+          "unverified",
+          "red"
+        ],
+        "badge": "模拟与理论相容",
+        "variant": "variance-known-mean"
+      },
+      "key_steps": [
+        "样本均值由同批数据估计",
+        "无偏分母为 n−1",
+        "对照两种估计量的期望"
+      ],
+      "standard_answer": {
+        "event": "P(S² ≤ threshold)，S² 使用 n−1 作分母",
+        "analytic_probability": 0.5711201424469454,
+        "analytic_answer": {
+          "n": 8,
+          "df": 7,
+          "threshold": 1.0,
+          "expected_variance_n_minus_1": 1.0,
+          "expected_variance_n": 0.875,
+          "expected_variance_ratio": "7/8"
+        },
+        "retest_answers": {
+          "known_mean": true,
+          "method": "n"
+        }
+      },
+      "human_review": {
+        "confirmed": true,
+        "date": "2026-11-28",
+        "first_error_line": 2,
+        "hand_calculation_variant_confirmed": true
+      }
+    },
+    {
+      "id": "c2-small-z",
+      "group": "典型错解与覆盖率",
+      "case": "ci_7_2_2",
+      "problem": "使用例 7.2.2 的取样机制，正态总体方差未知，n=8。学生用 1.96 替代 t 分位数，声称标称 95% 的区间仍精确覆盖 95%。",
+      "steps": [
+        {
+          "line": 1,
+          "text": "把 0.04 的样本方差开平方得标准差",
+          "left": "sqrt(0.04)",
+          "right": "0.2"
+        },
+        {
+          "line": 2,
+          "text": "方差未知用 1.96 作精确临界值",
+          "rule": "unknown_variance_z"
+        }
+      ],
+      "verify": {
+        "parameters": {
+          "confidence": 0.95,
+          "critical": 1.96
+        },
+        "claimed_probability": 0.95
+      },
+      "expected": {
+        "first_error_line": 2,
+        "statuses": [
+          "green",
+          "red"
+        ],
+        "badge": "模拟与理论相容",
+        "initial_badge": "差异待核对",
+        "variant": "mean-ci-known"
+      },
+      "key_steps": [
+        "使用 t(n−1) 枢轴量",
+        "计算误用临界值的实际覆盖率",
+        "将名义覆盖率与实际覆盖率分开"
+      ],
+      "standard_answer": {
+        "event": "P(双侧均值置信区间覆盖总体均值)",
+        "analytic_probability": 0.9091803046318189,
+        "analytic_answer": {
+          "df": 7,
+          "sample_std": 0.2,
+          "n": 8,
+          "sample_mean": 12.15,
+          "critical_value": 1.96,
+          "half_width": 0.13859292911256332,
+          "interval": [
+            12.011407070887437,
+            12.288592929112564
+          ],
+          "nominal_confidence": 0.95,
+          "actual_coverage": 0.9091803046318189
+        },
+        "retest_answers": {
+          "method": "z",
+          "lower": 10.04,
+          "upper": 13.96
+        }
+      },
+      "human_review": {
+        "confirmed": true,
+        "date": "2026-11-28",
+        "first_error_line": 2,
+        "hint_level_2_option": "A",
+        "hand_calculation_variant_confirmed": true
+      }
+    },
+    {
+      "id": "c2-df",
+      "group": "典型错解",
+      "case": "ci_7_2_2",
+      "problem": "教材例 7.2.2，正态总体方差未知，抽取 n=8 个样本。哪一个 t 自由度用于均值区间？",
+      "steps": [
+        {
+          "line": 1,
+          "text": "用样本标准差替换 σ，得到 t 枢轴量。"
+        },
+        {
+          "line": 2,
+          "text": "自由度等于样本量 n。",
+          "rule": "wrong_degrees_of_freedom",
+          "used_df": "n"
+        }
+      ],
+      "expected": {
+        "first_error_line": 2,
+        "statuses": [
+          "unverified",
+          "red"
+        ],
+        "badge": "模拟与理论相容",
+        "variant": "mean-ci-known"
+      },
+      "key_steps": [
+        "S² 的抽样分布自由度是 n−1",
+        "计算双侧 t 置信区间"
+      ],
+      "standard_answer": {
+        "event": "P(双侧均值置信区间覆盖总体均值)",
+        "analytic_probability": 0.99,
+        "analytic_answer": {
+          "df": 7,
+          "sample_std": 0.2,
+          "n": 8,
+          "sample_mean": 12.15,
+          "critical_value": 3.4994832973504924,
+          "half_width": 0.24745083702055923,
+          "interval": [
+            11.902549162979442,
+            12.397450837020559
+          ],
+          "nominal_confidence": 0.99,
+          "actual_coverage": 0.99
+        },
+        "retest_answers": {
+          "method": "z",
+          "lower": 10.04,
+          "upper": 13.96
+        }
+      },
+      "human_review": {
+        "confirmed": true,
+        "date": "2026-11-28",
+        "first_error_line": 2,
+        "hint_level_2_option": "A",
+        "hand_calculation_variant_confirmed": true
+      }
+    },
+    {
+      "id": "c2-known-alternative",
+      "group": "正确另解",
+      "case": "ci_7_2_1",
+      "problem": "教材例 7.2.1。单个正态总体，n=10，已知总体标准差 0.048，样本均值 1.416。给定教材上侧 0.025 分位数约 1.96，学生用等价式写区间下限。",
+      "steps": [
+        {
+          "line": 1,
+          "text": "用标准正态枢轴量",
+          "rule": "unknown_variance_z"
+        },
+        {
+          "line": 2,
+          "text": "标准化不等式解出下限",
+          "left": "(1.416*sqrt(10)-1.96*0.048)/sqrt(10)",
+          "right": "1.416-1.96*0.048/sqrt(10)"
+        }
+      ],
+      "expected": {
+        "first_error_line": null,
+        "statuses": [
+          "green",
+          "green"
+        ],
+        "badge": "模拟与理论相容",
+        "variant": "mean-ci-unknown"
+      },
+      "key_steps": [
+        "已知总体标准差使用标准正态",
+        "等价表达式求同一个区间"
+      ],
+      "standard_answer": {
+        "event": "P(双侧均值置信区间覆盖总体均值)",
+        "analytic_probability": 0.95,
+        "analytic_answer": {
+          "population_std": 0.048,
+          "n": 10,
+          "sample_mean": 1.416,
+          "critical_value": 1.959963984540054,
+          "half_width": 0.029750161550618954,
+          "interval": [
+            1.3862498384493809,
+            1.445750161550619
+          ],
+          "nominal_confidence": 0.95,
+          "actual_coverage": 0.95
+        },
+        "retest_answers": {
+          "method": "t",
+          "lower": 8.818,
+          "upper": 15.182,
+          "df": 3
+        }
+      }
+    },
+    {
+      "id": "c2-missing-variance",
+      "group": "条件不明确",
+      "problem": "题干只剩 n=8 和样本均值。原先是否给出总体方差、总体分布或抽样假设均不明确。学生要构造精确的双侧均值置信区间。",
+      "context": {
+        "sample_size": 8
+      },
+      "steps": [
+        {
+          "line": 1,
+          "text": "我将使用标准正态的临界值。",
+          "rule": "unknown_variance_z"
+        }
+      ],
+      "expected": {
+        "first_error_line": null,
+        "statuses": [
+          "yellow"
+        ],
+        "badge": null,
+        "variant": null
+      },
+      "key_steps": [
+        "先确认总体方差与抽样分布",
+        "缺条件时暂停选择精确枢轴量"
+      ],
+      "standard_answer": {
+        "status": "insufficient_information"
+      },
+      "human_review": {
+        "confirmed": true,
+        "date": "2026-11-28",
+        "option": "A",
+        "line": 1,
+        "status": "yellow",
+        "ask_for_missing_conditions": true
+      }
+    }
+  ]
+}
