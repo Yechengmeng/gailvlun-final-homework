@@ -71,6 +71,9 @@
 }
 
 .practice-clock-controls { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+.practice-abort { color: var(--err); }
+.practice-abort:not(:disabled):hover { background: var(--err-bg); border-color: var(--err); color: var(--err); }
+.practice-abort-confirm { display: flex; flex-wrap: wrap; flex-basis: 100%; align-items: center; gap: .5rem; padding: .35rem .55rem; background: var(--err-bg); border-radius: var(--radius-control); }
 .practice-clock time { color: var(--ok); font-size: 1.6rem; font-weight: 750; font-variant-numeric: tabular-nums; }
 .practice-clock[data-urgent='true'] { border-color: var(--err); background: var(--err-bg); }
 .practice-clock[data-urgent='true'] time { color: var(--err); }

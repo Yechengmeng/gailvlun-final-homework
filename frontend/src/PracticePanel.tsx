@@ -66,6 +66,7 @@ async function request<T>(url: string, method = 'GET', body?: object, signal?: A
     const detail: unknown = await response.json().then((data) => data.detail).catch(() => null)
     throw Object.assign(new Error(typeof detail === 'string' ? detail : `请求失败（${response.status}）。`), { status: response.status })
   }
+  if (response.status === 204) return undefined as T
   return response.json() as Promise<T>
 }
 
@@ -97,10 +98,12 @@ function DurationFields({ kind, value, change, disabled, invalid }: {
   </div>
 }
 
-function AssessmentClock({ record, remaining, title, handwriting, busy, changeTimer }: {
-  record: Quiz; remaining: number; title: string; handwriting?: boolean; busy: boolean; changeTimer: (paused: boolean) => void
+function AssessmentClock({ record, remaining, title, handwriting, busy, changeTimer, onAbort }: {
+  record: Quiz; remaining: number; title: string; handwriting?: boolean; busy: boolean
+  changeTimer: (paused: boolean) => void; onAbort: () => void
 }) {
   const paused = record.paused === true
+  const [confirmAbort, setConfirmAbort] = useState(false)
   return <header className="practice-clock" data-urgent={!paused && !record.untimed && remaining <= 60} data-paused={paused}>
     <div><h3>{title}</h3><p>闭卷手算{!handwriting && ' · 无提示'} · {durationText(record)} · {record.question_count} 题 · {record.max_points} 分</p></div>
     <div className="practice-clock-controls">
@@ -109,7 +112,15 @@ function AssessmentClock({ record, remaining, title, handwriting, busy, changeTi
         <button type="button" className="secondary" disabled={busy || (!paused && remaining <= 0)}
           onClick={() => changeTimer(!paused)}>{paused ? '继续计时' : '暂停计时'}</button>
       </>}
+      {!confirmAbort && <button type="button" className="secondary practice-abort" disabled={busy} onClick={() => setConfirmAbort(true)}>
+        提前结束（不评分）
+      </button>}
     </div>
+    {confirmAbort && <div className="practice-abort-confirm" role="group" aria-label="确认提前结束">
+      <p>本卷作答会被清除。</p>
+      <button type="button" className="secondary practice-abort" disabled={busy} onClick={onAbort}>确认结束（不评分）</button>
+      <button type="button" className="secondary" disabled={busy} onClick={() => setConfirmAbort(false)}>取消</button>
+    </div>}
     {paused && <p className="practice-paused-note" role="status">计时已暂停。继续计时后可作答，也可直接交卷。</p>}
   </header>
 }
@@ -354,7 +365,7 @@ export function PracticePanel({ onSource, onAttempt, onExamState, onDiagnosis, o
   })
   const [ready, setReady] = useState(false)
   const [revision, setRevision] = useState(0)
-  const [operation, setOperation] = useState<'start' | 'open' | 'submit' | 'timeout' | 'timer'>()
+  const [operation, setOperation] = useState<'start' | 'open' | 'submit' | 'timeout' | 'timer' | 'abort'>()
   const [draftStatus, setDraftStatus] = useState<'saving' | 'saved' | 'error'>()
   const [error, setError] = useState('')
   const [deadline, setDeadline] = useState(0)
@@ -567,6 +578,54 @@ export function PracticePanel({ onSource, onAttempt, onExamState, onDiagnosis, o
     }
   }
 
+  async function abort() {
+    const current = activeQuiz.current
+    if (pending.current || current?.status !== 'active') return
+    pending.current = true
+    setOperation('abort')
+    setError('')
+    const { id, assessment } = current
+    const url = `${assessmentUrl[assessment]}/${encodeURIComponent(id)}`
+    const stillActive = () => live.current && activeQuiz.current?.id === id && activeQuiz.current.status === 'active'
+
+    function clearAssessment() {
+      activeQuiz.current = undefined
+      draft.current = {}
+      unsaved.current = {}
+      draftRevision.current += 1
+      setQuiz(undefined)
+      setResponses({})
+      setDraftStatus(undefined)
+      setWritingMode(undefined)
+      setRemaining(0)
+      setHistory((list) => list.filter((record) => record.id !== id))
+    }
+
+    try {
+      await writes.current
+      if (!stillActive()) return
+      await request<void>(`${url}/abort`, 'POST')
+      if (stillActive()) clearAssessment()
+    } catch (reason) {
+      if (!stillActive()) return
+      if (reason instanceof Error && 'status' in reason && (reason.status === 404 || reason.status === 409)) {
+        try {
+          const latest = await request<TimedRecord>(url)
+          if (stillActive() && latest.status !== 'active') showQuiz({ ...latest, assessment })
+        } catch (readError) {
+          if (stillActive() && readError instanceof Error && 'status' in readError && readError.status === 404) {
+            clearAssessment()
+            return
+          }
+        }
+      }
+      if (live.current) setError((reason as Error).message)
+    } finally {
+      pending.current = false
+      if (live.current) setOperation(undefined)
+    }
+  }
+
   const checkDeadline = useEffectEvent(() => {
     if (expiredCheck.current || pending.current) return
     expiredCheck.current = true
@@ -623,9 +682,9 @@ export function PracticePanel({ onSource, onAttempt, onExamState, onDiagnosis, o
               label="下载 A4 模拟卷 PDF" fallbackLabel="打开试卷 A4 打印预览" />
           </section>
           {handwriting && visibleQuiz.status === 'active' && <AssessmentClock record={visibleQuiz} remaining={remaining}
-            title="纸笔作答" handwriting busy={Boolean(operation)} changeTimer={(paused) => void changeTimer(paused)} />}
+            title="纸笔作答" handwriting busy={Boolean(operation)} changeTimer={(paused) => void changeTimer(paused)} onAbort={() => void abort()} />}
           <HandwrittenExam<TimedRecord> key={visibleQuiz.id} examId={visibleQuiz.id} status={visibleQuiz.status} questions={visibleQuiz.questions}
-            modelUnavailable={modelUnavailable} timeUp={timeUp} paused={visibleQuiz.paused === true} timerBusy={operation === 'timer'}
+            modelUnavailable={modelUnavailable} timeUp={timeUp} paused={visibleQuiz.paused === true} timerBusy={operation === 'timer' || operation === 'abort'}
             duration={durationText(visibleQuiz)} onMode={setHandwriting} onGraded={(result) => {
               const regrade = activeQuiz.current?.status === 'submitted'
               showQuiz({ ...result, assessment: 'exam' })
@@ -635,7 +694,7 @@ export function PracticePanel({ onSource, onAttempt, onExamState, onDiagnosis, o
         </>}
         {visibleQuiz?.status === 'active' && !handwriting && <form className="practice-content" onSubmit={(event) => { event.preventDefault(); void finish(false) }}>
           <AssessmentClock record={visibleQuiz} remaining={remaining} title={exam ? '模拟卷进行中' : '微测进行中'}
-            busy={Boolean(operation)} changeTimer={(paused) => void changeTimer(paused)} />
+            busy={Boolean(operation)} changeTimer={(paused) => void changeTimer(paused)} onAbort={() => void abort()} />
           {exam && <p className="practice-note">{examNotice}。</p>}
           <fieldset className="practice-question-group" disabled={Boolean(operation) || timeUp || visibleQuiz.paused}>
             <legend className="practice-hidden">{exam ? '模拟试题' : '微测试题'}</legend>

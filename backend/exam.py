@@ -11,7 +11,7 @@ from sympy import Rational
 
 from backend.exam_questions import CHAPTER_YEARS, SOURCE_YEARS, chapter_titles, generate_exam
 from backend.exam_timer import (
-    ASSESSMENT_LOCK, DEFAULT_MINUTES, UNTIMED_MINUTES, access_timed_assessment, annotate_timers, change_timer,
+    ASSESSMENT_LOCK, DEFAULT_MINUTES, UNTIMED_MINUTES, abort_assessment, access_timed_assessment, annotate_timers, change_timer,
     initialize_assessment_timers, protect_deadlines, register_timer, reject_paused_draft, timer_label,
 )
 from backend.handwritten_exam import handwritten_row, initialize_handwritten, stored_exam
@@ -311,6 +311,11 @@ def build_exam_router(store: Store) -> APIRouter:
     @router.post("/{exam_id}/submit")
     def submit_exam(exam_id: str, data: ExamResponses | None = None):
         return _public_exam(access(exam_id, data, submit=True))
+
+    @router.post("/{exam_id}/abort", status_code=204)
+    def abort_exam(exam_id: str):
+        abort_assessment(store, "exam", exam_id)
+        return Response(status_code=204)
 
     @router.get("/{exam_id}/export")
     def export_exam(exam_id: str):

@@ -11,6 +11,7 @@ from fastapi.responses import FileResponse
 from backend import llm
 from backend.exam import build_exam_router
 from backend.exam_pdf import build_exam_pdf_router
+from backend.extended_diagnosis import extended_diagnosis_router
 from backend.handwritten_exam import build_handwritten_exam_router
 from backend.mistakes import build_mistakes_router
 from backend.phase2_api import phase2_router
@@ -87,6 +88,7 @@ def create_app(*, db_path: Path | str | None = None, config: llm.LLMConfig | Non
                 if chapter["verified"] and chapter["id"] in chapter_ids}
     application = FastAPI(title="HIT 概率论工作台", version="0.6.0")
     application.include_router(local_routes)
+    application.include_router(extended_diagnosis_router(store, config))
     application.include_router(phase2_router(store, config))
     application.include_router(phase3_router(store))
     application.include_router(phase5_router)

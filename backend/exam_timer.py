@@ -148,6 +148,32 @@ def access_timed_assessment(access, assessment_id, score, *, responses, submit):
         raise
 
 
+def abort_assessment(store, kind, assessment_id):
+    table = TABLES[kind]
+    with ASSESSMENT_LOCK, store._connection() as connection:
+        connection.execute("BEGIN IMMEDIATE")
+        assessment = connection.execute(f"SELECT id, status, started_at, deadline_at FROM {table} WHERE id = ?",
+                                        (assessment_id,)).fetchone()
+        if assessment is None:
+            raise HTTPException(404, NOT_FOUND[kind])
+        if assessment["status"] != "active":
+            raise HTTPException(409, "已交卷的记录不能取消")
+
+        timer = timer_row(connection, kind, assessment_id)
+        timing = timer_fields(kind, assessment, timer, store.clock())
+        # Paper exams remain active after the deadline so users can scan, grade or abandon them.
+        paper = kind == "exam" and connection.execute(
+            "SELECT 1 FROM exam_handwritten_submissions WHERE exam_id = ? AND enabled = 1", (assessment_id,),
+        ).fetchone() is not None
+        if not paper and not timing["paused"] and timing["remaining_seconds"] == 0:
+            raise HTTPException(409, "已交卷的记录不能取消")
+
+        if kind == "exam":
+            connection.execute("DELETE FROM exam_handwritten_submissions WHERE exam_id = ?", (assessment_id,))
+        connection.execute("DELETE FROM assessment_timers WHERE kind = ? AND assessment_id = ?", (kind, assessment_id))
+        connection.execute(f"DELETE FROM {table} WHERE id = ?", (assessment_id,))
+
+
 def change_timer(store, kind, assessment_id, *, pause):
     table = TABLES[kind]
     with store._connection() as connection:

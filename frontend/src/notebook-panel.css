@@ -19,8 +19,22 @@
 .notebook-badge { padding: .06rem .45rem; border-radius: 999px; color: var(--ink-2); background: var(--surface-3); font-size: .73rem; }
 .notebook-warning { color: var(--warn); background: var(--warn-bg); }
 .notebook-contents { display: grid; margin: 0; gap: .45rem; }
-.notebook-contents > div { min-width: 0; padding: .45rem .6rem; background: var(--surface-2); border-radius: var(--radius-inset); }
-.notebook-contents dt { color: var(--ink-3); font-size: .76rem; }
+.notebook-contents > div { min-width: 0; padding: .45rem .6rem; background: var(--surface-2); border-inline-start: 3px solid var(--hairline-hi); border-radius: var(--radius-inset); }
+.notebook-contents dt { color: var(--ink-3); font-size: .78rem; font-weight: 650; }
 .notebook-contents dd { margin: .12rem 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.notebook-contents > .notebook-block-wrong { border-inline-start-color: var(--err); background: color-mix(in srgb, var(--err-bg) 70%, var(--surface-2)); }
+.notebook-contents > .notebook-block-right { border-inline-start-color: var(--ok); background: color-mix(in srgb, var(--ok-bg) 65%, var(--surface-2)); }
+.notebook-contents > .notebook-block-reminder { border-inline-start-color: var(--warn); background: color-mix(in srgb, var(--warn-bg) 70%, var(--surface-2)); }
+.notebook-block-wrong dt, .notebook-error-line, .notebook-error-tag { color: var(--err); }
+.notebook-error-tag { background: var(--err-bg); }
+.notebook-block-right dt, .notebook-conclusion { color: var(--ok); }
+.notebook-block-reminder dt { color: var(--warn); }
+.notebook-conclusion { display: block; margin-block: .32rem; padding: .26rem .43rem; border-radius: var(--radius-control); background: var(--ok-bg); }
+.notebook-references:empty { display: none; }
+.notebook-reference.secondary, .notebook-retest.secondary { border-color: color-mix(in srgb, var(--accent) 42%, var(--hairline)); background: color-mix(in srgb, var(--accent) 9%, var(--surface)); color: var(--accent); }
+.notebook-retest.secondary { font-weight: 650; }
+.notebook-actions { padding-top: .5rem; border-top: 1px solid var(--hairline); }
+.notebook-mastered.secondary[aria-pressed='true'] { color: var(--ok); background: var(--ok-bg); box-shadow: none; }
+.notebook-delete.secondary:hover { color: var(--err); background: var(--err-bg); }
 .notebook-note-editor label { margin-bottom: .4rem; }
 .notebook-note-editor button + button { margin-left: .4rem; }

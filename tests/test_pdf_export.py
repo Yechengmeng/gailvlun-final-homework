@@ -69,8 +69,12 @@ class PdfExportTests(unittest.TestCase):
             app.include_router(build_mistakes_router(Store(Path(directory) / "review-tests.db"), {"chapter-2": "条件概率"}))
             with TestClient(app) as client:
                 result = client.post("/api/mistakes", json={"title": "条件概率复盘", "chapter_id": "chapter-2",
-                                                           "problem": source, "wrong_attempt": "方向颠倒"})
+                                                           "problem": source, "wrong_attempt": "方向颠倒",
+                                                           "right_method": r"代码核对：$1/2$", "reminder": "先核对条件"})
                 self.assertEqual(result.status_code, 201)
+                preview = client.get("/api/mistakes/export/pdf?chapter_id=chapter-2&format=html")
+                for css in ("paper-wrong", "paper-right", "paper-reminder", "math-text paper-conclusion"):
+                    self.assertRegex(preview.text, r"class='[^']*\b" + css + r"\b")
                 response = client.get("/api/mistakes/export/pdf?chapter_id=chapter-2")
                 self.assertEqual(response.status_code, 200)
                 self.assertEqual(response.headers["content-disposition"], 'attachment; filename="hit-probability-mistakes.pdf"')

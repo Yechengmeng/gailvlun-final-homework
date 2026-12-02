@@ -1,0 +1,815 @@
+{
+  "mode": "online",
+  "model": "deepseek-flash",
+  "backend_sha256": "c52250569a6474348c14f82a5f879447193ab30594df33327af20c9e84588d06",
+  "inputs_sha256": "4f47a2ee72b4bc9849dcbd17e7ee715c44c5ac3f09da25b9ff3c2fc51f35b217",
+  "rows": [
+    {
+      "id": "H11A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "令 L=min(U,V)。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：积分值为 1。"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "原行的条件概率正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "green",
+          "reason": "条件概率乘以 L 的边际密度后在全范围内积分，即得无条件概率；",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：积分值为 1/4。"
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 25.048
+    },
+    {
+      "id": "H11W",
+      "first_error_line": 2,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "到达时刻在单位小时内独立均匀，因此以8点为起点表示成(U,V)，并落在单位正方形内且服从均匀分布，这与题设一致。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "red",
+          "reason": "原行只写出前一个方向，遗漏了后到者可能是U、先到者可能是V的另一方向，因此事件建模不完整。",
+          "error_code": "modeling_event",
+          "error_category": "modeling_event",
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 9,
+      "model_failures": 0,
+      "seconds": 56.055
+    },
+    {
+      "id": "H12W",
+      "first_error_line": 3,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "给相同字母临时编号是合法的样本空间细化方法：每个无标号字母序列会对应固定重数的标号序列，不会改变“是否拼成 SCIENCE”这一事件。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "个且等可能；折叠相同字母的标号后仍对应原题的无标号等可能排列。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "red",
+          "reason": "。 分母下的有利数。",
+          "error_code": "modeling_event",
+          "error_category": "modeling_event",
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所提交表达式的结果为 1/1260。"
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 9,
+      "model_failures": 0,
+      "seconds": 93.286
+    },
+    {
+      "id": "H21A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "各次独立，前三次无正面、第四次正面是首次出现正面。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所对比的表达式相等。"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "每轮独立重复且轮内顺序固定，甲胜对应第一次正面，乙胜对应先反后正。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所对比的表达式相等。"
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 31.803
+    },
+    {
+      "id": "H21W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "题设给出正面概率为1/3，且正反面概率互补。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "第4次首次出现正面，要求前三次均为反面且第4次为正面；",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所提交表达式的结果为 8/81。"
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 7,
+      "model_failures": 0,
+      "seconds": 63.105
+    },
+    {
+      "id": "H22W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 5,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 5,
+      "model_failures": 1,
+      "seconds": 47.407
+    },
+    {
+      "id": "H31A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "该事件等价关系成立。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "泊松分布的概率为 P(N(t)=k)=e^(-λt)(λt)^k/k!",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "green",
+          "reason": "t≤0 时等待时间非负，故 F_X(t)=0。这正是指数分布的分布函数，参数为率 λ。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        }
+      ],
+      "case": null,
+      "model_calls": 8,
+      "model_failures": 0,
+      "seconds": 32.834
+    },
+    {
+      "id": "H31W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 5,
+      "model_failures": 1,
+      "seconds": 39.406
+    },
+    {
+      "id": "H32W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 42.368
+    },
+    {
+      "id": "H41A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 4,
+          "status": "green",
+          "reason": "按全概率公式对 Y 的边缘密度加权积分条件概率；积分区间限制为 y>1/3，被积函数与题目给出的 f_Y(y)=5y^4 及上一行条件概率一致，数值计算正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所对比的表达式相等。"
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 35.958
+    },
+    {
+      "id": "H41W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 48.784
+    },
+    {
+      "id": "H42W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "连续型随机变量和的卷积公式成立；固定 z 后对 x 积分，变量替换的雅可比绝对值为 1，因此形式正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "联合密度只在 0≤x≤1、0≤y≤1 上非零，代入 y=z-x 后正是 0≤x≤1 且 0≤z-x≤1，因此积分区间由这两个条件确定。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 65.726
+    },
+    {
+      "id": "H51W",
+      "first_error_line": 1,
+      "steps": [
+        {
+          "line": 1,
+          "status": "red",
+          "reason": "把“各次投掷相互独立”误当成“两个计数 X 与 Y 相互独立”。题设中 X+Y=n 恒成立，故 Y=n-X；",
+          "error_code": "modeling_event",
+          "error_category": "modeling_event",
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "yellow",
+          "reason": "根因在第1行，本行属于承接早先错误。",
+          "error_code": "premise_violation",
+          "error_category": "premise_violation",
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 7,
+      "model_failures": 0,
+      "seconds": 50.059
+    },
+    {
+      "id": "H52A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "二项分布参数与题设相符；",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 5,
+      "model_failures": 0,
+      "seconds": 17.166
+    },
+    {
+      "id": "H52W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "二项分布参数正确；",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所提交表达式的结果为 16。"
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 40.883
+    },
+    {
+      "id": "H61A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "Ybar 是 Y_1,…,Y_4 的算术平均；题设条件 (Xbar-5)/5 服从标准正态分布。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "原行括号的4次方展开后恰为此式，系数一致。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所对比的表达式相等。"
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 7,
+      "model_failures": 0,
+      "seconds": 74.593
+    },
+    {
+      "id": "H61W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 5,
+      "model_failures": 0,
+      "seconds": 29.118
+    },
+    {
+      "id": "H62W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 5,
+      "model_failures": 1,
+      "seconds": 67.543
+    },
+    {
+      "id": "H71W",
+      "first_error_line": 3,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "作变换 Y_i=ln X_i 后，dx_i=e^{Y_i}dy_i，原似然中的 1/X_i 与雅可比因子只给出与 μ、σ² 无关的乘积因子，因此对数正态样本的似然与 Y_i 的正态似然在参数推断上等价。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "在 Y_i 的正态对数似然中，关于 μ 的项为 -Σ(Y_i-μ)^2/(2σ²)，对 μ 求导并令其为零得 Σ(Y_i-μ)=0，故极大似然估计为样本均值 Ybar。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "red",
+          "reason": "最大似然估计 σ²hat 的分母应为 n，而不是 n-1。对 Y_i 的正态对数似然关于 σ² 求一阶条件，可得 σ²hat=Σ(Y_i-Ybar)^2/n；估计 μ 只是在求驻点时得到 Ybar，并不构成在 MLE 中扣除自由度的理由。原行使用的分母 n-1 属于无偏样本方差公式，与“最大化似然”这一要求冲突。",
+          "error_code": "distribution_or_param",
+          "error_category": "distribution_or_param",
+          "audit_source": "model_assisted"
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 51.971
+    },
+    {
+      "id": "H72A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "把区间写为 [c-h,c+h] 时，样本全部落入该区间等价于对每个 i 都有 |x_i-c|≤h，因此非零似然的条件正是 h≥max_i|x_i-c|。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "记样本最小值为 a、最大值为 b。由三角不等式有 b-a=|b-a|≤|b-c|+|a-c|；若样本都在 [c-h,c+h] 内，则右端不超过 2h，故 h≥(b-a)/2。取 c=(a+b)/2 时 |a-c|=|b-c|=(b-a)/2，下界可达。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "green",
+          "reason": "此时中心为 (a+b)/2，对应区间端点正是样本最小值 a 与最大值 b。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        }
+      ],
+      "case": null,
+      "model_calls": 5,
+      "model_failures": 0,
+      "seconds": 38.085
+    },
+    {
+      "id": "H72W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "该分段写出正确：当且仅当所有观测都落在 [θ1,θ2] 内，即 θ1≤a 且 θ2≥b 时，每个样本的密度为 1/(θ2-θ1)，联合似然为 (θ2-θ1)^(-n)；",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 5,
+      "model_failures": 0,
+      "seconds": 44.032
+    },
+    {
+      "id": "H81W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "原假设与双侧备择假设设置正确；",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 55.311
+    },
+    {
+      "id": "H82A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "原假设与双侧备择假设设置正确；将第二组样本方差放在分子、第一组放在分母与后续自由度方向一致。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "green",
+          "reason": "该观测比对应的p值大于显著性水平0.05，因此不拒绝原假设的结论正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true
+        }
+      ],
+      "case": null,
+      "model_calls": 7,
+      "model_failures": 0,
+      "seconds": 39.255
+    },
+    {
+      "id": "H82W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "原假设、备择假设与统计量方向一致；",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "yellow",
+          "reason": "前一行已将 F 自由度写反；本行的分布指代继承该错误。",
+          "error_code": "follow_up_error",
+          "error_category": "follow_up_error",
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所对比的表达式相等。"
+        }
+      ],
+      "case": null,
+      "model_calls": 8,
+      "model_failures": 0,
+      "seconds": 76.83
+    }
+  ]
+}

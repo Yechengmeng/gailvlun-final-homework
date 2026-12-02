@@ -6,6 +6,7 @@
 *.db*
 /*.pdf
 /*.zip
+/*.jpg
 node_modules/
 .venv/
 venv/

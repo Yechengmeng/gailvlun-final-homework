@@ -1,0 +1,866 @@
+{
+  "mode": "online",
+  "model": "deepseek-flash",
+  "backend_sha256": "bdab2754a0a189b1f3f8e27d3a77cd7033dcfc644a2a36696a8c5716b2f84f55",
+  "inputs_sha256": "4f47a2ee72b4bc9849dcbd17e7ee715c44c5ac3f09da25b9ff3c2fc51f35b217",
+  "rows": [
+    {
+      "id": "H11A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "设 U,V 独立且均服从 (0,1) 上的均匀分布。对 0<l<1，有 P(L>l)=P(U>l,V>l)=(1-l)^2，故 L 的密度为 -d/dl[(1-l)^2]=2(1-l)，分布范围也正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "在 L=l 的条件下，较晚时刻 M 在 (l,1) 上均匀分布，因为 (L,M) 的联合密度在 0<l<m<1 上为常数 2。若 l<1/2，要在区间 (l,1) 中满足 m-l>1/2，需 m>l+1/2；该区间长度为 1-(l+1/2)=1/2-l，占 (l,1) 总长度 1-l 的比例为 (1/2-l)/(1-l)。若 l≥1/2，则条件概率为 0，也正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "green",
+          "reason": "被积函数中 2(1-l) 与分母 1-l 相消，得到 ∫_0^{1/2}(1-2l)dl=[l-l^2]_0^{1/2}=1/2-1/4=1/4，与最终结果一致。该概率也等于单位正方形中 |U-V|>1/2 的两个三角形面积之和 2·(1/2·1/2·1/2)=1/4。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：积分值为 1/4。"
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 31.643
+    },
+    {
+      "id": "H11W",
+      "first_error_line": 2,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "题设给出两人在8时至9时内独立均匀到达；以小时为单位标准化后，(U,V) 落在单位正方形内且服从均匀分布，这是正确的几何概型建模。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "red",
+          "reason": "“先到者要等对方半小时以上”应表示为 |U−V|≥1/2，即 U≥V+1/2 或 V≥U+1/2。这里只写 U≥V+1/2，漏掉了对称的一半事件，因此“只需”不成立；应同时核对另一侧不等式。",
+          "error_code": "modeling_event",
+          "error_category": "modeling_event",
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 8,
+      "model_failures": 0,
+      "seconds": 51.693
+    },
+    {
+      "id": "H12W",
+      "first_error_line": 3,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "给两张 C、两张 E 分别编号只是把相同字母的副本区分开，不改变原事件；这样可将排列视为 7 个不同对象的排列，且每个带编号排列等可能。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "7 个对象均已编号为不同对象，全部排列数为 7!=5040，且每个带编号排列等可能。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所提交表达式的结果为 5040。"
+        },
+        {
+          "line": 3,
+          "status": "red",
+          "reason": "在已给两个 C、两个 E 分别编号的 7! 样本空间中，拼成 SCIENCE 时，两个编号 C 可在两个 C 位置上互换，两个编号 E 可在两个 E 位置上互换，所以有利排法是 2!·2!=4 种，而不是 1 种。说只有 1 种只适用于未编号的字母串计数，不能与第 2 行的 7! 样本空间混用。",
+          "error_code": "modeling_event",
+          "error_category": "modeling_event",
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所提交表达式的结果为 4。"
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 10,
+      "model_failures": 0,
+      "seconds": 63.006
+    },
+    {
+      "id": "H21A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "首次正面出现在第4次，要求前3次均为反面且第4次为正面；独立时概率为 (2/3)^3·(1/3)，因每次正面概率1/3、反面概率2/3。验算 (2/3)^3·(1/3) 精确等于 8/81，结果正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所提交表达式的结果为 8/81。"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "把甲乙各投一次视为一轮：甲在该轮获胜的概率为(2/3)^0·(1/3)=1/3（即直接出现正面）；乙获胜的概率为(2/3)(1/3)=2/9（前反后正）。比值 1/3:2/9 等于 (3/9):(2/9)=3:2，正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "green",
+          "reason": "一轮内出现反反的概率为(2/3)^2=（数值待核算）<1，连续多轮均反反的概率趋于（数值待核算），故最终分出胜负的概率为1；在‘有胜负’的条件下按 3:2 分配，甲胜为 3/(3+2)=3/5。验算 (1/3)/(1/3+2/9) 精确等于 3/5，正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所对比的表达式相等。"
+        }
+      ],
+      "case": null,
+      "model_calls": 7,
+      "model_failures": 0,
+      "seconds": 31.81
+    },
+    {
+      "id": "H21W",
+      "first_error_line": 3,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "正面概率为 p=1/3，且硬币只有正反两面，故反面概率 q=1-p=2/3，记号正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "要在第4次首次出现正面，前三次必须均为反面、第4次为正面；由各次独立相乘，概率为 q^3 p=(2/3)^3·(1/3)=8/81，计算正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所提交表达式的结果为 8/81。"
+        },
+        {
+          "line": 3,
+          "status": "red",
+          "reason": "甲只能在奇数次投掷中获胜：第1次正面概率为 p；第3次正面要求前两次均为反面，概率为 q^2p；第（数值待核算）次要求前四次均为反面，概率为 q^4p。因此甲胜概率应为 p+q^2p+q^4p+…，而不是 p+q p+q^2p+…。其中 q p 对应“甲先反、接着乙投出正面”，该情形是乙胜，不能计入甲胜；甲第二次获得投掷机会前必须经过乙的一次反面。",
+          "error_code": "modeling_event",
+          "error_category": "modeling_event",
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 9,
+      "model_failures": 0,
+      "seconds": 85.995
+    },
+    {
+      "id": "H22W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 5,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 1,
+      "seconds": 35.838
+    },
+    {
+      "id": "H31A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "对 t>0，第一次故障等待时间 X≤t 当且仅当在 (0,t] 内至少发生一次故障，而 N(t) 正是该时段内的故障次数，因此事件恒等成立。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "由泊松分布 P(N(t)=k)=e^(-λt)(λt)^k/k!，对 k≥1 求和得 P(N(t)≥1)=e^(-λt)Σ_{k=1}^∞(λt)^k/k!，与第 1 行的事件等式一致。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "green",
+          "reason": "由 e^(λt)=Σ_{k=0}^∞(λt)^k/k! 得 e^(-λt)Σ_{k=1}^∞(λt)^k/k!=1-e^(-λt)。因 X≥0，t≤0 时 F_X(t)=0，故 F_X(t)=1-e^(-λt)（t>0），正是参数为 λ 的指数分布分布函数。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        }
+      ],
+      "case": null,
+      "model_calls": 5,
+      "model_failures": 0,
+      "seconds": 25.184
+    },
+    {
+      "id": "H31W",
+      "first_error_line": 1,
+      "steps": [
+        {
+          "line": 1,
+          "status": "red",
+          "reason": "分布函数定义为 F_X(t)=P(X≤t)。第一次故障等待时间不超过 t，等价于在 (0,t] 内至少发生一次故障，因此 F_X(t)=P(N(t)≥1)=1-P(N(t)=0)。写成 P(N(t)=0) 表示到 t 时刻仍未发生故障，属于生存概率 P(X>t)，与累积分布函数的事件相反。",
+          "error_code": "modeling_event",
+          "error_category": "modeling_event",
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "泊松分布的概率质量函数为 P(N(t)=k)=e^(-λt)(λt)^k/k!，取 k=0 确实得到 P(N(t)=0)=e^(-λt)，该等式正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 7,
+      "model_failures": 0,
+      "seconds": 51.384
+    },
+    {
+      "id": "H32W",
+      "first_error_line": 1,
+      "steps": [
+        {
+          "line": 1,
+          "status": "red",
+          "reason": "由 X~N(72,σ²) 标准化得 P(X≥96)=P(Z≥（数值待核算）/σ)=1-Φ(（数值待核算）/σ)。题设 0.023 是上尾概率，不是 Φ(（数值待核算）/σ) 的值；正确应为 1-Φ(（数值待核算）/σ)=0.023，即 Φ(（数值待核算）/σ)=0.977。你写成 Φ(（数值待核算）/σ)=0.023，把上尾概率当成了标准正态分布函数值，导致后续分位数与 σ 都会偏差。",
+          "error_code": "distribution_or_param",
+          "error_category": "distribution_or_param",
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所提交表达式的结果为 977/1000。"
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 7,
+      "model_failures": 0,
+      "seconds": 67.049
+    },
+    {
+      "id": "H41A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 4,
+          "status": "green",
+          "reason": "用Y的边缘密度对条件尾概率积分，积分区间为y∈(1/3,1)，被积函数为5y^4(1-1/(27y^3))，精确计算得到74/81，与所写结果一致。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：积分值为 74/81。"
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 36.74
+    },
+    {
+      "id": "H41W",
+      "first_error_line": 2,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "由 f_Y(y)=5y^4 与 f_{X|Y}(x|y)=3x^2/y^3 相乘，得 f_{X,Y}(x,y)=15x^2 y；非零区域由 0<y<1 与 0<x<y 合并为 0<x<y<1，正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "red",
+          "reason": "固定 x 后，联合密度非零要求 x<y<1，因此 X 的边缘密度应为 ∫_x^1 15x^2 y dy；写成 ∫_0^x 与 0<x<y<1 直接冲突，积分区间取反。",
+          "error_code": "integral_bounds",
+          "error_category": "integral_bounds",
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：积分值为 -15*x**4/2 + 15*x**2/2。"
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 9,
+      "model_failures": 0,
+      "seconds": 51.46
+    },
+    {
+      "id": "H42W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "连续型随机变量和的密度可用卷积公式写成 f_Z(z)=∫ f(x,z-x) dx；这里的变换 (x,y)→(x,z) 的雅可比绝对值为 1，写法正确，具体积分限留待后续确定。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "联合密度的非零区域由 0≤x≤1、0≤y≤1 给出，代入 y=z-x 后正得到 0≤x≤1 且 0≤z-x≤1，因此积分区间确实由这两个条件确定。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "yellow",
+          "reason": "独立复核未完成，请先核对这一处。初审提示：由第2行的 0≤z-x≤1 可得 z-1≤x≤z；当 1<z<2 时，与 0≤x≤1 相交后的下限是 z-1，而不是 0。因此并非所有 0<z<2 都从 x=0 开始积分。",
+          "error_code": "integral_bounds",
+          "error_category": "integral_bounds",
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 8,
+      "model_failures": 1,
+      "seconds": 83.859
+    },
+    {
+      "id": "H51W",
+      "first_error_line": 1,
+      "steps": [
+        {
+          "line": 1,
+          "status": "red",
+          "reason": "各次投掷独立只说明各次结果相互独立，不能推出两个计数 X 与 Y 独立。题设给出 X+Y=n，二者存在确定的函数关系；又硬币非退化且 n≥1，故 Var(X)=np(1-p)>0，且 Cov(X,Y)=Cov(X,n-X)=-Var(X)<0，所以 X、Y 不独立。",
+          "error_code": "modeling_event",
+          "error_category": "modeling_event",
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 48.537
+    },
+    {
+      "id": "H52A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "X 是 100 次独立同分布 （数值待核算）-（数值待核算） 试验中的成功次数，因此 X∼B(100,0.2)；二项分布均值为 np=100×0.2=20，标准差为 √(np(1-p))=√(100×0.2×（数值待核算）)=4，这两项都正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所提交表达式的结果为 4。"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "14≤X≤30 是包含两个端点的整数事件；用正态近似并做连续性修正时，对两个端点分别向 ±（数值待核算） 扩展，使整数区间变为 [13.5,30.5]，所以修正正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "green",
+          "reason": "代入均值 20、标准差 4 后，上限标准化为 (30.5-20)/4=2.625，下限标准化为 (13.5-20)/4=-1.625，所以该式与连续性修正区间一致，计算正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所对比的表达式相等。"
+        }
+      ],
+      "case": null,
+      "model_calls": 7,
+      "model_failures": 0,
+      "seconds": 38.316
+    },
+    {
+      "id": "H52W",
+      "first_error_line": 2,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "二项分布 B(n,p) 的均值 E(X)=np=100×0.2=20，方差 D(X)=np(1-p)=100×0.2×（数值待核算）=16，因此本行正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "red",
+          "reason": "正态近似标准化时分母应为标准差 √D(X)=√16=4，而不是方差16。若写成 Z=(X-20)/16，则 Var(Z)=16/16^（数值待核算）=1/16≠1，因此该变量不可能近似服从 N(0,1)。",
+          "error_code": "distribution_or_param",
+          "error_category": "distribution_or_param",
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所对比的表达式不相等。"
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 9,
+      "model_failures": 0,
+      "seconds": 84.908
+    },
+    {
+      "id": "H61A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "X_i 独立同分布且服从正态分布，仿射变换 Y_i=(X_i-5)/5 后仍独立同分布；并且 \\bar Y=(（数值待核算）)ΣY_i=(Xbar-5)/5，而题设已给出 (Xbar-5)/5∼N(0,1)，所以本行成立。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "由 Y_i∼N((μ-5)/5,σ²/（数值待核算）)，可得 \\bar Y 的特征函数为 [φ_Y(t/4)]^4=exp(i·t(μ-5)/5−σ²t²/（数值待核算）)，与括号内表达式取四次方后的结果一致。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所对比的表达式相等。"
+        },
+        {
+          "line": 3,
+          "status": "green",
+          "reason": "将特征函数写成 exp(i·t(μ-5)/5−σ²t²/（数值待核算）)，与 exp(−t²/2) 比较：虚部系数 (μ-5)/5=0 得 μ=5，二次项系数 −σ²/（数值待核算）=（数值待核算） 得 σ²=100；所得参数代入后特征函数确为标准正态特征函数。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所对比的表达式相等。"
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 42.296
+    },
+    {
+      "id": "H61W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "yellow",
+          "reason": "独立复核未完成，请先核对这一处。初审提示：题设样本容量为 4，且样本均值来自独立同分布样本，故 D(Xbar)=σ²/4，而不是 σ²；只有不除以样本容量时才会得到 σ²。",
+          "error_code": "sample_variance_n",
+          "error_category": "distribution_or_param",
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "由 (Xbar-5)/5=Z~N(（数值待核算）,1) 可得 Xbar=5+5Z，因此 E(Xbar)=5+5·（数值待核算）=5，D(Xbar)=5²·1=25，这一步成立。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 1,
+      "seconds": 79.983
+    },
+    {
+      "id": "H62W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "Xbar 只由前 n 个观测构成，和 X_{n+1} 相互独立，因此正态性成立；均值相减为 0，方差为 σ²+σ²/n=σ²(1+1/n)，故该分布写法正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所对比的表达式相等。"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "由 S*²=Σ(X_i-Xbar)²/n 可得 nS*²=Σ(X_i-Xbar)²，所以 V=Σ(X_i-Xbar)²/σ²，这一写法是后续构造卡方统计量的正确表示。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "yellow",
+          "reason": "独立复核未完成，请先核对这一处。初审提示：虽然有 n 个离差项，但均值 Xbar 是由样本估计的，离差满足一个线性约束 Σ(X_i-Xbar)=0，二次型的秩为 n-1。因此 V=Σ(X_i-Xbar)²/σ² 应服从 χ²(n-1)，而不是 χ²(n)。",
+          "error_code": "wrong_degrees_of_freedom",
+          "error_category": "distribution_or_param",
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 4,
+          "status": "green",
+          "reason": "这一步把标准化后的分子与独立的卡方变量按自由度开方后作比，方向正确。按第 3 行应改正为 V~χ²(n-1)，且利用 X_{n+1} 与前 n 个观测独立可得标准化正态变量与 V 独立，此时 T=Z/√(V/(n-1))，最终对应 t(n-1)。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        }
+      ],
+      "case": null,
+      "model_calls": 9,
+      "model_failures": 2,
+      "seconds": 137.298
+    },
+    {
+      "id": "H71W",
+      "first_error_line": 3,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "令 Y_i=ln X_i 是单调变换，X 的密度变换产生因子 1/x_i，因此样本的 X 似然等于 Y 的正态似然乘以 ∏1/X_i。该因子不含 μ、σ²，故不影响对参数的极大化。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "对正态对数似然关于 μ 求偏导得 Σ(Y_i−μ)/σ²，令其为零得到 ΣY_i−nμ=0，即 μhat=Ybar。这里 σ²>0，不影响该一阶条件。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "red",
+          "reason": "极大似然估计不需要因估计 μ 而把方差分母改成 n−1。令 S=Σ(Y_i−Ybar)²，对数似然关于 v=σ² 的一阶条件为 −n/(2v)+S/(2v²)=0，解得 vhat=S/n。除以 n−1 得到的是无偏样本方差，不是该似然方程的极大值点，因此 σ²hat 应为 Σ(Y_i−Ybar)²/n。",
+          "error_code": "distribution_or_param",
+          "error_category": "distribution_or_param",
+          "audit_source": "model_assisted"
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 0,
+      "seconds": 43.444
+    },
+    {
+      "id": "H72A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "把参数区间写成 [c−h,c+h] 后，均匀分布密度在该区间上为 1/(2h)，似然非零当且仅当全部观测都落入区间，即对每个 i 有 |x_i−c|≤h，等价于 h≥max_i|x_i−c|。该条件正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "若 a、b 分别表示样本最小值与最大值，则任一行程区间若包含全部样本，其半宽 h 必须满足 b−a≤|b−c|+|a−c|≤2h，故 h≥(b−a)/2；取 c=(a+b)/2 时区间 [a,b] 的半宽正好为 (b−a)/2，下界可达。论证成立。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "green",
+          "reason": "在可行条件下似然为 L(c,h)=(2h)^(−n)，它随 h 增大而严格减小，所以应取满足可行性的最小半宽；由前一步最小可行半宽为 (b−a)/2，对应区间 [a,b]，因此两端点估计为样本最小值 a 与最大值 b。结论正确。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        }
+      ],
+      "case": null,
+      "model_calls": 5,
+      "model_failures": 0,
+      "seconds": 39.297
+    },
+    {
+      "id": "H72W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "均匀分布在 [θ1,θ2] 上的密度为 1/(θ2−θ1)；当所有样本都落入该区间时，似然为 (θ2−θ1)^(−n)，否则为 0。此式与题设一致。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 5,
+      "model_failures": 0,
+      "seconds": 34.94
+    },
+    {
+      "id": "H81W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 6,
+      "model_failures": 1,
+      "seconds": 58.051
+    },
+    {
+      "id": "H82A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "原假设与双侧备择假设设置正确；以第二组样本方差作分子时，其样本量为9，自由度为9-1=8；第一组作分母，自由度为6-1=5，因此后续使用F(8,5)与所定义的R一致。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "green",
+          "reason": "自由度对应正确，且观测值计算正确：0.357/0.345与119/115相等。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所对比的表达式相等。"
+        },
+        {
+          "line": 3,
+          "status": "green",
+          "reason": "双侧p值按两尾概率的较小者乘以2计算是正确的；工具给出F(8,5)下P(F≤119/115)≈（数值待核算）、P(F≥119/115)≈（数值待核算），故双侧p约（数值待核算），大于0.05，不拒绝H0。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所提交表达式的结果约为 0.49104539077358067。"
+        }
+      ],
+      "case": null,
+      "model_calls": 7,
+      "model_failures": 0,
+      "seconds": 36.055
+    },
+    {
+      "id": "H82W",
+      "first_error_line": 2,
+      "steps": [
+        {
+          "line": 1,
+          "status": "green",
+          "reason": "原假设、备择假设与统计量方向一致；在 H0 下用 S1²/S2² 作方差比检验是合适的。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 2,
+          "status": "red",
+          "reason": "自由度应分别取各样本方差对应的样本量减 1：分子自由度 n1-1=6-1=5，分母自由度 n2-1=9-1=8，所以 H0 下应为 F(5,8)。写成 F(8,5) 把分子、分母自由度颠倒了。",
+          "error_code": "df_or_rejection_region",
+          "error_category": "df_or_rejection_region",
+          "audit_source": "model_assisted"
+        },
+        {
+          "line": 3,
+          "status": "yellow",
+          "reason": "比值等式 0.345/0.357=115/119 正确，双侧比较的思路也成立；但“该分布”承接了第2行错误的 F(8,5)，须先更正为 F(5,8) 后才能用其两侧分位数作判断。此行的主要问题仅是继承前一步的自由度错误，没有新的独立数学错误。",
+          "error_code": null,
+          "error_category": null,
+          "audit_source": "model_assisted",
+          "verified_by_code": true,
+          "code_conclusion": "代码核对：所对比的表达式相等。"
+        }
+      ],
+      "case": null,
+      "model_calls": 8,
+      "model_failures": 0,
+      "seconds": 63.376
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+{
+  "mode": "offline",
+  "model": null,
+  "backend_sha256": "7770ce58a5ab0481c00fa0ef755d05a11c6550d8fe4b9d1e09ea46d0bff5d9ae",
+  "inputs_sha256": "4f47a2ee72b4bc9849dcbd17e7ee715c44c5ac3f09da25b9ff3c2fc51f35b217",
+  "rows": [
+    {
+      "id": "H11A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.465
+    },
+    {
+      "id": "H11W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.334
+    },
+    {
+      "id": "H12W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.611
+    },
+    {
+      "id": "H21A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.484
+    },
+    {
+      "id": "H21W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.57
+    },
+    {
+      "id": "H22W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 5,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.513
+    },
+    {
+      "id": "H31A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.526
+    },
+    {
+      "id": "H31W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.781
+    },
+    {
+      "id": "H32W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.71
+    },
+    {
+      "id": "H41A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.645
+    },
+    {
+      "id": "H41W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.652
+    },
+    {
+      "id": "H42W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.505
+    },
+    {
+      "id": "H51W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.344
+    },
+    {
+      "id": "H52A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.845
+    },
+    {
+      "id": "H52W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.721
+    },
+    {
+      "id": "H61A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.426
+    },
+    {
+      "id": "H61W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.263
+    },
+    {
+      "id": "H62W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 4,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.557
+    },
+    {
+      "id": "H71W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.706
+    },
+    {
+      "id": "H72A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.676
+    },
+    {
+      "id": "H72W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.454
+    },
+    {
+      "id": "H81W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.54
+    },
+    {
+      "id": "H82A",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.499
+    },
+    {
+      "id": "H82W",
+      "first_error_line": null,
+      "steps": [
+        {
+          "line": 1,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 2,
+          "status": "unverified",
+          "reason": "此行缺少可比较的等式，需结合题意核对。",
+          "error_code": null
+        },
+        {
+          "line": 3,
+          "status": "unverified",
+          "reason": "表达式超出逐行符号审计的支持范围。",
+          "error_code": null
+        }
+      ],
+      "case": null,
+      "model_calls": 0,
+      "model_failures": 0,
+      "seconds": 0.299
+    }
+  ]
+}

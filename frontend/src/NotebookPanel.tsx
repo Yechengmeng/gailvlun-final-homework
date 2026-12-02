@@ -18,12 +18,27 @@ const filters: { id: Filter; title: string }[] = [
 const fields = [
   ['problem', '原题'], ['wrong_attempt', '我的错解'], ['right_method', '正确关键思路'], ['reminder', '易错提醒与笔记'],
 ] as const
+const blockStyles = {
+  problem: { className: 'problem', mark: '' }, wrong_attempt: { className: 'wrong', mark: '✕' },
+  right_method: { className: 'right', mark: '✓' }, reminder: { className: 'reminder', mark: '⚑' },
+}
 
 function Contents({ item, literal }: { item: MistakeDraft; literal?: boolean }) {
-  return <dl className="notebook-contents">{fields.map(([field, label]) => item[field]?.trim() && <div key={field}>
-    <dt>{field === 'right_method' && (!('source_type' in item) || item.source_type === 'manual') ? '个人笔记中的做法' : label}</dt>
-    <dd><MathText text={item[field]} literal={literal} /></dd>
-  </div>)}</dl>
+  return <dl className="notebook-contents">{fields.map(([field, label]) => {
+    const value = item[field]
+    if (!value?.trim()) return null
+    const { className, mark } = blockStyles[field]
+    const heading = field === 'right_method' && (!('source_type' in item) || item.source_type === 'manual') ? '个人笔记中的做法' : label
+    const linePrefix = field === 'wrong_attempt' ? value.match(/^第\s*\d+\s*行\s*[：:]/)?.[0] : undefined
+    const parts = field === 'right_method' ? value.split(/(^[ \t]*(?:代码核对\s*[：:]|精确概率)[^\r\n]*)/m) : [value.slice(linePrefix?.length ?? 0)]
+    return <div className={`notebook-block-${className}`} key={field}>
+      <dt>{mark && <span aria-hidden="true">{mark} </span>}{heading}</dt>
+      <dd>{linePrefix && <strong className="notebook-error-line">{linePrefix}</strong>}
+        {parts.map((part, index) => index % 2 ? <strong className="notebook-conclusion" key={index}><MathText text={part} literal={literal} /></strong>
+          : <MathText text={part} literal={literal} key={index} />)}
+      </dd>
+    </div>
+  })}</dl>
 }
 
 function Editor({ existing, chapters, modelUnavailable, onCancel, onSaved }: {
@@ -217,7 +232,7 @@ export function NotebookPanel({ chapters, modelUnavailable, revision, onChanged,
           {items.map((item) => <article className="notebook-card" key={item.id}>
             <header className="notebook-row"><h4><MathText text={item.title} /></h4>
               <span className="notebook-badge">{sourceNames[item.source_type]}</span>
-              {item.error_tag && <span className="notebook-badge"><MathText text={item.error_tag} /></span>}
+              {item.error_tag && <span className="notebook-badge notebook-error-tag"><MathText text={item.error_tag} /></span>}
               {item.due_review && !item.mastered && <span className="notebook-badge notebook-warning">到期复盘</span>}
               {item.high_confidence_wrong && item.confidence != null && <span className="notebook-badge notebook-warning">
                 把握度 {Math.round(item.confidence * 100)}% 却做错</span>}</header>
@@ -227,21 +242,21 @@ export function NotebookPanel({ chapters, modelUnavailable, revision, onChanged,
               <button type="submit" className="jump" disabled={Boolean(pending)}>保存提醒</button>
               <button type="button" className="secondary" onClick={() => setNote(undefined)}>取消</button>
             </form>}
-            <div className="notebook-row">
+            <div className="notebook-row notebook-references">
               {item.references.filter((reference) => reference.verified === true).map((reference) => <button
-                key={`${reference.pdf_page}-${reference.title}`} type="button" className="secondary" onClick={() => onSource(reference.pdf_page, reference.title)}>
+                key={`${reference.pdf_page}-${reference.title}`} type="button" className="secondary notebook-reference" onClick={() => onSource(reference.pdf_page, reference.title)}>
                 <MathText text={`${reference.title} · P.${reference.printed_page}`} />
               </button>)}
             </div>
-            <div className="notebook-row">
-              <button type="button" className="secondary" onClick={() => onRetest(item)}>{item.retest_case ? '再测一次' : '重做诊断'}</button>
-              <button type="button" className="secondary" aria-pressed={item.mastered} disabled={Boolean(pending)}
+            <div className="notebook-row notebook-actions">
+              <button type="button" className="secondary notebook-retest" onClick={() => onRetest(item)}>{item.retest_case ? '再测一次' : '重做诊断'}</button>
+              <button type="button" className="secondary notebook-mastered" aria-pressed={item.mastered} disabled={Boolean(pending)}
                 onClick={() => void mutate(item.id, { mastered: !item.mastered })}>{item.mastered ? '已掌握' : '未掌握'}</button>
               <button type="button" className="secondary" onClick={() => setNote({ id: item.id, text: item.reminder })}>编辑提醒</button>
               <button type="button" className="secondary" onClick={() => { setSaveNotice(''); setEditor(item) }}>编辑错题</button>
               {removing === item.id ? <><button type="button" className="secondary notebook-warning" disabled={Boolean(pending)} onClick={() => void mutate(item.id)}>确认删除</button>
                 <button type="button" className="secondary" onClick={() => setRemoving(undefined)}>取消删除</button></> :
-                <button type="button" className="secondary" onClick={() => setRemoving(item.id)}>删除</button>}
+                <button type="button" className="secondary notebook-delete" onClick={() => setRemoving(item.id)}>删除</button>}
             </div>
           </article>)}
         </section>

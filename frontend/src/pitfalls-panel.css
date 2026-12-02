@@ -80,8 +80,12 @@
   border-radius: var(--radius-control);
 }
 .pitfall-copy dt { color: var(--muted); font-size: .74rem; font-weight: 650; }
-.pitfall-copy-wrong_example dt { color: var(--err, #ffadad); }
-.pitfall-copy-right_method dt { color: var(--accent); }
+.pitfall-copy-wrong_example { border-inline-start: 3px solid var(--err); background: color-mix(in srgb, var(--err-bg) 70%, var(--inset)); }
+.pitfall-copy-right_method { border-inline-start: 3px solid var(--ok); background: color-mix(in srgb, var(--ok-bg) 65%, var(--inset)); }
+.pitfall-copy-reminder { border-inline-start: 3px solid var(--warn); background: color-mix(in srgb, var(--warn-bg) 70%, var(--inset)); }
+.pitfall-copy-wrong_example dt { color: var(--err); }
+.pitfall-copy-right_method dt { color: var(--ok); }
+.pitfall-copy-reminder dt { color: var(--warn); }
 .pitfall-copy dd { min-width: 0; margin: 0; overflow-x: auto; overflow-wrap: anywhere; white-space: pre-wrap; font-size: .84rem; }
 .pitfall-copy dd p { margin: 0; }
 .pitfall-copy dd p + p { margin-top: .38rem; }

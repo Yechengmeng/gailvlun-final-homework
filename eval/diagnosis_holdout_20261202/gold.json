@@ -1,0 +1,436 @@
+[
+  {
+    "id": "H11W",
+    "chapter": 1,
+    "source": {
+      "document": "深圳/21-概率论-深圳-试题.pdf",
+      "page": 1,
+      "exercise": "2021-F2",
+      "kind": "深圳真题"
+    },
+    "topic": "几何概型·漏掉对称区域",
+    "provenance": "重建错解",
+    "first_error_line": 2,
+    "rationale": "先到的人可以是任意一方，还要加上 V≥U+1/2 的区域，两块区域互不相交。",
+    "code_reference": {
+      "probability": "1/4"
+    }
+  },
+  {
+    "id": "H11A",
+    "chapter": 1,
+    "source": {
+      "document": "深圳/21-概率论-深圳-试题.pdf",
+      "page": 1,
+      "exercise": "2021-F2",
+      "kind": "深圳真题"
+    },
+    "topic": "几何概型·漏掉对称区域",
+    "provenance": "正确另解",
+    "first_error_line": null,
+    "rationale": "用先到时刻的边缘密度及后到时刻的条件密度积分。",
+    "code_reference": {
+      "probability": "1/4"
+    }
+  },
+  {
+    "id": "H12W",
+    "chapter": 1,
+    "source": {
+      "document": "概率论与数理统计同步训练_全册题目及标准答案.pdf",
+      "page": 4,
+      "exercise": "训练1.5",
+      "kind": "同步训练"
+    },
+    "topic": "排列计数·重复对象",
+    "provenance": "重建错解",
+    "first_error_line": 3,
+    "rationale": "标号样本空间里有 2!×2! 种有利排法。",
+    "code_reference": {
+      "probability": "1/1260"
+    }
+  },
+  {
+    "id": "H21W",
+    "chapter": 2,
+    "source": {
+      "document": "深圳/21-概率论-深圳-试题.pdf",
+      "page": 1,
+      "exercise": "2021-F3",
+      "kind": "深圳真题"
+    },
+    "topic": "重复试验·轮流时序",
+    "provenance": "重建错解",
+    "first_error_line": 3,
+    "rationale": "甲只能在奇数次胜出，相邻甲的尝试间要多经过两个未出现正面的投掷。",
+    "code_reference": {
+      "fourth": "8/81",
+      "first_player_wins": "3/5"
+    }
+  },
+  {
+    "id": "H21A",
+    "chapter": 2,
+    "source": {
+      "document": "深圳/21-概率论-深圳-试题.pdf",
+      "page": 1,
+      "exercise": "2021-F3",
+      "kind": "深圳真题"
+    },
+    "topic": "重复试验·轮流时序",
+    "provenance": "正确另解",
+    "first_error_line": null,
+    "rationale": "用决定胜负那一轮的条件赔率，而非直接对每个胜出时刻求和。",
+    "code_reference": {
+      "fourth": "8/81",
+      "first_player_wins": "3/5"
+    }
+  },
+  {
+    "id": "H22W",
+    "chapter": 2,
+    "source": {
+      "document": "概率论与数理统计同步训练_全册题目及标准答案.pdf",
+      "page": 19,
+      "exercise": "训练2.11",
+      "kind": "同步训练"
+    },
+    "topic": "条件概率·混淆交事件与条件",
+    "provenance": "重建错解",
+    "first_error_line": 4,
+    "rationale": "分母应为全班人数；6/(6+n) 是给定女生后为一年级的条件概率。",
+    "code_reference": {
+      "second_year_girls": "9"
+    }
+  },
+  {
+    "id": "H31W",
+    "chapter": 3,
+    "source": {
+      "document": "深圳/21-概率论-深圳-试题.pdf",
+      "page": 9,
+      "exercise": "2021-D9(1)",
+      "kind": "深圳真题"
+    },
+    "topic": "分布函数·把生存概率当累计概率",
+    "provenance": "重建错解",
+    "first_error_line": 1,
+    "rationale": "零次故障是等待超过 t 的事件。累计概率应取其补事件。",
+    "code_reference": {
+      "cdf_for_positive_t": "1 - exp(-lambda*t)",
+      "density_for_positive_t": "lambda*exp(-lambda*t)"
+    }
+  },
+  {
+    "id": "H31A",
+    "chapter": 3,
+    "source": {
+      "document": "深圳/21-概率论-深圳-试题.pdf",
+      "page": 9,
+      "exercise": "2021-D9(1)",
+      "kind": "深圳真题"
+    },
+    "topic": "分布函数·把生存概率当累计概率",
+    "provenance": "正确另解",
+    "first_error_line": null,
+    "rationale": "直接对至少一次故障的泊松概率求和。",
+    "code_reference": {
+      "cdf_for_positive_t": "1 - exp(-lambda*t)",
+      "density_for_positive_t": "lambda*exp(-lambda*t)"
+    }
+  },
+  {
+    "id": "H32W",
+    "chapter": 3,
+    "source": {
+      "document": "概率论与数理统计同步训练_全册题目及标准答案.pdf",
+      "page": 35,
+      "exercise": "训练3.15",
+      "kind": "同步训练"
+    },
+    "topic": "正态分布·上下尾换算",
+    "provenance": "重建错解",
+    "first_error_line": 1,
+    "rationale": "给定的是右尾0.023，标准正态分布函数为左尾，对应累计概率为0.977。",
+    "code_reference": {
+      "standard_deviation": "12.02770395074716",
+      "probability": "0.6815735243109451"
+    }
+  },
+  {
+    "id": "H41W",
+    "chapter": 4,
+    "source": {
+      "document": "深圳/21-概率论-深圳-试题.pdf",
+      "page": 5,
+      "exercise": "2021-D5",
+      "kind": "深圳真题"
+    },
+    "topic": "联合密度·积分域方向",
+    "provenance": "重建错解",
+    "first_error_line": 2,
+    "rationale": "固定 x 后必须有 y>x，积分应从 x 到 1。",
+    "code_reference": {
+      "marginal_on_0_1": "-15*x**4/2 + 15*x**2/2",
+      "probability": "74/81"
+    }
+  },
+  {
+    "id": "H41A",
+    "chapter": 4,
+    "source": {
+      "document": "深圳/21-概率论-深圳-试题.pdf",
+      "page": 5,
+      "exercise": "2021-D5",
+      "kind": "深圳真题"
+    },
+    "topic": "联合密度·积分域方向",
+    "provenance": "正确另解",
+    "first_error_line": null,
+    "rationale": "尾概率直接对给定 Y 的分布取期望。",
+    "code_reference": {
+      "marginal_on_0_1": "-15*x**4/2 + 15*x**2/2",
+      "probability": "74/81"
+    }
+  },
+  {
+    "id": "H42W",
+    "chapter": 4,
+    "source": {
+      "document": "概率论与数理统计同步训练_全册题目及标准答案.pdf",
+      "page": 55,
+      "exercise": "训练4.20",
+      "kind": "同步训练"
+    },
+    "topic": "卷积·分段积分限",
+    "provenance": "重建错解",
+    "first_error_line": 3,
+    "rationale": "对 1<z<2，下界为 z-1。遗漏它会纳入 y>1 的区域。",
+    "code_reference": {
+      "density_0_to_1": "2*z**3/3",
+      "density_1_to_2": "-2*z**3/3 + 4*z - 8/3"
+    }
+  },
+  {
+    "id": "H51W",
+    "chapter": 5,
+    "source": {
+      "document": "深圳/17-概率论-深圳-试题.pdf",
+      "page": 2,
+      "exercise": "2017-C4",
+      "kind": "深圳真题"
+    },
+    "topic": "相关系数·误判同一试验的计数独立",
+    "provenance": "重建错解",
+    "first_error_line": 1,
+    "rationale": "投掷之间的独立不能推出基于同一批投掷的两个计数独立。Y=n-X。",
+    "code_reference": {
+      "correlation": "-1"
+    }
+  },
+  {
+    "id": "H52W",
+    "chapter": 5,
+    "source": {
+      "document": "概率论与数理统计同步训练_全册题目及标准答案.pdf",
+      "page": 77,
+      "exercise": "训练5.30",
+      "kind": "同步训练"
+    },
+    "topic": "中心极限定理·标准差和连续性修正",
+    "provenance": "重建错解",
+    "first_error_line": 2,
+    "rationale": "标准化分母应为 √16=4。",
+    "code_reference": {
+      "exact_probability": "0.947028427358",
+      "continuity_corrected_approximation": "0.9435862722217678"
+    }
+  },
+  {
+    "id": "H52A",
+    "chapter": 5,
+    "source": {
+      "document": "概率论与数理统计同步训练_全册题目及标准答案.pdf",
+      "page": 77,
+      "exercise": "训练5.30",
+      "kind": "同步训练"
+    },
+    "topic": "中心极限定理·标准差和连续性修正",
+    "provenance": "正确另解",
+    "first_error_line": null,
+    "rationale": "连续性修正是合法且更精细的正态近似，没有把近似写成精确等式。",
+    "code_reference": {
+      "exact_probability": "0.947028427358",
+      "continuity_corrected_approximation": "0.9435862722217678"
+    }
+  },
+  {
+    "id": "H61W",
+    "chapter": 6,
+    "source": {
+      "document": "深圳/21-概率论-深圳-试题.pdf",
+      "page": 1,
+      "exercise": "2021-F7",
+      "kind": "深圳真题"
+    },
+    "topic": "抽样分布·错把均值方差当总体方差",
+    "provenance": "重建错解",
+    "first_error_line": 1,
+    "rationale": "4 个独立观测的样本均值方差为 σ²/4。",
+    "code_reference": {
+      "mean": "5",
+      "population_variance": "100"
+    }
+  },
+  {
+    "id": "H61A",
+    "chapter": 6,
+    "source": {
+      "document": "深圳/21-概率论-深圳-试题.pdf",
+      "page": 1,
+      "exercise": "2021-F7",
+      "kind": "深圳真题"
+    },
+    "topic": "抽样分布·错把均值方差当总体方差",
+    "provenance": "正确另解",
+    "first_error_line": null,
+    "rationale": "在特征函数上比较正态分布的线性和二次系数。",
+    "code_reference": {
+      "mean": "5",
+      "population_variance": "100"
+    }
+  },
+  {
+    "id": "H62W",
+    "chapter": 6,
+    "source": {
+      "document": "概率论与数理统计同步训练_全册题目及标准答案.pdf",
+      "page": 87,
+      "exercise": "训练6.6",
+      "kind": "同步训练"
+    },
+    "topic": "抽样分布·中心化后的卡方自由度",
+    "provenance": "重建错解",
+    "first_error_line": 3,
+    "rationale": "n 个离差的和为零，只有 n−1 个独立正态方向。",
+    "code_reference": {
+      "distribution": "t(n-1)",
+      "centered_matrix_rank_at_n4": "3"
+    }
+  },
+  {
+    "id": "H71W",
+    "chapter": 7,
+    "source": {
+      "document": "深圳/21-概率论-深圳-试题.pdf",
+      "page": 7,
+      "exercise": "2021-D7(2)",
+      "kind": "深圳真题"
+    },
+    "topic": "极大似然·无偏估计替代最大值",
+    "provenance": "重建错解",
+    "first_error_line": 3,
+    "rationale": "损失一个自由度决定无偏校正；解对数似然关于 σ² 的导数方程得到分母 n。",
+    "code_reference": {
+      "mu_hat": "mean(log(X_i))",
+      "variance_hat_in_terms_of_residual_sum_ss": "ss/n"
+    }
+  },
+  {
+    "id": "H72W",
+    "chapter": 7,
+    "source": {
+      "document": "概率论与数理统计同步训练_全册题目及标准答案.pdf",
+      "page": 91,
+      "exercise": "训练7.3，极大似然部分",
+      "kind": "同步训练"
+    },
+    "topic": "极大似然·依赖参数的取值范围",
+    "provenance": "重建错解",
+    "first_error_line": 2,
+    "rationale": "在非零似然区域，似然随区间长度严格减小，必须找最窄的可行区间。",
+    "code_reference": {
+      "lower_hat": "min(X_i)",
+      "upper_hat": "max(X_i)",
+      "minimum_width": "hi - lo"
+    }
+  },
+  {
+    "id": "H72A",
+    "chapter": 7,
+    "source": {
+      "document": "概率论与数理统计同步训练_全册题目及标准答案.pdf",
+      "page": 91,
+      "exercise": "训练7.3，极大似然部分",
+      "kind": "同步训练"
+    },
+    "topic": "极大似然·依赖参数的取值范围",
+    "provenance": "正确另解",
+    "first_error_line": null,
+    "rationale": "把端点优化改写为最小化最大偏差，再以三角不等式证明可达。",
+    "code_reference": {
+      "lower_hat": "min(X_i)",
+      "upper_hat": "max(X_i)",
+      "minimum_width": "hi - lo"
+    }
+  },
+  {
+    "id": "H81W",
+    "chapter": 8,
+    "source": {
+      "document": "概率论与数理统计同步训练_全册题目及标准答案.pdf",
+      "page": 99,
+      "exercise": "训练8.4",
+      "kind": "同步训练"
+    },
+    "topic": "方差检验·双侧只检上尾",
+    "provenance": "重建错解",
+    "first_error_line": 2,
+    "rationale": "备择为双侧，要同时考虑两端，等尾方案每侧分配 α/2。",
+    "code_reference": {
+      "statistic": "175/8",
+      "two_sided_p": "0.1624390561432315",
+      "reject": "False"
+    }
+  },
+  {
+    "id": "H82W",
+    "chapter": 8,
+    "source": {
+      "document": "概率论与数理统计同步训练_全册题目及标准答案.pdf",
+      "page": 100,
+      "exercise": "训练8.6",
+      "kind": "同步训练"
+    },
+    "topic": "双总体方差检验·比值顺序与自由度",
+    "provenance": "重建错解",
+    "first_error_line": 2,
+    "rationale": "分子用第一组，故分子自由度为5，分母自由度为8。",
+    "code_reference": {
+      "statistic_sample1_over_sample2": "115/119",
+      "df_in_that_order": "(5, 8)",
+      "two_sided_p": "0.9820907815471613",
+      "reject": "False"
+    }
+  },
+  {
+    "id": "H82A",
+    "chapter": 8,
+    "source": {
+      "document": "概率论与数理统计同步训练_全册题目及标准答案.pdf",
+      "page": 100,
+      "exercise": "训练8.6",
+      "kind": "同步训练"
+    },
+    "topic": "双总体方差检验·比值顺序与自由度",
+    "provenance": "正确另解",
+    "first_error_line": null,
+    "rationale": "可交换分子分母，同时交换自由度。用双侧 p 值替代原书的临界值比较。",
+    "code_reference": {
+      "statistic_sample1_over_sample2": "115/119",
+      "df_in_that_order": "(5, 8)",
+      "two_sided_p": "0.9820907815471613",
+      "reject": "False"
+    }
+  }
+]

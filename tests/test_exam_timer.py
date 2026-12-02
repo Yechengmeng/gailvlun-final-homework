@@ -147,3 +147,46 @@ class ExamTimerTests(unittest.TestCase):
                 self.submit("exam", path, exam)
                 self.assertIn(label, self.client.get(path + "/answer.pdf?format=html").text)
                 self.assertIn(label, self.client.get(path + "/export").text)
+
+    def test_abort_removes_ungraded_assessments_and_releases_the_slot(self):
+        for kind, options, paused, paper in (
+            ("exam", {}, True, True),
+            ("exam", {"duration_minutes": 15}, False, True),
+            ("quiz", {}, True, False),
+            ("quiz", {"untimed": True}, False, False),
+        ):
+            with self.subTest(kind=kind, paused=paused, paper=paper, **options):
+                path, assessment = self.start(kind, **options)
+                if paper:
+                    self.assertEqual(self.client.put(path + "/handwritten/mode", json={"enabled": True}).status_code, 200)
+                else:
+                    first = assessment["questions"][0]
+                    payload = {first["id"]: {"answers": {first["steps"][0]["id"]: "0"}, "confidence": 0.8}}
+                    self.assertEqual(self.client.patch(path, json={"responses": payload}).status_code, 200)
+                if paused:
+                    self.assertEqual(self.client.post(path + "/pause").status_code, 200)
+                self.now += timedelta(days=366)
+                response = self.client.post(path + "/abort")
+                self.assertEqual(response.status_code, 204, response.text)
+                self.assertEqual(self.client.get(path).status_code, 404)
+                self.assertEqual(next(iter(self.client.get(BASES[kind]).json().values())), [])
+                with Store(self.path)._connection() as connection:
+                    for table in ("assessment_timers", "exam_handwritten_submissions", "attempts", "mastery", "sessions"):
+                        self.assertEqual(connection.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0], 0, table)
+
+    def test_abort_rejects_submitted_and_expired_assessments(self):
+        path, exam = self.start("exam")
+        self.submit("exam", path, exam)
+        conflict = self.client.post(path + "/abort")
+        self.assertEqual(conflict.status_code, 409)
+        self.assertEqual(conflict.json()["detail"], "已交卷的记录不能取消")
+        self.assertEqual(self.client.get(path).json()["status"], "submitted")
+
+        quiz_path, _ = self.start("quiz", duration_minutes=5)
+        self.now += timedelta(minutes=5)
+        store = Store(self.path)
+        before = store.get_attempts()
+        self.assertEqual(self.client.post(quiz_path + "/abort").status_code, 409)
+        self.assertEqual(store.get_attempts(), before)
+        self.assertEqual(self.client.get(quiz_path).json()["status"], "expired")
+        self.assertEqual(self.client.post(quiz_path + "/abort").status_code, 409)

@@ -33,6 +33,8 @@ type Source = {
 type Status = 'green' | 'red' | 'yellow' | 'unverified'
 type AuditRow = {
   line: number; text: string; status: Status; reason: string; error_code?: string | null
+  audit_source?: 'extended_symbolic' | 'model_assisted'; verified_by_code?: boolean
+  checked_value?: string; code_conclusion?: string
   model_judgment?: { source: string; text?: string | null; proposed_status?: Status | null }
 }
 type Verification = {
@@ -393,10 +395,22 @@ function RunDetails({ run, sessionPath, onSource, onLab, onFlipper, onAttempt, f
         <ol className="diagnosis-audit-list">
           {diagnosis.audit.steps.map((row) => {
             const lab = monty ? (row.line === firstError ? monty : undefined) : relatedLab(row, diagnosis.lab_context)
+            const auditSource = row.audit_source === 'model_assisted'
+              ? (row.verified_by_code === true ? 'AI 逻辑核查 + 代码验算' : 'AI 逻辑核查')
+              : row.audit_source === 'extended_symbolic' ? '符号代码核对' : null
             return <li key={row.line} className={`diagnosis-audit-row ${row.status}${firstError === row.line ? ' is-first-error' : ''}`}>
-              <div className="diagnosis-section-head"><span className="diagnosis-line">第 {row.line} 行</span><span className={`diagnosis-badge ${row.status}`}>{statusLabels[row.status]}</span></div>
+              <div className="diagnosis-section-head">
+                <span className="diagnosis-line">第 {row.line} 行</span>
+                <span className="diagnosis-audit-badges">
+                  {auditSource && <span className="diagnosis-badge diagnosis-audit-source">{auditSource}</span>}
+                  <span className={`diagnosis-badge ${row.status}`}>{statusLabels[row.status]}</span>
+                </span>
+              </div>
               {row.text && <p className="diagnosis-step-text"><MathText text={row.text} literal block={firstError === row.line} /></p>}
               <p className="diagnosis-note"><MathText text={row.reason} /></p>
+              {row.audit_source && (row.code_conclusion || row.checked_value) && <p className="diagnosis-checked">
+                <strong>代码核对</strong> <MathText text={row.code_conclusion || row.checked_value || ''} />
+              </p>}
               {row.model_judgment && <div className="diagnosis-model">
                 <strong>{row.model_judgment.source === 'model_image' ? '模型读图与试算' : '模型转写与试算'}</strong>
                 {row.model_judgment.proposed_status && <span> · 试算为「{statusLabels[row.model_judgment.proposed_status]}」</span>}
@@ -416,8 +430,7 @@ function RunDetails({ run, sessionPath, onSource, onLab, onFlipper, onAttempt, f
       </section>}
       {restore === 'loading' && <p role="status" className="diagnosis-note">正在恢复提示和复测记录…</p>}
       {restore === 'error' && <p className="diagnosis-alert" role="alert">{restoreError} <button type="button" className="diagnosis-text-button" onClick={() => setRetry(retry + 1)}>重试</button></p>}
-      {restore === 'ready' && <>
-        {diagnosis.case ? <section className="diagnosis-card">
+      {diagnosis.case && restore === 'ready' && <section className="diagnosis-card">
           <div className="diagnosis-section-head"><h3>分级提示</h3><span className="diagnosis-note">{hintLevel} / 4</span></div>
           {hints.map((hint) => <div className="diagnosis-hint" key={hint.level}>
             <strong>第 {hint.level} 级 · {hintLabels[hint.level - 1]}</strong><p><MathText text={hint.text} /></p>
@@ -426,8 +439,10 @@ function RunDetails({ run, sessionPath, onSource, onLab, onFlipper, onAttempt, f
           {hintLevel < 4 && <button type="button" className="diagnosis-secondary" onClick={() => void record('hint', {})} disabled={pending !== null}>
             {pending === 'hint' ? '正在读取提示…' : `展开第 ${hintLevel + 1} 级提示`}
           </button>}
-        </section> : <section className="diagnosis-card"><h3>先核对题设</h3><p><MathText text={diagnosis.first_question} /></p></section>}
-      </>}
+        </section>}
+      {!diagnosis.case && diagnosis.first_question && <section className="diagnosis-card">
+        <h3>{firstError != null ? '从首错开始' : '先核对题设'}</h3><p><MathText text={diagnosis.first_question} /></p>
+      </section>}
       {verification && <VerificationCard verification={verification} complete={Boolean(completeVerification)} />}
       {restore === 'ready' && diagnosis.variant && <VariantCard variant={diagnosis.variant} attempt={attempt} busy={pending !== null}
         error={error?.kind === 'attempt' ? error.message : undefined}

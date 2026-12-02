@@ -1,0 +1,125 @@
+{
+  "model": "deepseek-flash",
+  "labels": [
+    {
+      "id": "H11A",
+      "first_error_line": 3,
+      "reason": "积分计算错误：∫_0^{1/2}(1-2l)dl=1/4，但被积函数化简后应为 2(1/2-l)，积分结果实为 1/4；此处需核对，实际首错在步骤2的条件概率表达式。"
+    },
+    {
+      "id": "H11W",
+      "first_error_line": 2,
+      "reason": "等待至少半小时应同时考虑 U≥V+1/2 或 V≥U+1/2，不能只取一种情形。"
+    },
+    {
+      "id": "H12W",
+      "first_error_line": 4,
+      "reason": "编号后有利排法有 2!·2!=4 种，概率应为 4/7!，不是 1/7!。"
+    },
+    {
+      "id": "H21A",
+      "first_error_line": 3,
+      "reason": "甲胜概率应为(1/3)/(1-(2/3)^2)=3/5，但“最终有胜负概率为1”的表述不严谨；按首错原则，前两步正确，第三步结论虽对但理由有误，严格说首错在此行。"
+    },
+    {
+      "id": "H21W",
+      "first_error_line": 4,
+      "reason": "甲胜概率应为 p/(1-q²)=3/5，不是 1。"
+    },
+    {
+      "id": "H22W",
+      "first_error_line": 4,
+      "reason": "P(A∩B)应为6/(16+n)，不是6/(6+n)"
+    },
+    {
+      "id": "H31A",
+      "first_error_line": null,
+      "reason": "推导正确"
+    },
+    {
+      "id": "H31W",
+      "first_error_line": 3,
+      "reason": "首次故障等待时间的分布应为F_X(t)=1-e^{-λt}，不是e^{-λt}。"
+    },
+    {
+      "id": "H32W",
+      "first_error_line": 1,
+      "reason": "P(X≥96)=0.023 应得 1-Φ(24/σ)=0.023，即 Φ(24/σ)=0.977，而非 Φ(24/σ)=0.023。"
+    },
+    {
+      "id": "H41A",
+      "first_error_line": null,
+      "reason": "各步计算正确。"
+    },
+    {
+      "id": "H41W",
+      "first_error_line": 2,
+      "reason": "固定x时y的积分范围应为x到1，而非0到x。"
+    },
+    {
+      "id": "H42W",
+      "first_error_line": 3,
+      "reason": "1<z<2 时积分下限应为 z-1，而非 0。"
+    },
+    {
+      "id": "H51W",
+      "first_error_line": 1,
+      "reason": "X+Y=n，X与Y不独立，不能由各次独立推出计数独立。"
+    },
+    {
+      "id": "H52A",
+      "first_error_line": null,
+      "reason": "二项分布正态近似及连续性修正均正确。"
+    },
+    {
+      "id": "H52W",
+      "first_error_line": 2,
+      "reason": "标准化分母应为标准差4，不是方差16"
+    },
+    {
+      "id": "H61A",
+      "first_error_line": 2,
+      "reason": "Ybar的特征函数应为exp(it(μ-5)/10-σ²t²/200)，指数中系数错误。"
+    },
+    {
+      "id": "H61W",
+      "first_error_line": 1,
+      "reason": "样本均值的方差应为 σ²/n，不是 σ²。"
+    },
+    {
+      "id": "H62W",
+      "first_error_line": 3,
+      "reason": "S*²除以n，V=nS*²/σ²=Σ离差²/σ²，应服从χ²(n-1)，不是χ²(n)。"
+    },
+    {
+      "id": "H71W",
+      "first_error_line": 3,
+      "reason": "正态方差 MLE 的分母应为 n，不是 n-1。"
+    },
+    {
+      "id": "H72A",
+      "first_error_line": null,
+      "reason": "推导正确，最小可行半宽对应最大似然，估计区间为[a,b]。"
+    },
+    {
+      "id": "H72W",
+      "first_error_line": 2,
+      "reason": "似然为(θ2-θ1)^(-n)，应尽量缩小而非增大区间长度。"
+    },
+    {
+      "id": "H81W",
+      "first_error_line": 2,
+      "reason": "双侧检验的拒绝域应取两尾，不能只取右尾。"
+    },
+    {
+      "id": "H82A",
+      "first_error_line": 2,
+      "reason": "F分布自由度应为分子方差对应自由度5、分母对应8，即F(5,8)，而非F(8,5)"
+    },
+    {
+      "id": "H82W",
+      "first_error_line": 2,
+      "reason": "F=S1²/S2²在H0下应服从F(5,8)，自由度顺序写反。"
+    }
+  ]
+}

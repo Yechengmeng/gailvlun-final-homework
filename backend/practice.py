@@ -10,7 +10,7 @@ from scipy.stats import norm, t
 from sympy import Rational, binomial, sqrt
 
 from backend.exam_timer import (
-    ASSESSMENT_LOCK, DEFAULT_MINUTES, UNTIMED_MINUTES, access_timed_assessment, annotate_timers, change_timer,
+    ASSESSMENT_LOCK, DEFAULT_MINUTES, UNTIMED_MINUTES, abort_assessment, access_timed_assessment, annotate_timers, change_timer,
     initialize_assessment_timers, protect_deadlines, register_timer, reject_paused_draft,
 )
 from backend.storage import ActiveAssessmentError, Store
@@ -340,5 +340,10 @@ def build_practice_router(store: Store) -> APIRouter:
     @router.post("/{quiz_id}/submit")
     def submit_quiz(quiz_id: str, data: ResponsesInput):
         return access(quiz_id, data=data, submit=True)
+
+    @router.post("/{quiz_id}/abort", status_code=204)
+    def abort_quiz(quiz_id: str):
+        abort_assessment(store, "quiz", quiz_id)
+        return Response(status_code=204)
 
     return router
